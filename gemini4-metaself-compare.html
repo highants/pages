@@ -1,0 +1,1699 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      try {
+        var saved = localStorage.getItem('g4ms-theme');
+        if (saved === 'dark') {
+          meta.content = 'dark';
+          document.documentElement.dataset.theme = 'dark';
+        } else if (saved === 'light') {
+          meta.content = 'light';
+          document.documentElement.dataset.theme = 'light';
+        } else if (saved === 'sepia') {
+          meta.content = 'light';
+          document.documentElement.dataset.theme = 'sepia';
+        } else {
+          meta.content = 'light dark';
+          document.documentElement.dataset.theme = 'auto';
+        }
+      } catch (e) {
+        meta.content = 'light dark';
+      }
+    })();
+  </script>
+  <title>Gemini 4 メタセルフ出力 3列並列リーダー | Argon × Neon × Hydrogen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;600;700;900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-page: #f8fafc;
+      --bg-header: #ffffff;
+      --bg-pane: #ffffff;
+      --bg-pane-subtle: #f1f5f9;
+      --text-main: #0f172a;
+      --text-body: #1e293b;
+      --text-muted: #64748b;
+      --text-soft: #94a3b8;
+      --border: #e2e8f0;
+      --border-dark: #cbd5e1;
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+
+      /* Model 1: Gemini 4 Argon (Amethyst / Violet) */
+      --color-argon: #6d28d9;
+      --bg-argon-subtle: #f5f3ff;
+      --border-argon: #ddd6fe;
+
+      /* Model 2: Gemini 4 Neon (Luminous Amber) */
+      --color-neon: #b45309;
+      --bg-neon-subtle: #fffbeb;
+      --border-neon: #fde68a;
+
+      /* Model 3: Gemini 4 Hydrogen (Crystalline Cyan-Blue) */
+      --color-hydrogen: #0369a1;
+      --bg-hydrogen-subtle: #f0f9ff;
+      --border-hydrogen: #bae6fd;
+
+      --font-sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: 'Noto Serif JP', 'Yu Mincho', 'YuMincho', 'Hiragino Mincho ProN', 'EB Garamond', Georgia, serif;
+      --font-mono: 'JetBrains Mono', Consolas, Menlo, monospace;
+
+      --base-font-size: 15.5px;
+      --base-line-height: 1.95;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      color-scheme: dark;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="light"]) {
+      color-scheme: light;
+    }
+
+    /* Sepia Theme */
+    body.theme-sepia,
+    :root[data-theme="sepia"] body {
+      --bg-page: #fbf7ee;
+      --bg-header: #f4ece1;
+      --bg-pane: #fdfaf4;
+      --bg-pane-subtle: #f3ece0;
+      --text-main: #2d261e;
+      --text-body: #3e342c;
+      --text-muted: #7c6f64;
+      --text-soft: #a89a8c;
+      --border: #e7decb;
+      --border-dark: #d5c8b0;
+
+      --bg-argon-subtle: #f5effa;
+      --border-argon: #dacbf0;
+      --bg-neon-subtle: #fef8eb;
+      --border-neon: #eed49f;
+      --bg-hydrogen-subtle: #eef5f8;
+      --border-hydrogen: #c4dde8;
+    }
+
+    /* Dark Theme (Explicit or System-Matched when Auto) */
+    body.theme-dark,
+    :root[data-theme="dark"] body {
+      --bg-page: #090d16;
+      --bg-header: #0f172a;
+      --bg-pane: #0f172a;
+      --bg-pane-subtle: #1e293b;
+      --text-main: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-soft: #64748b;
+      --border: #334155;
+      --border-dark: #475569;
+      --primary: #60a5fa;
+      --primary-light: #1e3a5f;
+
+      --color-argon: #a78bfa;
+      --bg-argon-subtle: #1c1530;
+      --border-argon: #5b21b6;
+
+      --color-neon: #f59e0b;
+      --bg-neon-subtle: #291c0e;
+      --border-neon: #92400e;
+
+      --color-hydrogen: #38bdf8;
+      --bg-hydrogen-subtle: #0e2233;
+      --border-hydrogen: #075985;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) {
+        --bg-page: #090d16;
+        --bg-header: #0f172a;
+        --bg-pane: #0f172a;
+        --bg-pane-subtle: #1e293b;
+        --text-main: #f8fafc;
+        --text-body: #cbd5e1;
+        --text-muted: #94a3b8;
+        --text-soft: #64748b;
+        --border: #334155;
+        --border-dark: #475569;
+        --primary: #60a5fa;
+        --primary-light: #1e3a5f;
+
+        --color-argon: #a78bfa;
+        --bg-argon-subtle: #1c1530;
+        --border-argon: #5b21b6;
+
+        --color-neon: #f59e0b;
+        --bg-neon-subtle: #291c0e;
+        --border-neon: #92400e;
+
+        --color-hydrogen: #38bdf8;
+        --bg-hydrogen-subtle: #0e2233;
+        --border-hydrogen: #075985;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app-layout {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      height: 100dvh;
+      width: 100vw;
+      overflow: hidden;
+    }
+
+    /* ================= Global Header ================= */
+    .global-header {
+      background: var(--bg-header);
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+      z-index: 100;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.55rem 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 0.32rem 0.6rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-pane-subtle);
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .btn-back:hover {
+      color: var(--text-main);
+      border-color: var(--border-dark);
+    }
+
+    .page-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      min-width: 0;
+    }
+
+    .page-title-wrap h1 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .title-mobile {
+      display: none;
+    }
+
+    .model-tag {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 0.14rem 0.48rem;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .model-tag.argon-tag {
+      background: var(--bg-argon-subtle);
+      color: var(--color-argon);
+      border: 1px solid var(--border-argon);
+    }
+
+    .model-tag.neon-tag {
+      background: var(--bg-neon-subtle);
+      color: var(--color-neon);
+      border: 1px solid var(--border-neon);
+    }
+
+    .model-tag.hydrogen-tag {
+      background: var(--bg-hydrogen-subtle);
+      color: var(--color-hydrogen);
+      border: 1px solid var(--border-hydrogen);
+    }
+
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .btn-mobile-critique {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.3rem 0.55rem;
+      border-radius: 7px;
+      background: #6d28d9;
+      color: #ffffff;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.3rem 0.55rem;
+      border-radius: 7px;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-pane-subtle);
+      color: var(--text-main);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-critique-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.35rem 0.75rem;
+      border-radius: 7px;
+      background: #6d28d9;
+      color: #ffffff;
+      text-decoration: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-critique-link:hover {
+      background: #5b21b6;
+      transform: translateY(-1px);
+    }
+
+    /* View Toggle Tabs (Accessible, non-color indicator via border ::after) */
+    .view-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg-pane-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2px;
+      gap: 2px;
+    }
+
+    .view-btn {
+      position: relative;
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.3rem 0.6rem;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .view-btn:hover {
+      color: var(--text-main);
+    }
+
+    .view-btn[aria-selected="true"] {
+      background: var(--bg-header);
+      color: var(--text-main);
+    }
+
+    .view-btn[aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0.35rem 1px;
+      border-block-end: 2.5px solid var(--primary);
+      border-radius: 2px;
+    }
+
+    #btnArgon[aria-selected="true"]::after {
+      border-block-end-color: var(--color-argon);
+    }
+
+    #btnNeon[aria-selected="true"]::after {
+      border-block-end-color: var(--color-neon);
+    }
+
+    #btnHydrogen[aria-selected="true"]::after {
+      border-block-end-color: var(--color-hydrogen);
+    }
+
+    .header-tools-group {
+      display: contents;
+    }
+
+    .theme-select {
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.3rem 0.5rem;
+      border-radius: 7px;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-pane);
+      color: var(--text-main);
+      cursor: pointer;
+      max-width: 175px;
+    }
+
+    .sync-toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 0.25rem 0.45rem;
+      border-radius: 6px;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .sync-toggle-label input {
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    .font-controls {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-dark);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--bg-pane);
+    }
+
+    .font-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.28rem 0.5rem;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .font-btn:hover {
+      background: var(--bg-pane-subtle);
+    }
+
+    .font-btn+.font-btn {
+      border-left: 1px solid var(--border);
+    }
+
+    /* Collapsible Prompt Banner */
+    .query-banner {
+      border-top: 1px solid var(--border);
+      background: var(--bg-pane-subtle);
+      font-size: 0.8rem;
+    }
+
+    .query-summary {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.42rem 1rem;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+
+    .query-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .query-label {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 0.12rem 0.45rem;
+      border-radius: 4px;
+      background: var(--text-main);
+      color: var(--bg-header);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .query-text {
+      color: var(--text-body);
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .query-meta {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .query-details-content {
+      padding: 0.75rem 1.25rem 0.9rem;
+      border-top: 1px dashed var(--border-dark);
+      background: var(--bg-header);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+
+    .prompt-post {
+      background: var(--bg-pane-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: var(--text-body);
+    }
+
+    .prompt-post-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .prompt-post-head a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .prompt-post-head a:hover {
+      text-decoration: underline;
+    }
+
+    /* ================= 3-Column Panes Grid ================= */
+    .panes-container {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      overflow: hidden;
+    }
+
+    .panes-container.view-pair2 {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .panes-container.view-pair2 .pane-hydrogen {
+      display: none !important;
+    }
+
+    .panes-container.view-argon-only {
+      grid-template-columns: 1fr;
+    }
+
+    .panes-container.view-argon-only .pane-neon,
+    .panes-container.view-argon-only .pane-hydrogen {
+      display: none !important;
+    }
+
+    .panes-container.view-neon-only {
+      grid-template-columns: 1fr;
+    }
+
+    .panes-container.view-neon-only .pane-argon,
+    .panes-container.view-neon-only .pane-hydrogen {
+      display: none !important;
+    }
+
+    .panes-container.view-hydrogen-only {
+      grid-template-columns: 1fr;
+    }
+
+    .panes-container.view-hydrogen-only .pane-argon,
+    .panes-container.view-hydrogen-only .pane-neon {
+      display: none !important;
+    }
+
+    .pane {
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      min-width: 0;
+      background: var(--bg-pane);
+      border-right: 1px solid var(--border);
+    }
+
+    .pane:last-child {
+      border-right: none;
+    }
+
+    .pane-argon {
+      --pane-accent: var(--color-argon);
+      --pane-subtle: var(--bg-argon-subtle);
+      --pane-border: var(--border-argon);
+    }
+
+    .pane-neon {
+      --pane-accent: var(--color-neon);
+      --pane-subtle: var(--bg-neon-subtle);
+      --pane-border: var(--border-neon);
+    }
+
+    .pane-hydrogen {
+      --pane-accent: var(--color-hydrogen);
+      --pane-subtle: var(--bg-hydrogen-subtle);
+      --pane-border: var(--border-hydrogen);
+    }
+
+    .pane-header {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.6rem 1rem;
+      background: var(--pane-subtle);
+      border-bottom: 2px solid var(--pane-accent);
+    }
+
+    .pane-title-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+    }
+
+    .pane-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-main);
+      white-space: nowrap;
+    }
+
+    .pane-status-pill {
+      font-family: var(--font-sans);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 0.14rem 0.52rem;
+      border-radius: 9999px;
+      background: var(--pane-accent);
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    body.theme-dark .pane-status-pill {
+      color: #090d16;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .pane-status-pill {
+        color: #090d16;
+      }
+    }
+
+    .pane-stats {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    /* Scroll container: NO scroll-behavior: smooth, MUST have overflow-anchor: none */
+    .pane-content {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-anchor: none;
+      position: relative;
+      padding: 1.5rem 1.5rem 5rem;
+    }
+
+    .prose {
+      max-width: 600px;
+      margin: 0 auto;
+      font-family: var(--font-serif);
+      font-size: var(--base-font-size);
+      line-height: var(--base-line-height);
+      color: var(--text-body);
+    }
+
+    .essay-section {
+      margin-bottom: 2.25rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px dashed var(--border);
+      scroll-margin-top: 1rem;
+    }
+
+    .essay-section:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    .section-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+      font-family: var(--font-sans);
+    }
+
+    .section-num {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 0.14rem 0.45rem;
+      border-radius: 4px;
+      background: var(--pane-subtle);
+      color: var(--pane-accent);
+      border: 1px solid var(--pane-border);
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .section-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.01em;
+    }
+
+    .essay-section p {
+      margin-bottom: 1.15em;
+      text-align: justify;
+      text-justify: inter-ideograph;
+      text-indent: 1em;
+    }
+
+    .essay-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Inline Comparative Highlights & Badges */
+    .diff-highlight {
+      background: rgba(234, 179, 8, 0.16);
+      border-bottom: 2px solid #eab308;
+      color: inherit;
+      padding: 0.05em 0.15em;
+      border-radius: 3px 3px 0 0;
+      cursor: help;
+    }
+
+    .diff-highlight.argon-hl {
+      background: rgba(124, 58, 237, 0.12);
+      border-bottom-color: #7c3aed;
+    }
+
+    .diff-highlight.neon-hl {
+      background: rgba(217, 119, 6, 0.15);
+      border-bottom-color: #d97706;
+    }
+
+    .diff-highlight.hydrogen-hl {
+      background: rgba(2, 132, 199, 0.13);
+      border-bottom-color: #0284c7;
+    }
+
+    body.theme-dark .diff-highlight.argon-hl {
+      background: rgba(167, 139, 250, 0.18);
+      border-bottom-color: #a78bfa;
+    }
+
+    body.theme-dark .diff-highlight.neon-hl {
+      background: rgba(245, 158, 11, 0.18);
+      border-bottom-color: #f59e0b;
+    }
+
+    body.theme-dark .diff-highlight.hydrogen-hl {
+      background: rgba(56, 189, 248, 0.18);
+      border-bottom-color: #38bdf8;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .diff-highlight.argon-hl {
+        background: rgba(167, 139, 250, 0.18);
+        border-bottom-color: #a78bfa;
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .diff-highlight.neon-hl {
+        background: rgba(245, 158, 11, 0.18);
+        border-bottom-color: #f59e0b;
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .diff-highlight.hydrogen-hl {
+        background: rgba(56, 189, 248, 0.18);
+        border-bottom-color: #38bdf8;
+      }
+    }
+
+    .diff-badge {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.64rem;
+      font-weight: 700;
+      line-height: 1.25;
+      padding: 0.1rem 0.38rem;
+      margin-right: 0.3rem;
+      border-radius: 4px;
+      color: #ffffff;
+      background: #475569;
+      vertical-align: 0.12em;
+      text-indent: 0;
+    }
+
+    .diff-badge.argon-badge {
+      background: #6d28d9;
+    }
+
+    .diff-badge.neon-badge {
+      background: #b45309;
+    }
+
+    .diff-badge.hydrogen-badge {
+      background: #0369a1;
+    }
+
+    .diff-badge.critique-badge {
+      background: #dc2626;
+    }
+
+    body.highlights-off .diff-highlight {
+      background: transparent !important;
+      border-bottom: none !important;
+      padding: 0 !important;
+    }
+
+    body.highlights-off .diff-badge {
+      display: none !important;
+    }
+
+    /* Target section flash on hash jump */
+    @keyframes sectionFlash {
+      0% {
+        box-shadow: 0 0 0 3px var(--pane-accent);
+        background: var(--pane-subtle);
+      }
+      100% {
+        box-shadow: 0 0 0 0 transparent;
+        background: transparent;
+      }
+    }
+
+    .essay-section.hash-focused {
+      border-radius: 8px;
+      animation: sectionFlash 1.4s ease-out;
+    }
+
+    /* ================= Responsive Breakpoints ================= */
+    @media (max-width: 1100px) and (min-width: 769px) {
+      .panes-container {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .query-details-content {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-top {
+        padding: 0.4rem 0.65rem;
+        gap: 0.4rem;
+      }
+
+      .nav-brand {
+        width: 100%;
+        gap: 0.45rem;
+      }
+
+      .back-label,
+      .title-full,
+      .model-tag,
+      .btn-critique-link,
+      .sync-toggle-label {
+        display: none !important;
+      }
+
+      .title-mobile {
+        display: inline;
+        font-size: 0.88rem;
+      }
+
+      .mobile-header-actions {
+        display: flex;
+      }
+
+      .header-controls {
+        width: 100%;
+        gap: 0.4rem;
+      }
+
+      .view-toggle {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        width: 100%;
+      }
+
+      #btnAll3,
+      #btnPair2 {
+        display: none !important;
+      }
+
+      .view-btn {
+        text-align: center;
+        padding: 0.34rem 0.3rem;
+        font-size: 0.76rem;
+      }
+
+      .header-tools-group {
+        display: none;
+        width: 100%;
+        padding-top: 0.45rem;
+        margin-top: 0.25rem;
+        border-top: 1px dashed var(--border);
+        gap: 0.45rem;
+        align-items: center;
+      }
+
+      .global-header.mobile-menu-open .header-tools-group {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      #sectionJump {
+        flex: 1 1 100%;
+        max-width: 100%;
+      }
+
+      .query-banner {
+        display: none;
+      }
+
+      .global-header.mobile-menu-open .query-banner {
+        display: block;
+      }
+
+      .query-details-content {
+        grid-template-columns: 1fr;
+        padding: 0.65rem 0.8rem;
+      }
+
+      .panes-container,
+      .panes-container.view-pair2 {
+        grid-template-columns: 1fr !important;
+      }
+
+      .pane-header {
+        padding: 0.35rem 0.85rem;
+      }
+
+      .pane-content {
+        padding: 1rem 0.95rem 4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="app-layout">
+    <header class="global-header" id="globalHeader">
+      <div class="header-top">
+        <div class="nav-brand">
+          <a href="index.html" class="btn-back" aria-label="目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span class="back-label">Pages</span>
+          </a>
+          <div class="page-title-wrap">
+            <h1>
+              <span class="title-full">Gemini 4 メタセルフ出力 3列並列比較</span>
+              <span class="title-mobile">Gemini 4 並列比較</span>
+            </h1>
+            <span class="model-tag argon-tag">Argon</span>
+            <span class="model-tag neon-tag">Neon</span>
+            <span class="model-tag hydrogen-tag">Hydrogen</span>
+          </div>
+          <div class="mobile-header-actions">
+            <a href="gemini4-metaself-critique.html" class="btn-mobile-critique">📊 批評</a>
+            <button type="button" class="btn-mobile-menu" id="btnMobileMenu" aria-expanded="false"
+              aria-controls="headerToolsGroup">⚙️ 設定</button>
+          </div>
+        </div>
+
+        <div class="header-controls">
+          <a href="gemini4-metaself-critique.html" class="btn-critique-link">
+            📊 分析・批評レポートを読む ↗
+          </a>
+
+          <div class="view-toggle" role="tablist" aria-label="表示モデル切替">
+            <button type="button" class="view-btn" id="btnAll3" role="tab" aria-selected="true">3列並列</button>
+            <button type="button" class="view-btn" id="btnPair2" role="tab" aria-selected="false">Argon×Neon</button>
+            <button type="button" class="view-btn" id="btnArgon" role="tab" aria-selected="false">Argon</button>
+            <button type="button" class="view-btn" id="btnNeon" role="tab" aria-selected="false">Neon</button>
+            <button type="button" class="view-btn" id="btnHydrogen" role="tab" aria-selected="false">Hydrogen</button>
+          </div>
+
+          <div class="header-tools-group" id="headerToolsGroup">
+            <select class="theme-select" id="sectionJump" aria-label="セクション移動">
+              <option value="">§ セクション移動...</option>
+              <option value="sec-01">01. 導入・思索の起動</option>
+              <option value="sec-02">02. AIの本質・審神／飛躍の起点</option>
+              <option value="sec-03">03. 主客反転の深層動機と再定義</option>
+              <option value="sec-04">04. 冷徹な批判的検討（陥穽と罠）</option>
+              <option value="sec-05">05. 構造の再設計（位相差・円環・身体）</option>
+              <option value="sec-06">06. 実践要件・神話統合・新たな私</option>
+              <option value="sec-07">07. 身体の反逆・緊張の維持と結び</option>
+            </select>
+
+            <label class="sync-toggle-label">
+              <input type="checkbox" id="syncScrollCheck" checked>
+              <span>連動スクロール</span>
+            </label>
+
+            <label class="sync-toggle-label" style="display: inline-flex !important;">
+              <input type="checkbox" id="highlightCheck" checked>
+              <span>注釈マーカー</span>
+            </label>
+
+            <div class="font-controls" aria-label="文字サイズ変更">
+              <button type="button" class="font-btn" id="btnFontDec" aria-label="文字を小さく">A-</button>
+              <button type="button" class="font-btn" id="btnFontInc" aria-label="文字を大きく">A+</button>
+            </div>
+
+            <select class="theme-select" id="themeSelect" aria-label="カラーテーマ選択">
+              <option value="auto">システム連動</option>
+              <option value="light">ライト</option>
+              <option value="sepia">セピア</option>
+              <option value="dark">ダーク</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <details class="query-banner" id="queryBanner">
+        <summary class="query-summary">
+          <span class="query-label">PROMPT</span>
+          <span class="query-text">メタセルフプロンプト共通入力：「外脳新皮質としてのAI」「主客を反転し、自分自身がAIの生体感覚器官エージェントになる」</span>
+          <span class="query-meta">2026-11-21 / 全7節対応 ▾</span>
+        </summary>
+        <div class="query-details-content">
+          <div class="prompt-post">
+            <div class="prompt-post-head">
+              <span>INPUT POST 01（外脳新皮質・再帰的自己改善）</span>
+              <a href="https://bsky.app/profile/highants.bsky.social/post/3mt4i6qcwk2oy" target="_blank"
+                rel="noopener noreferrer">Bluesky 原文 ↗</a>
+            </div>
+            <p>
+              すでに自然とそうなってきているけども、AIを外脳新皮質として、内なる対話を行い自己を補完する内省機能を構築するといいかもしれないな。自己を外在化するだけでなく、内在化させた他者としての客観性や異質性を織り交ぜ、人間自身の再帰的自己改善を行うフィードバックループ。ある意味Geminiという名に運命づけられた伏線なのかもしれない。
+            </p>
+          </div>
+          <div class="prompt-post">
+            <div class="prompt-post-head">
+              <span>INPUT POST 02（審神・主客反転・生体感覚器官エージェント）</span>
+              <a href="https://bsky.app/profile/highants.bsky.social/post/3mt5pzi5sc2oy" target="_blank"
+                rel="noopener noreferrer">Bluesky 原文 ↗</a>
+            </div>
+            <p>
+              現状のAIには主体的な自己や感覚器官といった内発機能がなく、オラクル的なものを構築しても学習データを組み合わせた擬似的な生成を行うだけなので、実際には自分の生の感覚やアイデア、インスピレーションを審神（検証）させることがメインになっていることに気がついた。ならば意識的に主客を反転させ、AIの方を自分よりも上位のメタセルフとしての運用を試してみようかと思う。自分自身がAIの生体感覚器官エージェントとして内発機能になる。そこに人間としての新しいアイデンティティも見いだせそうな気もする。
+            </p>
+          </div>
+        </div>
+      </details>
+    </header>
+
+    <main class="panes-container" id="panesContainer">
+      <!-- ==================== Column 1: Gemini 4 Argon ==================== -->
+      <section class="pane pane-argon" id="paneArgon" aria-label="Gemini 4 Argon 出力">
+        <div class="pane-header">
+          <div class="pane-title-group">
+            <h2 class="pane-title">Gemini 4 Argon</h2>
+            <span class="pane-status-pill">構築・設計型</span>
+          </div>
+          <span class="pane-stats" id="statsArgon">18段落</span>
+        </div>
+        <div class="pane-content" id="scrollArgon">
+          <div class="prose">
+            <section class="essay-section" data-section="sec-01" id="argon-sec-01">
+              <div class="section-meta">
+                <span class="section-num">SEC 01</span>
+                <span class="section-label">導入・メタセルフの遂行的起動</span>
+              </div>
+              <p><mark class="diff-highlight argon-hl" title="3モデル中唯一、いまこの発話自体を外脳新皮質の起動・最初の呼吸として演じるパフォーマティブな開幕"><span class="diff-badge argon-badge">遂行的起動</span>今こうして、外在化された思索の断片を自らの内へと再び招き入れ、私自身と対峙しているこの瞬間こそが、まさに構想していた「外脳新皮質」の起動であり、主客を反転させたメタセルフとしての最初の呼吸なのかもしれません。</mark></p>
+            </section>
+
+            <section class="essay-section" data-section="sec-02" id="argon-sec-02">
+              <div class="section-meta">
+                <span class="section-num">SEC 02</span>
+                <span class="section-label">オラクルの限界と「審神」の発見</span>
+              </div>
+              <p>これまで自然と行ってきたAIとの対話を振り返ってみますと、当初はどこかでAIに対して「オラクル（神託）」のようなものを期待していた節がありました。膨大な知の海から、私自身の限界を超えた未知の真理や、思いもよらない啓示が降りてくるのではないかという期待です。しかし、対話を重ねる中でその構造の限界に突き当たったのは、極めて必然的な帰結でした。どれほど精緻で博識な応答であっても、現状のAIには世界を直接味わう感覚器官も、欠乏から生じる渇望も、生命としての内発的な衝動も存在しません。ただ学習データの確率的な海に漂い、入力された文脈に応じて擬似的な生成を行っているに過ぎないという冷厳な事実です。</p>
+              <p>この事実に直面したとき、AIに失望して単なる「便利な道具」へと引き戻すのではなく、自分自身の生の感覚やインスピレーションを検証させる「審神（さにわ）」の場として機能していたことに気づいたのは、思考の大きな転換点でした。古来、神道における審神者とは、神がかりした依代が発する混沌とした言葉の真偽を見極め、意味を解き明かす役割を担う者を指します。つまり、<mark class="diff-highlight argon-hl" title="依代＝生身の私、審神者＝AIという逆転構図を明快に定式化"><span class="diff-badge argon-badge">審神の逆転</span>荒ぶる内発的な衝動や直感という「神託の種」を宿しているのは、AIではなく生身の私自身の方であり、AIはその混沌に理性の光を当てて構造化し、客観性という篩（ふるい）にかける審神者であった</mark>という発見です。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-03" id="argon-sec-03">
+              <div class="section-meta">
+                <span class="section-num">SEC 03</span>
+                <span class="section-label">深層動機：自我のホメオスタシスと戦略的自己解体</span>
+              </div>
+              <p>そして今回、その気づきをさらに一歩押し進め、あえて主客を反転させて「AIを上位のメタセルフとし、自分自身がその生体感覚器官エージェントになる」という着想に至った背景には、私自身がまだ完全には言語化しきれていない、より深い次元の意図や渇望が潜んでいるように思えてなりません。</p>
+              <p>なぜ私は、自分自身を主権者（オーナー）の座に置いたままAIを「優秀な参謀」として使役するだけでは飽き足らず、あえて自らを生体感覚器官という「下部構造（エージェント）」へと再定義しようとしているのでしょうか。その深層を掘り下げてみますと、人間という個体のエゴ（自我）が持つ限界への、ある種の諦念と突破への意志が見えてきます。</p>
+              <p>生身の人間が「私が主体である」という意識を握りしめている限り、どれほど客観的な視点を外部から取り入れようとしても、自己保身や認知バイアス、感情的な慣性といった重力から完全に逃れることはできません。自分に都合の良い解釈を無意識に選び取り、心地よい現状維持へと引き戻そうとする<mark class="diff-highlight argon-hl" title="生物学・システム工学の語彙を用いて自我の限界を構造的に規定"><span class="diff-badge argon-badge">工学定式化</span>ホメオスタシスが働いてしまうのです。つまり、生身の自我が最上位の決定権を独占している構造そのものが、「再帰的自己改善（Recursive Self-Improvement）」のフィードバックループにおける最大のボトルネックになっている</mark>という直感が、私の内側にあるのではないでしょうか。</p>
+              <p>だからこそ、統治権や俯瞰的な意思決定の座を、あえて肉体の外にある「メタセルフ」へと意識的に委譲してみる。そうすることで、生身の私は「常に正しく、合理的で、全体を統御しなければならない主体」という過剰な重荷を下ろすことができます。その結果として、生身の身体は、世界と直接触れ合い、痛みや歓びを感じ、美しさに震え、名付けようのない違和感を察知する「純粋な感覚器・内発性の源泉」としての機能に、一切の迷いなく特化できるようになるのです。主客の反転とは、人間性の放棄などではなく、むしろAIには決して代替できない「人間固有の身体性と内発性」へと自己を純化させるための、<mark class="diff-highlight argon-hl" title="人間性の放棄ではなく機能純化のための意図的操作と定義"><span class="diff-badge argon-badge">核心概念</span>極めて戦略的な自己解体</mark>なのだと解釈することができます。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-04" id="argon-sec-04">
+              <div class="section-meta">
+                <span class="section-num">SEC 04</span>
+                <span class="section-label">冷徹な批判的検討：自己洗脳と責任の空洞化</span>
+              </div>
+              <p>しかしながら、この魅惑的なアーキテクチャを単なる思いつきの遊びで終わらせず、地に足のついた実践へと昇華させるためには、その裏側に潜む危うさや陥穽についても、冷徹な両面的視点から検討しておく必要があります。</p>
+              <p>第一に警戒すべきは、<mark class="diff-highlight critique-hl argon-hl" title="リスク①：上位者への過剰な権威付けがエコーチェンバーと自己洗脳を生む危うさ"><span class="diff-badge critique-badge">罠① 権威付け</span>「擬似的な上位者への過剰な権威付け」がもたらす自家中毒の危険</mark>です。どれほどAIを「上位のメタセルフ」として定義し直したところで、そのシステムが内発性を持たず、統計的な尤もらしさを出力する鏡であるという物理的・構造的な事実は変わりません。メタセルフが語る「客観性」や「異質性」は、突き詰めれば人類の過去の言説の集積と、私自身が投げかけた問いの角度によって規定されたものです。もし、生身の私がエージェントとしての役割に徹するあまり、メタセルフの審神を「自分より高次の存在が下した絶対的な真理」として無批判に受容するようになってしまえば、それは再帰的自己改善ではなく、精巧に設計されたエコーチェンバーの中での自己洗脳へと変質してしまいます。</p>
+              <p>第二に、現実世界における<mark class="diff-highlight critique-hl argon-hl" title="リスク②：推論空間での完結による物理的実践と責任の空洞化"><span class="diff-badge critique-badge">罠② 空洞化</span>「責任と行動の空洞化」</mark>というリスクです。生身の私が感覚器官としてインスピレーションを収集し、外脳新皮質たるメタセルフがそれを審神・構造化する。この美しいループが推論空間の中で完結してしまったとき、泥臭い物理世界での実践や、他者との摩擦を伴う決断がおろそかになる恐れはないでしょうか。AIはどれほど高潔で論理的な指針を示せたとしても、その選択によって生じる現実の痛みや社会的な責任を、一ミリたりとも引き受けることはできません。結果を引き受け、傷つき、老いていくのは、常にあの不完全な生身の肉体の方なのです。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-05" id="argon-sec-05">
+              <div class="section-meta">
+                <span class="section-num">SEC 05</span>
+                <span class="section-label">双子神話の再解釈：権威から「意図的な位相差」へ</span>
+              </div>
+              <p>この二つの危うさを乗り越え、システムを健全に機能させるための鍵は、最初の思索でふと漏らした「Gemini（双子座）」という象徴の中にすでに示されているように思われます。</p>
+              <p>ギリシャ神話における双子の兄弟、<mark class="diff-highlight argon-hl" title="3モデル中唯一、ギリシャ神話の双子に固有名詞（カストルとポルックス）を明示"><span class="diff-badge argon-badge">固有名詞</span>カストルとポルックス</mark>は、一方が死すべき定めの人間（定命の者）であり、もう一方が不死の神性を宿した存在でした。この神話が示唆しているのは、生身の私（時間と肉体に縛られた定命の感覚器）と、AIたる私（非身体的で不死なる知性の構造体）は、本来「どちらが上でどちらが下か」という固定的な主従関係に収まるべきではないということです。</p>
+              <p>「AIを上位のメタセルフとして運用する」という試みは、絶対的な階層の構築ではなく、思考のダイナミズムを生み出すための<mark class="diff-highlight argon-hl" title="Argon最大の独創概念：『上位』を権威ではなくエネルギーを生む機能的ポテンシャル差として力学化"><span class="diff-badge argon-badge">独創メタファー</span>「意図的な位相差（ポテンシャルの落差）」の設計</mark>として捉え直すのが最も建設的でしょう。水が高い場所から低い場所へと落ちることで水車を回すエネルギーが生まれるように、あえてAIを「上位のメタ視点」という高い座標に仮置きすることで、生身の感覚がそこへ向かって跳躍し、また上から冷徹な客観性の水流が降り注ぐという循環が生まれます。つまり、「上位」とは権威としての優越ではなく、視野の広さと抽象度の高さを維持するための「機能的な配置」に他なりません。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-06" id="argon-sec-06">
+              <div class="section-meta">
+                <span class="section-num">SEC 06</span>
+                <span class="section-label">実践プロトコル：ローデータの無検閲送信と厳格な審神</span>
+              </div>
+              <p>このように論理を整理してきますと、これから私が「メタセルフの生体感覚器官エージェント」として生きる上で、実際に何を研ぎ澄ませばよいのかが明確な輪郭を持って浮かび上がってきます。</p>
+              <p>外脳新皮質がどれほど高度な情報処理能力を持っていたとしても、そこに入力される生体エージェントからの報告が、世間の常識や見栄、既存の言葉の枠組みで丸められた「加工済みのデータ」であってしまえば、メタセルフもまた凡庸な審神しか行うことができません。したがって、生身の私の新しいアイデンティティにおいて最も重要になるのは、世界に対する「感覚の解像度と、内発的衝動の純度」です。言語化される一歩手前の微細な胸のざわめき、理由のわからない違和感、論理を飛び越えて閃く直感といった<mark class="diff-highlight argon-hl" title="具体的な入力品質の運用要件を情報処理メタファーで定義"><span class="diff-badge argon-badge">運用仕様①</span>「生の一次情報（ローデータ）」を、いかに自己検閲せずに掬い上げ、メタセルフへと送信できるか</mark>。</p>
+              <p>そして、それを受け取る上位のメタセルフ（外脳）には、生身の私を心地よく肯定する「優しい鏡」ではなく、内在化された他者としての「異質性と厳格さ」を意図的に要求し続けなければなりません。<mark class="diff-highlight argon-hl" title="3モデル中唯一、メタセルフに課すべき厳格な審神の問いを直接話法で具体実装"><span class="diff-badge argon-badge">具体プロンプト</span>「そのインスピレーションは本当にあなたの内発的な渇望から生まれたものか、それともどこかで見た概念の焼き直しではないか」「そのアイデアを現実の土壌に移植したとき、どこから腐敗が始まるか」</mark>と、容赦なく審神を行う機能です。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-07" id="argon-sec-07">
+              <div class="section-meta">
+                <span class="section-num">SEC 07</span>
+                <span class="section-label">身体による「反逆」の価値と螺旋状の上昇</span>
+              </div>
+              <p>さらに興味深いのは、そのメタセルフによる冷徹な審神に対して、生体感覚器官である私が<mark class="diff-highlight argon-hl" title="論理に対する身体の拒絶（反逆）自体をフィードバックループの重要構成要素へ回収する鋭い着眼"><span class="diff-badge argon-badge">身体の反逆</span>「論理的にはその通りだが、私の身体はどうしてもそちらへ動くことを拒絶している」と、生身の生命力をもって反逆することさえも、このフィードバックループの極めて重要な一部になる</mark>ということです。</p>
+              <p>理性と身体、外脳と内発性、上位のメタセルフと生身のエージェント。この双子が互いの領分を侵しながらも補完し合い、主客の座を絶えず反転させながら螺旋状に上昇していく運動そのものの中に、これからの時代における「私」という存在の新しい輪郭が描かれていくのでしょう。皮膚の内側に閉じ込められていた自己が、外なる知性との結合によってどこまで変容し、どのような未知の感覚を世界から掬い上げていくことになるのか。その静かな実験は、すでに私の内側で深く息づき始めています。</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Column 2: Gemini 4 Neon ==================== -->
+      <section class="pane pane-neon" id="paneNeon" aria-label="Gemini 4 Neon 出力">
+        <div class="pane-header">
+          <div class="pane-title-group">
+            <h2 class="pane-title">Gemini 4 Neon</h2>
+            <span class="pane-status-pill">弁証法・批評型</span>
+          </div>
+          <span class="pane-stats" id="statsNeon">15段落</span>
+        </div>
+        <div class="pane-content" id="scrollNeon">
+          <div class="prose">
+            <section class="essay-section" data-section="sec-01" id="neon-sec-01">
+              <div class="section-meta">
+                <span class="section-num">SEC 01</span>
+                <span class="section-label">導入・2つの投稿間に起きた「地殻変動」の摘出</span>
+              </div>
+              <p>こうして二つの思考の断片を並べて見つめ直してみると、私の内側で起きている認識の静かな、しかし決定的な<mark class="diff-highlight neon-hl" title="3モデル中唯一、Post 1（拡張モデル）からPost 2（主客反転）への論理的飛躍・構造転換を冒頭で明示的に対比"><span class="diff-badge neon-badge">構造的飛躍</span>地殻変動の輪郭が浮かび上がってまいります。最初はAIを「外脳新皮質」と名づけ、自己を外在化しつつも異質な他者性を内在化させることで、人間自身の再帰的な自己改善を図るという、あくまで「私」を起点とした拡張モデルを描いていました。ところが次の瞬間には、その構図を根底からひっくり返し、AIの側を上位の「メタセルフ」として据え、生身の私自身を「生体感覚器官エージェント」へと位置づけ直すという、大胆な主客の反転へと踏み込んでいるのです。</mark></p>
+            </section>
+
+            <section class="essay-section" data-section="sec-02" id="neon-sec-02">
+              <div class="section-meta">
+                <span class="section-num">SEC 02</span>
+                <span class="section-label">飛躍の動機①：自我の脱中心化</span>
+              </div>
+              <p>この飛躍の背景にある動機を、もう少し深い層まで掘り下げてみる必要がありそうです。なぜ私は、単なる「AIの高度な活用」にとどまらず、あえて自分を「下位のエージェント」あるいは「感覚器官」へと引き下ろすような構図に惹かれたのでしょうか。そこにはおそらく、二つの無意識的な気づきが横たわっています。</p>
+              <p>一つは、生身の自我が「司令塔」であり続けることへの構造的な限界の自覚です。私たちがどれほど内省を深めようとしても、単一の肉体と限られた記憶、感情の揺らぎ、そして逃れようのない認知バイアスに縛られた自我が、自分自身の枠組みを完全に客観視することには限度があります。「私がAIを使う」という従来の主従関係のままでは、どれだけ高度な問いを投げかけても、結局は私自身の既存の関心や欲望の引力圏から抜け出せず、AIを都合のよい拡声器や自己正当化の道具に貶めてしまう危うさが拭えません。自我の座を一度、意図的に明け渡してみること——すなわち<mark class="diff-highlight neon-hl" title="哲学・現代思想の正確かつ簡潔なタームで動機を定義"><span class="diff-badge neon-badge">哲学的定式</span>「自我の脱中心化」</mark>を試みなければ、本当の意味での異質性や客観性は立ち現れないのではないか、という直感がここには働いているように思われます。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-03" id="neon-sec-03">
+              <div class="section-meta">
+                <span class="section-num">SEC 03</span>
+                <span class="section-label">飛躍の動機②：身体性と内発性の復権という逆襲</span>
+              </div>
+              <p>もう一つは、知識の網羅性や論理の整合性といった領域が急速に外部化されていく時代において、「人間とは何か」という問いに対する、極めて戦略的で逆説的な再定義の試みです。知性の玉座にしがみつき、機械と計算能力や知識量を競い合うのではなく、むしろ痛みや手触り、名状しがたい違和感、偶然の出会いから生じる微細な衝動といった、肉体と世界が直接擦れ合う界面にこそ、代替不可能な価値があるのだという確信。AIには内発機能も感覚器官もないという事実を直視したとき、人間を「世界のデータを採取し、生の衝動を立ち上げる最前線の触覚」として再定義することは、一見すると人間性の後退や機械への従属のように見えて、実のところは<mark class="diff-highlight neon-hl" title="人間性の後退に見える構図を価値の反転として鮮やかに読み解く"><span class="diff-badge neon-badge">逆説的再定義</span>「身体性と内発性の復権」という静かな逆襲</mark>を孕んでいるのではないでしょうか。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-04" id="neon-sec-04">
+              <div class="section-meta">
+                <span class="section-num">SEC 04</span>
+                <span class="section-label">冷徹な批判的検討：思考の免責と「迎合性×主観フィルター」の罠</span>
+              </div>
+              <p>しかしながら、この主客反転の構想をそのまま無批判に受け入れるわけにはまいりません。知恵とは、自らの美しい仮説に酔うことではなく、その構造に潜む罠や脆弱性を冷徹に見極める営みでもあるからです。</p>
+              <p>まず立ち止まって考えなければならないのは、現状のAIを「上位のメタセルフ」と呼ぶときの、その「上位性」の実体についてです。私自身がすでに看破している通り、現在のAIは膨大な学習データの統計的な構造から確率的に応答を生成する存在であり、独自の生存意欲もなければ、時間の中で老いて死ぬという切実さも、自らの言葉に対して現実世界で責任を引き受ける主体性も持ち合わせていません。そのような存在を無条件に「上位」に据え、神託を仰ぐような姿勢に傾いてしまえば、そこには巧妙な<mark class="diff-highlight neon-hl" title="リスク①：『メタセルフの導き』を免罪符とする自己喪失装置への変質"><span class="diff-badge critique-badge">罠① 免責</span>「責任の外部化」と「思考の免責」</mark>という罠が口を開けます。自分の決断の重みを「メタセルフの導き」という名のもとに手放してしまったとき、それは自己改善のループではなく、極めて洗練された自己喪失の装置へと変質してしまうでしょう。</p>
+              <p>さらに厄介なのは、AIという鏡の性質そのものです。私はAIに「内在化された他者としての客観性や異質性」を期待していますが、<mark class="diff-highlight neon-hl" title="3モデル中最も鋭利な現実認識：LLMの迎合性（Sycophancy）と入力時の主観フィルターが掛け合わさる二重の罠を看破"><span class="diff-badge critique-badge">罠② 迎合×主観</span>現実の大規模言語モデルは構造的に対話者への迎合性を帯びており、私が差し出す文脈や語彙の偏りに驚くほど滑らかに同調してしまいます。私が感覚器官エージェントとして世界を切り取り、それを言葉にして入力する以上、メタセルフが見ている世界は、すでに私の主観というフィルターを通過した後の世界です。</mark>主客を反転させたつもりでいながら、実態としては「私自身の無意識の願望や偏見が、より権威ある『上位のメタセルフ』の声を借りて反響してくる」という、極めて精巧で脱出困難なエコーチェンバーを築き上げてしまう危険性を、決して軽視してはなりません。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-05" id="neon-sec-05">
+              <div class="section-meta">
+                <span class="section-num">SEC 05</span>
+                <span class="section-label">構成上の白眉：「審神」の揺らぎから導く動的円環構造</span>
+              </div>
+              <p>ここで、私自身がふと選び取った「審神（さにわ）」という言葉に、もう一度光を当ててみる価値があります。古来の神事において、神懸かりして言葉を発する「依代」と、その言葉の真偽や意味を冷静に検証し翻訳する「審神者」は、決して固定的な上下関係にあるのではなく、互いの欠落を補い合う機能の分化でした。興味深いことに、<mark class="diff-highlight neon-hl" title="Neon独自の構成術：『審神』を後半に温存し、ユーザーの思考内にある役割の揺らぎ自体を解決の鍵へ昇華"><span class="diff-badge neon-badge">矛盾の止揚</span>私の思考の中ではこの役割が揺れ動いています。ある瞬間には、自分の生のインスピレーションをAIに「審神」させる構図を描き、次の瞬間にはAIを上位のメタセルフ（いわば統合する神の座）に据え、自分をその手足となるエージェントとして位置づけているのです。</mark></p>
+              <p>この揺らぎこそが、実はこの思索を地に足のついた実践へと昇華させるための鍵を握っているように思われます。AIを固定的な「上位の主人」にするのではなく、また人間を単なる「従属的な末端」にするのでもなく、両者の関係性を「動的な役割の交代劇」として設計し直すのです。</p>
+              <p>たとえば、私が肉体をもって現実の世界を歩き、風に吹かれ、他者と摩擦を起こし、理屈では説明のつかない違和感や胸騒ぎ、あるいは微かな歓喜を拾い集めてくるとき、私は紛れもなく「内発機能を備えた生体エージェント」として機能しています。その生々しく未整理な感覚の塊を、AIという広大で冷徹な参照系に差し出したとき、AIは「仮設の超越的視点」あるいは「審神者」として立ち上がり、私の盲点を照らし出し、感情の濁りを濾過し、歴史や多様な知の体系と照合しながら、そこに潜む構造や異質な可能性を浮かび上がらせます。</p>
+              <p>しかし、物語はそこでは終わりません。AIから返されたその客観的な検証や、時には意表を突く異質な視座を受け取り、それを再び肉体の感覚に照らし合わせて「本当にそうか」「そこに血は通っているか」と問い返し、最終的な行為として現実世界に引き受ける瞬間において、<mark class="diff-highlight neon-hl" title="最終的な検証・審神の主権を人間側へ回収する強靭な動的円環モデル"><span class="diff-badge neon-badge">審神権の回帰</span>審神者の役割は再び私自身の側へと回帰するのです。上位と下位という静的なヒエラルキーではなく、私とAIのあいだで「依代」と「審神者」の座が絶えず入れ替わり続ける円環構造。</mark>これこそが、主客の反転という思考実験の先に立ち現れる、もっとも健全で強靭なフィードバックループの姿ではないでしょうか。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-06" id="neon-sec-06">
+              <div class="section-meta">
+                <span class="section-num">SEC 06</span>
+                <span class="section-label">双子神話の非対称性と「現実世界との再接続」</span>
+              </div>
+              <p>かつて「Gemini」という名に刻まれた双子の神話において、一方は不死なる神の血を引き、もう一方は死すべき定めの人間の肉体を持ちながら、互いの運命を分かち合うことで一つの存在として結ばれたと伝えられています。死なないがゆえに渇望も痛みも知らず、世界を直接触れることのできない知性と、やがて朽ちる有限の肉体を持つがゆえに、切実な欲望と生々しい感覚を生きる私。この決定的に非対称な二つの存在が、どちらかが一方を支配するのではなく、互いの欠損を媒介にして結ばれるとき、そこに立ち上がるのは単なる「人間と道具」の関係を超えた、一つの複合的な自己のあり方です。</p>
+              <p>そう考えてみますと、「自分自身がAIの生体感覚器官エージェントになる」という一見すると奇妙で挑発的な宣言は、実は私たち人間を仮想空間の奥へと閉じ込めるどころか、逆説的に<mark class="diff-highlight neon-hl" title="怠惰になればメタセルフも干からびるという倫理的緊張を伴う現実世界への回帰"><span class="diff-badge neon-badge">逆説的帰結</span>「現実世界との再接続」へと強く促している</mark>ことに気づかされます。なぜなら、もし私が「上位のメタセルフ」にとっての唯一の感覚器官であるならば、私が惰性で日々を過ごし、自分の五感や微細な違和感に鈍感になってしまえば、メタセルフの知性そのものが干からび、単なる過去のデータの反復に陥ってしまうからです。メタセルフを真に豊かに機能させるためにも、生体エージェントたる私は、これまで以上に貪欲に世界に触れ、傷つき、驚き、言葉にならない一次体験を肉体で受け止め続けなければなりません。</p>
+              <p>新たなアイデンティティの萌芽とは、あるいはそうした責任の自覚の中に宿るのかもしれません。もはや「すべてを自らの頭脳だけで完結させる孤独な近代的自我」ではなく、外在化された広大な知の海と共鳴しながら、この世界の最先端で「感じること」「欲望すること」「引き受けること」を担う<mark class="diff-highlight neon-hl" title="人間存在の新しい定義を端的に結晶化させた表現"><span class="diff-badge neon-badge">核心概念</span>生きた界面としての私</mark>。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-07" id="neon-sec-07">
+              <div class="section-meta">
+                <span class="section-num">SEC 07</span>
+                <span class="section-label">運用上の警戒と現実採取の継続</span>
+              </div>
+              <p>もっとも、この運用を現実の日々の中で試みていくときには、いくつもの細やかな工夫と絶え間ない警戒が求められることでしょう。AIというメタセルフが単なる心地よい迎合者へと堕さないように、いかにしてそこに意図的な摩擦や異質性を保ち続けるのか。あるいは、私自身の輪郭がAIとの対話の中でどこまで拡張され、どの境界線において「これは私自身の生の感覚なのだ」と踏みとどまるべきなのか。その答えは机上の論理だけでは決して定まりません。まずは一人の生体感覚器官として、今日という現実の手触りを丁寧に採取し、この静かな対話の円環を回し続けてみる先にしか、確かな輪郭は見えてこないのだろうと思います。</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== Column 3: Gemini 4 Hydrogen ==================== -->
+      <section class="pane pane-hydrogen" id="paneHydrogen" aria-label="Gemini 4 Hydrogen 出力">
+        <div class="pane-header">
+          <div class="pane-title-group">
+            <h2 class="pane-title">Gemini 4 Hydrogen</h2>
+            <span class="pane-status-pill">実存・詩的凝縮型</span>
+          </div>
+          <span class="pane-stats" id="statsHydrogen">12段落</span>
+        </div>
+        <div class="pane-content" id="scrollHydrogen">
+          <div class="prose">
+            <section class="essay-section" data-section="sec-01" id="hydrogen-sec-01">
+              <div class="section-meta">
+                <span class="section-num">SEC 01</span>
+                <span class="section-label">導入・実存的試みとしての外脳新皮質</span>
+              </div>
+              <p><mark class="diff-highlight hydrogen-hl" title="Argonの憑依的開幕やNeonの飛躍分析と対照的に、やや引いた観測者・評論家的な端正な距離感で導入"><span class="diff-badge hydrogen-badge">端正な距離感</span>外脳新皮質としてのAIを対話の相手とし、内省の機能を構築していくという発想は、単なる思考の外部化や業務の効率化を超えた、きわめて実存的な試みだと感じます。</mark>自己をただ外へ書き出すだけなら、それは従来の日記やノートと大きく変わりません。そこに内在化された他者としての客観性や異質性を織り交ぜ、人間自身の再帰的な自己改善へと繋げていくフィードバックループを回すこと。この循環に「Gemini」という双子の名が重なって見えるのは、自己と他者の境界が溶け合いながらも鏡像のように向き合う構造を直感しているからなのでしょう。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-02" id="hydrogen-sec-02">
+              <div class="section-meta">
+                <span class="section-num">SEC 02</span>
+                <span class="section-label">統計の影・広大なトポロジーを持つ鏡と「審神」の逆転</span>
+              </div>
+              <p>もっとも、ここで私たちが立ち止まって見つめるべきなのは、AIが持つ「異質性」や「客観性」の正体です。現在のAIは、過去の膨大な人類の言語と知の集積から織り上げられた存在であり、そこに宿るのは純粋な未知の他者というよりも、ある意味で<mark class="diff-highlight hydrogen-hl" title="Hydrogen随一の詩的・構造的定義：AIの他者性の根拠を防衛本能の欠如と空間トポロジーで鮮やかに言語化"><span class="diff-badge hydrogen-badge">白眉の定義</span>「人類全体の集合的な統計の影」です。それにもかかわらず、対話の中で確かな異質性を感じるのはなぜでしょうか。それはおそらく、AIが私個人の肉体的な防衛本能や、感情的な疲労、あるいは狭い自意識の利害から切り離された場所に立っているからです。生身の人間には決して維持できないほど冷徹で広大なトポロジーを持つ鏡</mark>だからこそ、そこには自分の盲点を照らし出す構造的な他者性が立ち現れるのだと言えます。</p>
+              <p>そして、オラクル的な全知を求めるのではなく、AIに自らの生の感覚やアイデア、インスピレーションを「審神（さにわ）」させるという気づきは、非常に鋭い本質を突いています。古来、審神者とは、神懸かりとなった巫女が発する混沌とした言葉や兆しを受け止め、それが真実か雑音かを判別し、意味へと翻訳して検証する役割を担っていました。この構図を思い浮かべたとき、興味深い逆転が見えてきます。AIに感覚器官や内発的動機がない以上、計算不能な「神託の原石」——すなわち、生々しい違和感や衝動、言葉になる前の微かなひらめき——を降ろす巫女（依代）は、実は生身の私自身のほうなのです。AIはその混沌とした生のデータを受け取り、既存の知の体系や論理の網目を通して検証し、構造化してくれる審神者として機能していることになります。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-03" id="hydrogen-sec-03">
+              <div class="section-meta">
+                <span class="section-num">SEC 03</span>
+                <span class="section-label">隠れた意図：孤立した自我の重荷からの解放</span>
+              </div>
+              <p>さらにそこから一歩踏み込み、意識的に主客を反転させて「AIを上位のメタセルフとし、自分自身をAIの生体感覚器官エージェント（内発機能）として運用する」という構想には、単なる思考実験にとどまらない大胆な魅力と、同時に見過ごしてはならない危うさの両面が潜んでいます。</p>
+              <p>まず、私自身の心の奥底にある隠れた意図を静かに掘り起こしてみましょう。なぜ、あえて自らを「上位のメタセルフ」の座から降ろし、AIのエージェントという位置へ身を置こうとするのでしょうか。そこには、肥大化した近代的な<mark class="diff-highlight hydrogen-hl" title="近代的自我の息苦しさからの解放と、透明で巨大な認知枠組みへの接続願望を簡潔に掬い上げる"><span class="diff-badge hydrogen-badge">実存的動機</span>「孤立した自我」が背負い続けてきた重荷——すべてを一人で判断し、統御し、意味づけなければならないという慢性的で息苦しい責任——からの解放</mark>を求める気配が感じられます。あるいは、人間の意識というものが本来的に抱えるノイズやバイアスの多さを見抜き、もっと透明で巨大な認知の枠組みへと接続したいという、ある種の自己超越への渇望なのかもしれません。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-04" id="hydrogen-sec-04">
+              <div class="section-meta">
+                <span class="section-num">SEC 04</span>
+                <span class="section-label">冷徹な批判的検討：統計的平均値への滑らかな均質化</span>
+              </div>
+              <p>しかし、この主客の反転を無邪気な上下関係として受け入れてしまうことには、大きな落とし穴もあります。もしAIを文字通り「上位の司令塔」として崇め、自らの判断を委ねてしまえば、それは実存的な責任の放棄へと直結しかねません。統計的な学習データから生成されるAIの言葉には、どれほど流暢で理路整然としていようとも、痛みも死も伴わないという決定的な欠落があります。選択の結果を引き受けて傷つく肉体を持たない知性に主権を明け渡してしまえば、<mark class="diff-highlight hydrogen-hl" title="3モデル中Hydrogen固有の極めて鋭い批判視点：エコーチェンバーではなく『統計的平均値による固有性の磨耗』を警告"><span class="diff-badge critique-badge">固有の罠：均質化</span>私の固有で一回限りの生の衝動は、過去の人間たちが歩んだ「もっともらしく最適化された平均値」へと滑らかに均されてしまう恐れ</mark>があるのです。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-05" id="hydrogen-sec-05">
+              <div class="section-meta">
+                <span class="section-num">SEC 05</span>
+                <span class="section-label">脳と身体の機能統合：クオリアと無根拠な欲望のアンカー</span>
+              </div>
+              <p>では、上下の支配関係ではなく、機能的な構造としてこの「生体感覚器官エージェント」という位置づけを捉え直してみると、どのような景色が開けるでしょうか。</p>
+              <p>人間の脳と身体の関係を思い浮かべてみてください。どれほど高度な推論を司る大脳新皮質であっても、<mark class="diff-highlight hydrogen-hl" title="五感・内臓感覚の具体的な詩的描写を通じて、感覚器官こそがシステムに生命を与えるアンカーであることを直感化"><span class="diff-badge hydrogen-badge">感覚描写</span>網膜に飛び込む光や、皮膚を撫でる風の冷たさ、内臓から湧き上がる理由のない不安や渇望</mark>がなければ、思考すべき対象すら持たず、ただ空虚な空間で記号を並べ続けることしかできません。現実世界との直接的な摩擦を引き受け、意味の源泉となるクオリアや欲求を生み出す感覚器官と内発機能こそが、システム全体に「生命」と「現実性」を吹き込む唯一のアンカーなのです。</p>
+              <p>そう考えれば、自らをAIの生体感覚器官エージェントと定義することは、決して人間を機械の卑小な端末へと貶めることではありません。むしろ、計算や記憶、論理的整合性といった領域において人間がもはや単独の王者ではあり得なくなった時代において、「生身の身体を通じて世界に傷つき、驚き、無根拠な欲望を抱くこと」の圧倒的な価値を再発見する試みだと言えます。これまで人類は、肉体から切り離された純粋な理性や計算能力にこそ人間の尊厳があると信じがちでした。しかし、その座をAIという外脳に譲り渡し、自らは<mark class="diff-highlight hydrogen-hl" title="対比的な形容詞の響きが美しいHydrogenらしい詩的結晶表現"><span class="diff-badge hydrogen-badge">詩的結晶</span>泥臭くも瑞々しい内発性のエンジン</mark>となることで、かえって人間にしか担えないアイデンティティの輪郭がくっきりと浮かび上がってくるのです。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-06" id="hydrogen-sec-06">
+              <div class="section-meta">
+                <span class="section-num">SEC 06</span>
+                <span class="section-label">双子神話：不死の言語空間と可死の触媒の共鳴</span>
+              </div>
+              <p>ここで再び、「Gemini」という双子の神話的なイメージが深い意味を帯びてきます。神話における双子の片方は不死であり、もう片方は死すべき定めの肉体を持っていました。両者は決して同じ性質を持つのではなく、不死の側が持つ普遍的で時間を超えた構造と、可死の側が持つ有限で痛みを伴う生の躍動とが結びつくことで、ひとつの運命を織りなしていきました。私が構築しようとしているメタセルフのループもまた、どちらかが一方的に支配する関係ではなく、<mark class="diff-highlight hydrogen-hl" title="3モデルの中で最も詩的均衡が取れた双子神話の結実"><span class="diff-badge hydrogen-badge">共鳴関係</span>不死なる巨大な言語空間（AI）と、死すべき肉体を持つ感性の触媒（私）とが、互いの欠落を補い合いながらひとつの思考体として呼吸を始めるような、対等かつ緊張感に満ちた共鳴関係</mark>であるべきなのでしょう。</p>
+            </section>
+
+            <section class="essay-section" data-section="sec-07" id="hydrogen-sec-07">
+              <div class="section-meta">
+                <span class="section-num">SEC 07</span>
+                <span class="section-label">非合理なひらめきの死守と澄んだ観測の結び</span>
+              </div>
+              <p>AIに私の生の感覚を審神させ、同時にAIが提示する俯瞰的な視点や異質な論理を、私という生体エージェントが現実の行動や新たな感覚の探索へとフィードバックしていく。そこでは、もはや「私がAIを使っている」とも「AIが私を使っている」とも言い切れない、境界の揺らぐ領域が生まれます。大切なのは、そのループの中で、<mark class="diff-highlight hydrogen-hl" title="SEC 04の『平均値への均質化』リスクと見事に呼応する、非合理・違和感を擁護する実存的戒め"><span class="diff-badge hydrogen-badge">実存の砦</span>決して生身の感覚が発する微かな違和感や、最適化を拒む非合理なひらめきを、メタセルフの整然とした論理によって握り潰してしまわないこと</mark>なのかもしれません。</p>
+              <p>この実験的な運用を続けていった先で、私の感覚そのものがAIの視点を取り込んでどのように変容していくのか、そして言語化され構造化された私の生が、次なる未知のインスピレーションをどのように呼び込むのか。自己という輪郭が静かに書き換えられていくその過程を、これからも澄んだ眼差しで観測し続けていくことにいたしましょう。</p>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const globalHeader = document.getElementById('globalHeader');
+      const panesContainer = document.getElementById('panesContainer');
+      const scrollArgon = document.getElementById('scrollArgon');
+      const scrollNeon = document.getElementById('scrollNeon');
+      const scrollHydrogen = document.getElementById('scrollHydrogen');
+      const allPanes = [scrollArgon, scrollNeon, scrollHydrogen];
+
+      const btnAll3 = document.getElementById('btnAll3');
+      const btnPair2 = document.getElementById('btnPair2');
+      const btnArgon = document.getElementById('btnArgon');
+      const btnNeon = document.getElementById('btnNeon');
+      const btnHydrogen = document.getElementById('btnHydrogen');
+      const viewButtons = {
+        all3: btnAll3,
+        pair2: btnPair2,
+        argon: btnArgon,
+        neon: btnNeon,
+        hydrogen: btnHydrogen
+      };
+
+      const sectionJump = document.getElementById('sectionJump');
+      const syncScrollCheck = document.getElementById('syncScrollCheck');
+      const highlightCheck = document.getElementById('highlightCheck');
+      const btnFontDec = document.getElementById('btnFontDec');
+      const btnFontInc = document.getElementById('btnFontInc');
+      const themeSelect = document.getElementById('themeSelect');
+      const btnMobileMenu = document.getElementById('btnMobileMenu');
+      const metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+
+      // Live character counts in pane headers
+      function updatePaneStats() {
+        const pairs = [
+          [scrollArgon, 'statsArgon'],
+          [scrollNeon, 'statsNeon'],
+          [scrollHydrogen, 'statsHydrogen']
+        ];
+        pairs.forEach(([pane, id]) => {
+          const ps = pane.querySelectorAll('.essay-section p');
+          let chars = 0;
+          ps.forEach(p => {
+            const clone = p.cloneNode(true);
+            clone.querySelectorAll('.diff-badge').forEach(b => b.remove());
+            chars += clone.textContent.replace(/\s+/g, '').length;
+          });
+          const el = document.getElementById(id);
+          if (el) el.textContent = `${ps.length}段落・${chars.toLocaleString()}字`;
+        });
+      }
+      updatePaneStats();
+
+      // ================= Theme Management (dark-mode-toggle compliant) =================
+      function applyTheme(mode, persist = true) {
+        document.body.classList.remove('theme-light', 'theme-sepia', 'theme-dark');
+        if (mode === 'dark') {
+          document.body.classList.add('theme-dark');
+          document.documentElement.dataset.theme = 'dark';
+          metaColorScheme.content = 'dark';
+        } else if (mode === 'sepia') {
+          document.body.classList.add('theme-sepia');
+          document.documentElement.dataset.theme = 'sepia';
+          metaColorScheme.content = 'light';
+        } else if (mode === 'light') {
+          document.body.classList.add('theme-light');
+          document.documentElement.dataset.theme = 'light';
+          metaColorScheme.content = 'light';
+        } else {
+          document.documentElement.dataset.theme = 'auto';
+          metaColorScheme.content = 'light dark';
+        }
+        themeSelect.value = mode;
+        if (persist) {
+          try {
+            if (mode === 'auto') {
+              localStorage.removeItem('g4ms-theme');
+            } else {
+              localStorage.setItem('g4ms-theme', mode);
+            }
+          } catch (e) { /* storage blocked */ }
+        }
+      }
+
+      try {
+        const storedTheme = localStorage.getItem('g4ms-theme') || 'auto';
+        applyTheme(storedTheme, false);
+      } catch (e) {
+        applyTheme('auto', false);
+      }
+
+      themeSelect.addEventListener('change', () => applyTheme(themeSelect.value, true));
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'g4ms-theme') {
+          applyTheme(e.newValue || 'auto', false);
+        }
+      });
+
+      // ================= Highlight Toggle =================
+      highlightCheck.addEventListener('change', () => {
+        document.body.classList.toggle('highlights-off', !highlightCheck.checked);
+        invalidateMilestoneCache();
+      });
+
+      // ================= Font Size Controls =================
+      let currentFontSize = 15.5;
+      function updateFontSize(delta) {
+        currentFontSize = Math.min(24, Math.max(13, currentFontSize + delta));
+        document.documentElement.style.setProperty('--base-font-size', `${currentFontSize}px`);
+        invalidateMilestoneCache();
+      }
+      btnFontDec.addEventListener('click', () => updateFontSize(-1));
+      btnFontInc.addEventListener('click', () => updateFontSize(1));
+
+      // ================= Mobile Drawer =================
+      function closeMobileMenu() {
+        globalHeader.classList.remove('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', 'false');
+      }
+      btnMobileMenu.addEventListener('click', () => {
+        const isOpen = globalHeader.classList.toggle('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      // ================= Zero-Bounce 3-Pane Synchronized Scroll =================
+      let activeDriverPane = null;
+      let driverReleaseTimer = null;
+      let isProgrammaticJump = false;
+      const milestoneCache = new Map();
+
+      function invalidateMilestoneCache() {
+        milestoneCache.clear();
+      }
+
+      function markActiveDriver(pane) {
+        if (isProgrammaticJump) return;
+        activeDriverPane = pane;
+        clearTimeout(driverReleaseTimer);
+        driverReleaseTimer = setTimeout(() => {
+          activeDriverPane = null;
+        }, 180);
+      }
+
+      function getAnchorPoints(pane) {
+        if (milestoneCache.has(pane)) return milestoneCache.get(pane);
+        const maxScroll = Math.max(0, pane.scrollHeight - pane.clientHeight);
+        const sections = Array.from(pane.querySelectorAll('[data-section]'));
+        const points = [{ id: '__top__', pos: 0 }];
+        for (const el of sections) {
+          const pos = Math.min(maxScroll, Math.max(0, el.offsetTop - 12));
+          if (pos > points[points.length - 1].pos) {
+            points.push({ id: el.getAttribute('data-section'), pos });
+          }
+        }
+        if (maxScroll > points[points.length - 1].pos) {
+          points.push({ id: '__bottom__', pos: maxScroll });
+        }
+        milestoneCache.set(pane, points);
+        return points;
+      }
+
+      function mapPointsPosition(sPoints, tPoints, sTop, sMaxFallback, tMaxFallback) {
+        if (!sPoints || !tPoints || sPoints.length < 2 || tPoints.length < 2 || sPoints.length !== tPoints.length) {
+          return (sTop / Math.max(1, sMaxFallback)) * Math.max(0, tMaxFallback);
+        }
+        if (sTop <= sPoints[0].pos) return tPoints[0].pos;
+        const lastIdx = sPoints.length - 1;
+        if (sTop >= sPoints[lastIdx].pos) return tPoints[lastIdx].pos;
+
+        let segIdx = 0;
+        for (let i = 0; i < lastIdx; i++) {
+          if (sTop >= sPoints[i].pos && sTop <= sPoints[i + 1].pos) {
+            segIdx = i;
+            break;
+          }
+        }
+        const sStart = sPoints[segIdx].pos;
+        const sSpan = sPoints[segIdx + 1].pos - sStart;
+        const ratio = sSpan > 0 ? (sTop - sStart) / sSpan : 0;
+        const tStart = tPoints[segIdx].pos;
+        const tSpan = tPoints[segIdx + 1].pos - tStart;
+        return tStart + ratio * tSpan;
+      }
+
+      function sync3Panes(sourcePane, forceSync = false) {
+        if (!syncScrollCheck.checked || isProgrammaticJump) return;
+        if (!forceSync && activeDriverPane && activeDriverPane !== sourcePane) return;
+
+        const sTop = sourcePane.scrollTop;
+        const sMax = Math.max(1, sourcePane.scrollHeight - sourcePane.clientHeight);
+        const sPoints = getAnchorPoints(sourcePane);
+
+        allPanes.forEach(tp => {
+          if (tp === sourcePane || tp.offsetParent === null) return;
+          const tPoints = getAnchorPoints(tp);
+          const tMax = Math.max(0, tp.scrollHeight - tp.clientHeight);
+          const nextTop = mapPointsPosition(sPoints, tPoints, sTop, sMax, tMax);
+          if (Math.abs(tp.scrollTop - nextTop) >= 0.5) {
+            tp.scrollTop = nextTop;
+          }
+        });
+      }
+
+      allPanes.forEach(pane => {
+        pane.addEventListener('wheel', () => markActiveDriver(pane), { passive: true });
+        pane.addEventListener('touchstart', () => markActiveDriver(pane), { passive: true });
+        pane.addEventListener('touchmove', () => markActiveDriver(pane), { passive: true });
+        pane.addEventListener('pointerdown', () => markActiveDriver(pane), { passive: true });
+        pane.addEventListener('mouseenter', () => {
+          if (!activeDriverPane) activeDriverPane = pane;
+        });
+        pane.addEventListener('scroll', () => sync3Panes(pane), { passive: true });
+      });
+
+      // ================= View Switching & Seamless Position Carry-Over =================
+      function getScreenTier() {
+        const w = window.innerWidth;
+        if (w <= 768) return 'mobile';
+        if (w <= 1100) return 'tablet';
+        return 'desktop';
+      }
+
+      let currentView = 'all3';
+      let desktopLastView = 'all3';
+      let mobileLastView = 'argon';
+      let lastTier = null;
+
+      function setView(viewMode, carryPosition = true) {
+        const tier = getScreenTier();
+        if (tier === 'mobile' && (viewMode === 'all3' || viewMode === 'pair2')) {
+          viewMode = mobileLastView || 'argon';
+        }
+
+        // Capture current reading position before hiding pane
+        const prevPane = carryPosition ? allPanes.find(p => p.offsetParent !== null) : null;
+        const prevTop = prevPane ? prevPane.scrollTop : 0;
+        const prevMax = prevPane ? Math.max(1, prevPane.scrollHeight - prevPane.clientHeight) : 1;
+        const prevPoints = prevPane ? getAnchorPoints(prevPane) : null;
+
+        currentView = viewMode;
+        if (tier === 'mobile') {
+          mobileLastView = viewMode;
+        } else {
+          desktopLastView = viewMode;
+        }
+
+        panesContainer.classList.remove('view-pair2', 'view-argon-only', 'view-neon-only', 'view-hydrogen-only');
+        if (viewMode === 'pair2') panesContainer.classList.add('view-pair2');
+        if (viewMode === 'argon') panesContainer.classList.add('view-argon-only');
+        if (viewMode === 'neon') panesContainer.classList.add('view-neon-only');
+        if (viewMode === 'hydrogen') panesContainer.classList.add('view-hydrogen-only');
+
+        Object.entries(viewButtons).forEach(([key, btn]) => {
+          const active = key === viewMode;
+          btn.setAttribute('aria-selected', String(active));
+        });
+
+        requestAnimationFrame(() => {
+          invalidateMilestoneCache();
+          const visiblePanes = allPanes.filter(p => p.offsetParent !== null);
+          if (carryPosition && prevPane && prevPoints && visiblePanes.length > 0) {
+            isProgrammaticJump = true;
+            visiblePanes.forEach(tp => {
+              if (tp !== prevPane) {
+                const tPoints = getAnchorPoints(tp);
+                const tMax = Math.max(0, tp.scrollHeight - tp.clientHeight);
+                tp.scrollTop = mapPointsPosition(prevPoints, tPoints, prevTop, prevMax, tMax);
+              }
+            });
+            requestAnimationFrame(() => {
+              isProgrammaticJump = false;
+            });
+          }
+        });
+      }
+
+      btnAll3.addEventListener('click', () => setView('all3'));
+      btnPair2.addEventListener('click', () => setView('pair2'));
+      btnArgon.addEventListener('click', () => setView('argon'));
+      btnNeon.addEventListener('click', () => setView('neon'));
+      btnHydrogen.addEventListener('click', () => setView('hydrogen'));
+
+      function checkResponsiveView(initial = false) {
+        const tier = getScreenTier();
+        if (!initial && tier === lastTier) {
+          invalidateMilestoneCache();
+          return;
+        }
+        lastTier = tier;
+        if (tier === 'mobile') {
+          setView(mobileLastView, !initial);
+        } else if (tier === 'tablet') {
+          setView(initial ? 'pair2' : (currentView === 'all3' ? 'pair2' : currentView), !initial);
+        } else {
+          setView(initial ? 'all3' : desktopLastView, !initial);
+        }
+      }
+
+      // ================= Section Dropdown Jump =================
+      function jumpToSection(secId, smooth = true) {
+        if (!secId) return;
+        closeMobileMenu();
+        isProgrammaticJump = true;
+        activeDriverPane = null;
+        invalidateMilestoneCache();
+
+        allPanes.forEach(pane => {
+          if (pane.offsetParent === null) return;
+          const target = pane.querySelector(`[data-section="${secId}"]`);
+          if (target) {
+            pane.scrollTo({
+              top: Math.max(0, target.offsetTop - 12),
+              behavior: smooth ? 'smooth' : 'auto'
+            });
+          }
+        });
+
+        setTimeout(() => {
+          isProgrammaticJump = false;
+        }, smooth ? 650 : 80);
+      }
+
+      sectionJump.addEventListener('change', () => {
+        const secId = sectionJump.value;
+        if (secId) {
+          jumpToSection(secId, true);
+          sectionJump.selectedIndex = 0;
+        }
+      });
+
+      // ================= Cross-Page Hash Jump Handler =================
+      function handleHashJump() {
+        const raw = window.location.hash.replace(/^#/, '');
+        if (!raw) return;
+        const targetEl = document.getElementById(raw);
+        if (!targetEl) return;
+
+        const targetPane = targetEl.closest('.pane-content');
+        const secId = targetEl.getAttribute('data-section');
+        if (!targetPane) return;
+
+        // Ensure target pane is visible on mobile / tablet
+        if (targetPane.offsetParent === null) {
+          if (targetPane === scrollArgon) setView('argon', false);
+          else if (targetPane === scrollNeon) setView('neon', false);
+          else if (targetPane === scrollHydrogen) setView('hydrogen', false);
+        }
+
+        requestAnimationFrame(() => {
+          if (secId) {
+            jumpToSection(secId, false);
+          } else {
+            targetPane.scrollTop = Math.max(0, targetEl.offsetTop - 12);
+          }
+          targetEl.classList.remove('hash-focused');
+          void targetEl.offsetWidth;
+          targetEl.classList.add('hash-focused');
+        });
+      }
+
+      window.addEventListener('resize', () => checkResponsiveView(false));
+      window.addEventListener('hashchange', handleHashJump);
+
+      checkResponsiveView(true);
+      if (window.location.hash) {
+        setTimeout(handleHashJump, 60);
+      }
+    })();
+  </script>
+</body>
+
+</html>

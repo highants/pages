@@ -549,39 +549,158 @@
       box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
     }
 
+    /* Mobile Header Helpers (Hidden on Desktop) */
+    .title-mobile {
+      display: none;
+    }
+
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      margin-left: auto;
+    }
+
+    .btn-mobile-reader {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--primary);
+      text-decoration: none;
+      padding: 0.28rem 0.6rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-main);
+      background: var(--bg-card-subtle);
+      border: 1px solid var(--border);
+      padding: 0.26rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu[aria-expanded="true"] {
+      background: var(--primary-light);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
     @media (max-width: 768px) {
-      .critique-container {
-        padding: 1.6rem 1.2rem 4rem;
+      .global-header {
+        padding: 0.45rem 0.8rem;
       }
-      .hero-title {
-        font-size: 1.5rem;
+
+      .header-inner {
+        gap: 0.4rem;
       }
+
+      .nav-brand {
+        width: 100%;
+        gap: 0.45rem;
+      }
+
+      .btn-back {
+        padding: 0.22rem 0.48rem;
+        font-size: 0.75rem;
+      }
+
+      .btn-back .back-label {
+        display: none;
+      }
+
+      .page-title-wrap h1 {
+        font-size: 0.92rem;
+      }
+
+      .title-full,
+      .page-title-wrap .model-tag {
+        display: none;
+      }
+
+      .title-mobile {
+        display: inline;
+      }
+
+      .mobile-header-actions {
+        display: flex;
+      }
+
       .header-controls {
+        display: none;
         width: 100%;
         justify-content: flex-start;
+        padding-top: 0.45rem;
+        border-top: 1px dashed var(--border);
+        gap: 0.5rem;
+      }
+
+      .global-header.mobile-menu-open .header-controls {
+        display: flex;
+      }
+
+      .header-controls .btn-nav-reader {
+        display: none;
+      }
+
+      .header-controls #critiqueJump {
+        flex: 1 1 100%;
+        width: 100%;
+      }
+
+      .critique-container {
+        padding: 1.4rem 1.05rem 4rem;
+      }
+
+      .critique-hero {
+        padding: 1.4rem 1.3rem;
+        margin-bottom: 2rem;
+      }
+
+      .hero-title {
+        font-size: 1.4rem;
       }
     }
   </style>
 </head>
 <body>
   <!-- STICKY TOP HEADER -->
-  <header class="global-header">
+  <header class="global-header" id="globalHeader">
     <div class="header-inner">
       <div class="nav-brand">
-        <a href="index.html" class="btn-back">
+        <a href="index.html" class="btn-back" title="Pages目録へ戻る">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
-          Pages
+          <span class="back-label">Pages</span>
         </a>
         <div class="page-title-wrap">
           <h1>
-            『オデュッセイア』第1巻 翻訳の分析と批評
+            <span class="title-full">『オデュッセイア』第1巻 翻訳の分析と批評</span>
+            <span class="title-mobile">オデュッセイア第1巻 翻訳批評</span>
             <span class="model-tag">Gemini 3.8 Flash</span>
             <span class="model-tag plamo-tag">PLaMo-3-Translate-31B</span>
           </h1>
         </div>
+        <div class="mobile-header-actions">
+          <a href="sec_002-compare.html" class="btn-mobile-reader" title="3列並列リーダーを開く">
+            📖 リーダー
+          </a>
+          <button type="button" class="btn-mobile-menu" id="btnMobileMenu" aria-expanded="false" aria-controls="headerControls" title="章移動・文字サイズ・テーマ設定">
+            ⚙️ 設定
+          </button>
+        </div>
       </div>
 
-      <div class="header-controls">
+      <div class="header-controls" id="headerControls">
         <a href="sec_002-compare.html" class="btn-nav-reader">
           📖 3列並列リーダーを開く（原文・Gemini・PLaMo）
         </a>
@@ -933,15 +1052,32 @@
 
   <script>
     // Elements
+    const globalHeader = document.getElementById('globalHeader');
+    const btnMobileMenu = document.getElementById('btnMobileMenu');
     const critiqueJump = document.getElementById('critiqueJump');
     const btnFontInc = document.getElementById('btnFontInc');
     const btnFontDec = document.getElementById('btnFontDec');
     const themeSelect = document.getElementById('themeSelect');
 
+    function closeMobileMenu() {
+      if (globalHeader && btnMobileMenu) {
+        globalHeader.classList.remove('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    if (btnMobileMenu && globalHeader) {
+      btnMobileMenu.addEventListener('click', () => {
+        const isOpen = globalHeader.classList.toggle('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+
     // Quick-Jump Dropdown
     critiqueJump.addEventListener('change', (e) => {
       const targetId = e.target.value;
       if (!targetId) return;
+      closeMobileMenu();
       const el = document.getElementById(targetId);
       if (el) {
         el.scrollIntoView({ behavior: 'smooth', block: 'start' });

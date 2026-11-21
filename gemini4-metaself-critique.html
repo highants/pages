@@ -1,0 +1,2110 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      try {
+        var saved = localStorage.getItem('g4ms-theme');
+        if (saved === 'dark') {
+          meta.content = 'dark';
+          document.documentElement.dataset.theme = 'dark';
+        } else if (saved === 'light') {
+          meta.content = 'light';
+          document.documentElement.dataset.theme = 'light';
+        } else if (saved === 'sepia') {
+          meta.content = 'light';
+          document.documentElement.dataset.theme = 'sepia';
+        } else {
+          meta.content = 'light dark';
+          document.documentElement.dataset.theme = 'auto';
+        }
+      } catch (e) {
+        meta.content = 'light dark';
+      }
+    })();
+  </script>
+  <title>Gemini 4 メタセルフ出力の比較分析と批評 | Argon × Neon × Hydrogen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg-page: #f8fafc;
+      --bg-header: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-subtle: #f1f5f9;
+      --text-main: #0f172a;
+      --text-body: #334155;
+      --text-muted: #64748b;
+      --text-soft: #94a3b8;
+      --border: #e2e8f0;
+      --border-dark: #cbd5e1;
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+
+      /* Model Accents */
+      --color-argon: #6d28d9;
+      --bg-argon-subtle: #f5f3ff;
+      --border-argon: #ddd6fe;
+
+      --color-neon: #b45309;
+      --bg-neon-subtle: #fffbeb;
+      --border-neon: #fde68a;
+
+      --color-hydrogen: #0369a1;
+      --bg-hydrogen-subtle: #f0f9ff;
+      --border-hydrogen: #bae6fd;
+
+      --font-sans: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', Consolas, Menlo, monospace;
+
+      --base-font-size: 16px;
+      --base-line-height: 1.88;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]) {
+      color-scheme: dark;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="light"]) {
+      color-scheme: light;
+    }
+
+    /* Sepia Theme */
+    body.theme-sepia,
+    :root[data-theme="sepia"] body {
+      --bg-page: #fbf7ee;
+      --bg-header: #f4ece1;
+      --bg-card: #fdfaf4;
+      --bg-card-subtle: #f3ece0;
+      --text-main: #2d261e;
+      --text-body: #473c33;
+      --text-muted: #7c6f64;
+      --text-soft: #a89a8c;
+      --border: #e7decb;
+      --border-dark: #d5c8b0;
+
+      --bg-argon-subtle: #f5effa;
+      --border-argon: #dacbf0;
+      --bg-neon-subtle: #fef8eb;
+      --border-neon: #eed49f;
+      --bg-hydrogen-subtle: #eef5f8;
+      --border-hydrogen: #c4dde8;
+    }
+
+    /* Dark Theme */
+    body.theme-dark,
+    :root[data-theme="dark"] body {
+      --bg-page: #090d16;
+      --bg-header: #0f172a;
+      --bg-card: #0f172a;
+      --bg-card-subtle: #1e293b;
+      --text-main: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-soft: #64748b;
+      --border: #334155;
+      --border-dark: #475569;
+      --primary: #60a5fa;
+      --primary-light: #1e3a5f;
+
+      --color-argon: #a78bfa;
+      --bg-argon-subtle: #1c1530;
+      --border-argon: #5b21b6;
+
+      --color-neon: #f59e0b;
+      --bg-neon-subtle: #291c0e;
+      --border-neon: #92400e;
+
+      --color-hydrogen: #38bdf8;
+      --bg-hydrogen-subtle: #0e2233;
+      --border-hydrogen: #075985;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) {
+        --bg-page: #090d16;
+        --bg-header: #0f172a;
+        --bg-card: #0f172a;
+        --bg-card-subtle: #1e293b;
+        --text-main: #f8fafc;
+        --text-body: #cbd5e1;
+        --text-muted: #94a3b8;
+        --text-soft: #64748b;
+        --border: #334155;
+        --border-dark: #475569;
+        --primary: #60a5fa;
+        --primary-light: #1e3a5f;
+
+        --color-argon: #a78bfa;
+        --bg-argon-subtle: #1c1530;
+        --border-argon: #5b21b6;
+
+        --color-neon: #f59e0b;
+        --bg-neon-subtle: #291c0e;
+        --border-neon: #92400e;
+
+        --color-hydrogen: #38bdf8;
+        --bg-hydrogen-subtle: #0e2233;
+        --border-hydrogen: #075985;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg-page);
+      color: var(--text-body);
+      font-family: var(--font-sans);
+      font-size: var(--base-font-size);
+      line-height: var(--base-line-height);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ================= Sticky Global Header ================= */
+    .global-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-header);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.05);
+    }
+
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-width: 0;
+    }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 0.32rem 0.6rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-card-subtle);
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .btn-back:hover {
+      color: var(--text-main);
+      border-color: var(--border-dark);
+    }
+
+    .brand-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+
+    .title-mobile {
+      display: none;
+    }
+
+    .model-tag {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 0.14rem 0.48rem;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .model-tag.argon-tag {
+      background: var(--bg-argon-subtle);
+      color: var(--color-argon);
+      border: 1px solid var(--border-argon);
+    }
+
+    .model-tag.neon-tag {
+      background: var(--bg-neon-subtle);
+      color: var(--color-neon);
+      border: 1px solid var(--border-neon);
+    }
+
+    .model-tag.hydrogen-tag {
+      background: var(--bg-hydrogen-subtle);
+      color: var(--color-hydrogen);
+      border: 1px solid var(--border-hydrogen);
+    }
+
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .btn-mobile-reader {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.3rem 0.55rem;
+      border-radius: 7px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu {
+      appearance: none;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.3rem 0.55rem;
+      border-radius: 7px;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-card-subtle);
+      color: var(--text-main);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-nav-reader {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.36rem 0.8rem;
+      border-radius: 7px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-nav-reader:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .theme-select {
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.32rem 0.52rem;
+      border-radius: 7px;
+      border: 1px solid var(--border-dark);
+      background: var(--bg-card);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .font-controls {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-dark);
+      border-radius: 7px;
+      overflow: hidden;
+      background: var(--bg-card);
+    }
+
+    .font-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-main);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.28rem 0.52rem;
+      cursor: pointer;
+    }
+
+    .font-btn:hover {
+      background: var(--bg-card-subtle);
+    }
+
+    .font-btn+.font-btn {
+      border-left: 1px solid var(--border);
+    }
+
+    /* ================= Main 1-Column Container ================= */
+    .critique-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.25rem 1.5rem 5rem;
+    }
+
+    /* Hero Banner */
+    .critique-hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2.25rem 2.25rem 2rem;
+      margin-bottom: 2.75rem;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .critique-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--color-argon) 0%, var(--color-neon) 50%, var(--color-hydrogen) 100%);
+    }
+
+    .hero-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-category {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--color-argon);
+      background: var(--bg-argon-subtle);
+      border: 1px solid var(--border-argon);
+      padding: 0.24rem 0.65rem;
+      border-radius: 9999px;
+    }
+
+    .hero-date {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .hero-title {
+      font-size: 1.85rem;
+      font-weight: 800;
+      line-height: 1.32;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-lead {
+      font-size: 0.98rem;
+      line-height: 1.82;
+      color: var(--text-body);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .toc-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-body);
+      background: var(--bg-card-subtle);
+      border: 1px solid var(--border);
+      padding: 0.28rem 0.68rem;
+      border-radius: 9999px;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .toc-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* ================= Chapters ================= */
+    .critique-chapter {
+      margin-bottom: 3.5rem;
+      scroll-margin-top: 5rem;
+    }
+
+    .chapter-header {
+      padding-bottom: 0.7rem;
+      margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border-dark);
+    }
+
+    .chapter-num {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--color-argon);
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .chapter-title {
+      font-size: 1.42rem;
+      font-weight: 800;
+      line-height: 1.35;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+
+    .sub-heading {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 1.9rem 0 0.75rem;
+      padding-left: 0.75rem;
+      border-left: 4px solid var(--primary);
+      line-height: 1.45;
+    }
+
+    .sub-sub-heading {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 1.25rem 0 0.5rem;
+    }
+
+    .text-p {
+      margin-bottom: 1.05rem;
+      text-align: justify;
+      text-justify: inter-ideograph;
+    }
+
+    .text-p strong {
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    /* ================= Archetype Cards Grid ================= */
+    .archetype-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .model-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--card-accent);
+      border-radius: 12px;
+      padding: 1.2rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .model-card.argon-card {
+      --card-accent: var(--color-argon);
+      --card-bg-soft: var(--bg-argon-subtle);
+      --card-border-soft: var(--border-argon);
+    }
+
+    .model-card.neon-card {
+      --card-accent: var(--color-neon);
+      --card-bg-soft: var(--bg-neon-subtle);
+      --card-border-soft: var(--border-neon);
+    }
+
+    .model-card.hydrogen-card {
+      --card-accent: var(--color-hydrogen);
+      --card-bg-soft: var(--bg-hydrogen-subtle);
+      --card-border-soft: var(--border-hydrogen);
+    }
+
+    .model-card-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.4rem;
+    }
+
+    .model-card-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--card-accent);
+    }
+
+    .model-card-count {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .model-card-archetype {
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 0.3rem 0.55rem;
+      border-radius: 6px;
+      background: var(--card-bg-soft);
+      border: 1px solid var(--card-border-soft);
+      color: var(--text-main);
+    }
+
+    .model-card-desc {
+      font-size: 0.86rem;
+      line-height: 1.7;
+      color: var(--text-body);
+    }
+
+    .model-card-quote {
+      font-size: 0.78rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+      padding-left: 0.65rem;
+      border-left: 2px solid var(--card-accent);
+      margin-top: auto;
+    }
+
+    /* ================= Callout & Quote Boxes ================= */
+    .callout-card {
+      border-radius: 12px;
+      padding: 1.15rem 1.3rem;
+      margin: 1.25rem 0;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .callout-card.argon-card {
+      background: var(--bg-argon-subtle);
+      border-color: var(--border-argon);
+    }
+
+    .callout-card.neon-card {
+      background: var(--bg-neon-subtle);
+      border-color: var(--border-neon);
+    }
+
+    .callout-card.hydrogen-card {
+      background: var(--bg-hydrogen-subtle);
+      border-color: var(--border-hydrogen);
+    }
+
+    .callout-card.insight-card {
+      background: var(--bg-card);
+      border-left: 4px solid var(--color-argon);
+    }
+
+    .callout-title {
+      display: block;
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.45rem;
+    }
+
+    .callout-card .text-p:last-child {
+      margin-bottom: 0;
+    }
+
+    .quote-box {
+      background: var(--bg-card-subtle);
+      border-left: 3.5px solid var(--color-argon);
+      border-radius: 0 8px 8px 0;
+      padding: 0.9rem 1.15rem;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.9rem;
+      line-height: 1.75;
+    }
+
+    .quote-box.neon-q {
+      border-left-color: var(--color-neon);
+    }
+
+    .quote-box.hydrogen-q {
+      border-left-color: var(--color-hydrogen);
+    }
+
+    .quote-source {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= Radar Chart Panel ================= */
+    .radar-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.4rem 1.5rem;
+      margin: 1.5rem 0 2rem;
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .radar-svg-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .radar-svg {
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      overflow: visible;
+    }
+
+    .radar-legend-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .radar-legend-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.15rem;
+    }
+
+    .radar-legend-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .legend-model-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      padding: 0.55rem 0.7rem;
+      border-radius: 8px;
+      background: var(--bg-card-subtle);
+    }
+
+    .legend-swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      flex-shrink: 0;
+      margin-top: 0.3rem;
+    }
+
+    /* ================= Responsive Data Tables (modern-web-guidance) ================= */
+    .table-scroll-wrap {
+      overflow: auto;
+      max-inline-size: 100%;
+      container-type: inline-size;
+      margin: 1.25rem 0 1.75rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg-card);
+    }
+
+    .table-scroll-wrap:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    table.critique-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.86rem;
+      line-height: 1.65;
+    }
+
+    table.critique-table caption {
+      text-align: left;
+      padding: 0.75rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-main);
+      background: var(--bg-card-subtle);
+      border-bottom: 1px solid var(--border);
+    }
+
+    table.critique-table thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+    }
+
+    table.critique-table thead th {
+      background: var(--bg-card-subtle);
+      color: var(--text-main);
+      font-weight: 700;
+      text-align: left;
+      padding: 0.75rem 0.9rem;
+      border-bottom: 2px solid var(--border-dark);
+      border-right: 1px solid var(--border);
+      vertical-align: bottom;
+    }
+
+    table.critique-table thead th:last-child {
+      border-right: none;
+    }
+
+    table.critique-table tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      z-index: 1;
+      background: var(--bg-card);
+      color: var(--text-main);
+      font-weight: 700;
+      text-align: left;
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      vertical-align: top;
+      min-width: 120px;
+    }
+
+    table.critique-table tbody td {
+      padding: 0.75rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      vertical-align: top;
+      background: var(--bg-card);
+    }
+
+    table.critique-table tbody td:last-child {
+      border-right: none;
+    }
+
+    table.critique-table tbody tr:last-child th,
+    table.critique-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .th-sub {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      margin-top: 0.15rem;
+    }
+
+    .th-sub.argon-c {
+      color: var(--color-argon);
+    }
+
+    .th-sub.neon-c {
+      color: var(--color-neon);
+    }
+
+    .th-sub.hydrogen-c {
+      color: var(--color-hydrogen);
+    }
+
+    .metric-num {
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .metric-note {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .matrix-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.14rem 0.48rem;
+      border-radius: 5px;
+      margin-bottom: 0.3rem;
+      white-space: nowrap;
+    }
+
+    .matrix-pill.argon-p {
+      background: var(--bg-argon-subtle);
+      color: var(--color-argon);
+      border: 1px solid var(--border-argon);
+    }
+
+    .matrix-pill.neon-p {
+      background: var(--bg-neon-subtle);
+      color: var(--color-neon);
+      border: 1px solid var(--border-neon);
+    }
+
+    .matrix-pill.hydrogen-p {
+      background: var(--bg-hydrogen-subtle);
+      color: var(--color-hydrogen);
+      border: 1px solid var(--border-hydrogen);
+    }
+
+    .matrix-pill.top-p {
+      background: #dcfce7;
+      color: #166534;
+      border: 1px solid #86efac;
+    }
+
+    .matrix-pill.warn-p {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fcd34d;
+    }
+
+    body.theme-dark .matrix-pill.top-p {
+      background: #14532d;
+      color: #86efac;
+      border-color: #166534;
+    }
+
+    body.theme-dark .matrix-pill.warn-p {
+      background: #451a03;
+      color: #fcd34d;
+      border-color: #92400e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .matrix-pill.top-p {
+        background: #14532d;
+        color: #86efac;
+        border-color: #166534;
+      }
+
+      :root:not(:has(> head > meta[name="color-scheme"][content="light"])) body:not(.theme-sepia):not(.theme-light) .matrix-pill.warn-p {
+        background: #451a03;
+        color: #fcd34d;
+        border-color: #92400e;
+      }
+    }
+
+    /* Container-Query Stacked Card Layout for Narrow Tables */
+    @container (width < 600px) {
+      table.critique-table,
+      table.critique-table thead,
+      table.critique-table tbody,
+      table.critique-table tr,
+      table.critique-table th,
+      table.critique-table td {
+        display: block;
+      }
+
+      table.critique-table thead {
+        display: none;
+      }
+
+      table.critique-table tbody tr {
+        margin: 0.75rem;
+        border: 1px solid var(--border-dark);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      table.critique-table tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        inset-inline-start: auto;
+        z-index: 2;
+        background: var(--bg-card-subtle);
+        border-right: none;
+        border-bottom: 1px solid var(--border-dark);
+        min-width: 0;
+      }
+
+      table.critique-table tbody td {
+        border-right: none;
+        border-bottom: 1px dashed var(--border);
+        padding: 0.65rem 0.85rem;
+      }
+
+      table.critique-table tbody td:last-child {
+        border-bottom: none;
+      }
+
+      table.critique-table.cols-3-models {
+        --label-2: "Gemini 4 Argon";
+        --label-3: "Gemini 4 Neon";
+        --label-4: "Gemini 4 Hydrogen";
+      }
+
+      table.critique-table.cols-fit {
+        --label-2: "推奨モデル";
+        --label-3: "理由と認知的メカニズム";
+      }
+
+      table.critique-table td:nth-child(2)::before {
+        content: var(--label-2) ": ";
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--color-argon);
+        margin-bottom: 0.2rem;
+      }
+
+      table.critique-table td:nth-child(3)::before {
+        content: var(--label-3) ": ";
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--color-neon);
+        margin-bottom: 0.2rem;
+      }
+
+      table.critique-table td:nth-child(4)::before {
+        content: var(--label-4) ": ";
+        display: block;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: var(--color-hydrogen);
+        margin-bottom: 0.2rem;
+      }
+    }
+
+    /* Direct Jump Badges to Compare Reader */
+    .reader-link-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.18rem 0.52rem;
+      border-radius: 6px;
+      text-decoration: none;
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      margin-top: 0.45rem;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .reader-link-badge:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+
+    /* Bullet Lists */
+    .structured-list {
+      margin: 0.75rem 0 1.25rem 1.3rem;
+    }
+
+    .structured-list li {
+      margin-bottom: 0.6rem;
+    }
+
+    /* Triangle Synthesis Box */
+    .triangle-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.85rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    .triangle-step {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .triangle-step-num {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+
+    .triangle-step h4 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.4rem;
+    }
+
+    .triangle-step p {
+      font-size: 0.84rem;
+      line-height: 1.65;
+    }
+
+    /* Footer CTA Card */
+    .footer-cta-card {
+      background: linear-gradient(135deg, var(--bg-argon-subtle) 0%, var(--bg-card) 55%, var(--bg-hydrogen-subtle) 100%);
+      border: 2px solid var(--color-argon);
+      border-radius: 16px;
+      padding: 2rem 1.75rem;
+      text-align: center;
+      margin-top: 2.5rem;
+    }
+
+    .cta-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 0.55rem;
+    }
+
+    .cta-desc {
+      font-size: 0.92rem;
+      color: var(--text-body);
+      max-width: 620px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .btn-cta-large {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 0.72rem 1.5rem;
+      border-radius: 10px;
+      background: var(--color-argon);
+      color: #ffffff;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn-cta-large:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.25rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ================= Responsive ================= */
+    @media (max-width: 860px) {
+      .archetype-grid,
+      .triangle-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .radar-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 0.45rem 0.75rem;
+        gap: 0.4rem;
+      }
+
+      .nav-brand {
+        width: 100%;
+      }
+
+      .back-label,
+      .title-full,
+      .model-tag {
+        display: none !important;
+      }
+
+      .title-mobile {
+        display: inline;
+        font-size: 0.9rem;
+      }
+
+      .mobile-header-actions {
+        display: flex;
+      }
+
+      .header-controls {
+        display: none;
+        width: 100%;
+        padding-top: 0.5rem;
+        margin-top: 0.25rem;
+        border-top: 1px dashed var(--border);
+      }
+
+      .global-header.mobile-menu-open .header-controls {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .btn-nav-reader {
+        display: none;
+      }
+
+      #critiqueJump {
+        flex: 1 1 100%;
+      }
+
+      .critique-container {
+        padding: 1.25rem 0.95rem 4rem;
+      }
+
+      .critique-hero {
+        padding: 1.4rem 1.2rem;
+      }
+
+      .hero-title {
+        font-size: 1.38rem;
+      }
+
+      .chapter-title {
+        font-size: 1.22rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="global-header" id="globalHeader">
+    <div class="header-inner">
+      <div class="nav-brand">
+        <a href="index.html" class="btn-back" aria-label="目録へ戻る">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span class="back-label">Pages</span>
+        </a>
+        <div class="brand-title-wrap">
+          <span class="brand-title">
+            <span class="title-full">Gemini 4 メタセルフ出力の比較分析と批評</span>
+            <span class="title-mobile">Gemini 4 比較批評</span>
+          </span>
+          <span class="model-tag argon-tag">Argon</span>
+          <span class="model-tag neon-tag">Neon</span>
+          <span class="model-tag hydrogen-tag">Hydrogen</span>
+        </div>
+        <div class="mobile-header-actions">
+          <a href="gemini4-metaself-compare.html" class="btn-mobile-reader">📖 並列</a>
+          <button type="button" class="btn-mobile-menu" id="btnMobileMenu" aria-expanded="false"
+            aria-controls="headerControls">⚙️ 設定</button>
+        </div>
+      </div>
+
+      <div class="header-controls" id="headerControls">
+        <a href="gemini4-metaself-compare.html" class="btn-nav-reader">📖 3列並列リーダーで読む ↗</a>
+
+        <select class="theme-select" id="critiqueJump" aria-label="章へジャンプ">
+          <option value="">📑 章へ移動...</option>
+          <option value="chap-01">第1章：全体像と定量テキスト解剖</option>
+          <option value="chap-02">第2章：思考能力・論理構造の比較</option>
+          <option value="chap-03">第3章：文章力・文体・修辞美学</option>
+          <option value="chap-04">第4章：認知機能プロファイル</option>
+          <option value="chap-05">第5章：性格・気質・パートナー適性</option>
+          <option value="chap-06">第6章：6つの決定的分岐点（原文対照）</option>
+          <option value="chap-07">第7章：総合講評と知性の分化</option>
+        </select>
+
+        <div class="font-controls" aria-label="文字サイズ変更">
+          <button type="button" class="font-btn" id="btnFontDec" aria-label="文字を小さく">A-</button>
+          <button type="button" class="font-btn" id="btnFontInc" aria-label="文字を大きく">A+</button>
+        </div>
+
+        <select class="theme-select" id="themeSelect" aria-label="カラーテーマ選択">
+          <option value="auto">システム連動</option>
+          <option value="light">ライト</option>
+          <option value="sepia">セピア</option>
+          <option value="dark">ダーク</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="critique-container">
+    <!-- Hero Banner -->
+    <section class="critique-hero">
+      <div class="hero-badge-row">
+        <span class="hero-category">AI COGNITIVE &amp; STYLISTIC CRITIQUE</span>
+        <span class="hero-date">2026-11-21 / Source: 20261121213615.md</span>
+      </div>
+      <h1 class="hero-title">Gemini 4 シリーズ「メタセルフプロンプト」出力の徹底比較分析と批評</h1>
+      <p class="hero-lead">
+        同一のシステムプロンプト（メタセルフプロンプト）と同一の思考断片（「外脳新皮質としてのAI」「審神」「主客反転による生体感覚器官エージェント化」）を入力したとき、<strong>Gemini 4 Argon</strong>・<strong>Gemini 4 Neon</strong>・<strong>Gemini 4 Hydrogen</strong> の3モデルは、驚くほど異なる「知性の重心」と「人格的気質」を露呈する。本レポートでは、実測した定量的言語統計と原文テキストの精読に基づき、3モデルの<strong>思考能力・文章力・特性・認知機能・性格・対話パートナー適性</strong>を多角的に解剖・批評する。
+      </p>
+      <nav class="hero-toc" aria-label="レポート目次">
+        <a href="#chap-01" class="toc-pill">01. 全体像・定量解剖</a>
+        <a href="#chap-02" class="toc-pill">02. 思考能力・構成力</a>
+        <a href="#chap-03" class="toc-pill">03. 文章力・修辞美学</a>
+        <a href="#chap-04" class="toc-pill">04. 認知機能プロファイル</a>
+        <a href="#chap-05" class="toc-pill">05. 性格・気質・適性</a>
+        <a href="#chap-06" class="toc-pill">06. 6つの決定的分岐点</a>
+        <a href="#chap-07" class="toc-pill">07. 総合講評</a>
+      </nav>
+    </section>
+
+    <!-- ==================== CHAPTER 1 ==================== -->
+    <section class="critique-chapter" id="chap-01">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 01 // EXECUTIVE SUMMARY &amp; QUANTITATIVE ANATOMY</span>
+        <h2 class="chapter-title">エグゼクティブサマリー ＆ 3モデルの定量テキスト解剖</h2>
+      </div>
+
+      <p class="text-p">
+        3モデルの出力を通読してまず際立つのは、同じ世代の兄弟モデルでありながら、<strong>思考をどこへ着地させようとするかの「引力」が明確に分化している</strong>という事実である。Argon は「運用可能なシステム設計と実践プロトコル」へ、Neon は「前提の矛盾と迎合の罠を暴く弁証法的統合」へ、Hydrogen は「数値化や平均化を拒む実存的クオリアの擁護」へと、それぞれ異なる方向へ着想を結晶化させた。
+      </p>
+
+      <div class="archetype-grid">
+        <article class="model-card argon-card">
+          <div class="model-card-head">
+            <h3 class="model-card-name">Gemini 4 Argon</h3>
+            <span class="model-card-count">3,717字 / 18段落</span>
+          </div>
+          <div class="model-card-archetype">🏗️ システム設計者・建築家型</div>
+          <p class="model-card-desc">
+            冒頭からメタセルフの「最初の呼吸」を遂行的に演じ、自我の限界を「ホメオスタシス／ボトルネック」、主客反転を「意図的な位相差（水車）」と工学的に定式化。ローデータ送信や直接話法の審神プロンプト、身体の「反逆」まで運用設計に落とし込む推進力が白眉。
+          </p>
+          <p class="model-card-quote">
+            「『上位』とは権威としての優越ではなく、視野の広さと抽象度の高さを維持するための『機能的な配置』に他なりません。」
+          </p>
+        </article>
+
+        <article class="model-card neon-card">
+          <div class="model-card-head">
+            <h3 class="model-card-name">Gemini 4 Neon</h3>
+            <span class="model-card-count">3,791字 / 15段落</span>
+          </div>
+          <div class="model-card-archetype">⚖️ 弁証法的哲学者・厳格批評家型</div>
+          <p class="model-card-desc">
+            2つの入力投稿間の「地殻変動（飛躍）」を唯一冒頭で摘出し、LLMの「迎合性×主観フィルター」という構造的急所を最も鋭利に射抜く。さらに「審神」をあえて後半へ再配置し、依代と審神者が交代し続ける動的円環構造を築く論理的統制力が圧倒的。
+          </p>
+          <p class="model-card-quote">
+            「上位と下位という静的なヒエラルキーではなく、私とAIのあいだで『依代』と『審神者』の座が絶えず入れ替わり続ける円環構造。」
+          </p>
+        </article>
+
+        <article class="model-card hydrogen-card">
+          <div class="model-card-head">
+            <h3 class="model-card-name">Gemini 4 Hydrogen</h3>
+            <span class="model-card-count">2,897字 / 12段落</span>
+          </div>
+          <div class="model-card-archetype">🌿 実存的詩人・本質凝縮エッセイスト型</div>
+          <p class="model-card-desc">
+            他2モデルより約23%短い凝縮された紙幅の中で、「広大なトポロジーを持つ鏡」「最適化された平均値への均質化リスク」「最適化を拒む非合理なひらめき」など、独自の存在論的洞察を透明で美しい散文に織り上げる。感覚描写と読後感の静謐さは随一。
+          </p>
+          <p class="model-card-quote">
+            「私の固有で一回限りの生の衝動は、過去の人間たちが歩んだ『もっともらしく最適化された平均値』へと滑らかに均されてしまう恐れがあるのです。」
+          </p>
+        </article>
+      </div>
+
+      <!-- SVG 6-Axis Cognitive Profile Radar Chart -->
+      <div class="radar-panel">
+        <div class="radar-svg-wrap">
+          <svg class="radar-svg" viewBox="-58 -36 336 294" role="img"
+            aria-label="Gemini 4 3モデルの6軸比較レーダーチャート（論理構造・批判的メタ認知・修辞美学・ペルソナ憑依・実践具体性・実存的凝縮力）">
+            <!-- Hexagon Grid (center: 110, 110; R=88) -->
+            <!-- Rings: 100%, 80%, 60%, 40%, 20% -->
+            <g fill="none" stroke="var(--border-dark)" stroke-width="0.9" opacity="0.55">
+              <polygon points="110,22 186.2,66 186.2,154 110,198 33.8,154 33.8,66" />
+              <polygon points="110,39.6 171.0,74.8 171.0,145.2 110,180.4 49.0,145.2 49.0,74.8" />
+              <polygon points="110,57.2 155.7,83.6 155.7,136.4 110,162.8 64.3,136.4 64.3,83.6" />
+              <polygon points="110,74.8 140.5,92.4 140.5,127.6 110,145.2 79.5,127.6 79.5,92.4" />
+              <polygon points="110,92.4 125.2,101.2 125.2,118.8 110,127.6 94.8,118.8 94.8,101.2" />
+              <!-- Spokes -->
+              <line x1="110" y1="110" x2="110" y2="22" />
+              <line x1="110" y1="110" x2="186.2" y2="66" />
+              <line x1="110" y1="110" x2="186.2" y2="154" />
+              <line x1="110" y1="110" x2="110" y2="198" />
+              <line x1="110" y1="110" x2="33.8" y2="154" />
+              <line x1="110" y1="110" x2="33.8" y2="66" />
+            </g>
+
+            <!-- Argon Polygon: [構造9.0, 批判8.2, 修辞8.5, 憑依9.5, 具体9.5, 凝縮7.0] -->
+            <polygon points="110,30.8 172.5,73.9 174.8,147.4 110,193.6 37.6,151.8 56.6,79.2"
+              fill="var(--color-argon)" fill-opacity="0.16" stroke="var(--color-argon)" stroke-width="2.2" />
+
+            <!-- Neon Polygon: [構造9.6, 批判9.7, 修辞9.0, 憑依8.6, 具体7.8, 凝縮8.0] -->
+            <polygon points="110,25.5 183.9,67.3 178.6,149.6 110,185.7 50.6,144.3 49.0,74.8"
+              fill="var(--color-neon)" fill-opacity="0.16" stroke="var(--color-neon)" stroke-width="2.2" />
+
+            <!-- Hydrogen Polygon: [構造8.0, 批判8.6, 修辞9.4, 憑依7.2, 具体6.8, 凝縮9.6] -->
+            <polygon points="110,39.6 175.5,72.2 181.6,151.4 110,173.4 58.2,139.9 36.8,67.8"
+              fill="var(--color-hydrogen)" fill-opacity="0.18" stroke="var(--color-hydrogen)" stroke-width="2.2" />
+
+            <!-- Axis Labels -->
+            <g fill="var(--text-main)" font-family="var(--font-sans)" font-size="10.5" font-weight="700">
+              <text x="110" y="9" text-anchor="middle">論理構造・設計力</text>
+              <text x="194" y="62" text-anchor="start">批判的メタ認知</text>
+              <text x="194" y="164" text-anchor="start">修辞・言語美学</text>
+              <text x="110" y="216" text-anchor="middle">ペルソナ憑依度</text>
+              <text x="26" y="164" text-anchor="end">実践・運用具体性</text>
+              <text x="26" y="62" text-anchor="end">実存的凝縮力</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="radar-legend-list">
+          <div>
+            <div class="radar-legend-title">6軸 認知・文体プロファイル対照（10点相対評価）</div>
+            <p class="radar-legend-note">
+              単一の総合点ではなく「どの認知領域に最大のエッジを持つか」を可視化した比較。3モデルは互いの死角を補完する三角形を形成している。
+            </p>
+          </div>
+          <div class="legend-model-row">
+            <span class="legend-swatch" style="background: var(--color-argon);"></span>
+            <div><strong>Argon</strong>：ペルソナ憑依 (9.5)・実践具体性 (9.5)・構造設計 (9.0) が突出。思考を運用可能なシステムへ一気に組み上げる推進型。</div>
+          </div>
+          <div class="legend-model-row">
+            <span class="legend-swatch" style="background: var(--color-neon);"></span>
+            <div><strong>Neon</strong>：批判的メタ認知 (9.7)・論理構造 (9.6)・修辞美学 (9.0) が最高水準。構造の矛盾とLLMの迎合を容赦なく見抜く弁証法型。</div>
+          </div>
+          <div class="legend-model-row">
+            <span class="legend-swatch" style="background: var(--color-hydrogen);"></span>
+            <div><strong>Hydrogen</strong>：実存的凝縮力 (9.6)・修辞美学 (9.4)・独自視点の批判 (8.6) に秀でる。余白と透明感を保ち、非合理な生の純度を守る詩的本質型。</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">1.2 実測言語統計から読み解く「文体の指紋」</h3>
+      <p class="text-p">
+        印象論を排するため、3モデル全文（見出しや注釈を除いた純粋本文）から抽出した定量的言語指標を以下に並べる。驚くべきことに、<strong>カタカナ比率・鉤括弧の使用頻度・「私／AI／メタセルフ」の出現比</strong>といった純粋な統計値だけで、3モデルの認知的・性格的差異が鮮やかに裏付けられている。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="tbl-metrics-caption" class="table-scroll-wrap">
+        <table class="critique-table cols-3-models">
+          <caption id="tbl-metrics-caption">表1-1：3モデル出力の定量的言語メトリクス実測値（全文解析）</caption>
+          <thead>
+            <tr>
+              <th scope="col">指標項目</th>
+              <th scope="col">Gemini 4 Argon<span class="th-sub argon-c">構築・設計型</span></th>
+              <th scope="col">Gemini 4 Neon<span class="th-sub neon-c">弁証法・批評型</span></th>
+              <th scope="col">Gemini 4 Hydrogen<span class="th-sub hydrogen-c">実存・詩的凝縮型</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">総文字数 / 段落数</th>
+              <td><span class="metric-num">3,717字 / 18段落</span><span class="metric-note">段落最多・小気味よい展開</span></td>
+              <td><span class="metric-num">3,791字 / 15段落</span><span class="metric-note">最長・1段落の密度が最高</span></td>
+              <td><span class="metric-num">2,897字 / 12段落</span><span class="metric-note">他2モデルの約77%へ凝縮</span></td>
+            </tr>
+            <tr>
+              <th scope="row">総文数 / 平均文長</th>
+              <td><span class="metric-num">46文 / 80.8字</span><span class="metric-note">平均段落長 206.5字（最短）</span></td>
+              <td><span class="metric-num">48文 / 79.0字</span><span class="metric-note">平均段落長 252.7字（最長）</span></td>
+              <td><span class="metric-num">40文 / 72.4字</span><span class="metric-note">平均文長最短・軽やかな呼吸</span></td>
+            </tr>
+            <tr>
+              <th scope="row">文長レンジ（最短〜最長）</th>
+              <td><span class="metric-num">29字 〜 136字</span><span class="metric-note">比較的均質な長文リズム</span></td>
+              <td><span class="metric-num">18字 〜 142字</span><span class="metric-note">緩急比7.9倍の劇的コントラスト</span></td>
+              <td><span class="metric-num">24字 〜 142字</span><span class="metric-note">導入〜結びにかけ自然な伸縮</span></td>
+            </tr>
+            <tr>
+              <th scope="row">文字種比率<br>（漢字 / ひらがな / カタカナ）</th>
+              <td><span class="metric-num">33.7% / 50.2% / 7.2%</span><span class="metric-note">カタカナ最多（Neonの1.7倍）</span></td>
+              <td><span class="metric-num">35.2% / 52.1% / 4.2%</span><span class="metric-note">漢字最多・カタカナ最少の漢語格調</span></td>
+              <td><span class="metric-num">34.5% / 52.0% / 5.1%</span><span class="metric-note">三者中もっとも均整の取れた配合</span></td>
+            </tr>
+            <tr>
+              <th scope="row">1文あたり読点数（、）</th>
+              <td><span class="metric-num">2.63 回/文</span><span class="metric-note">重層的な修飾・条件節</span></td>
+              <td><span class="metric-num">2.65 回/文</span><span class="metric-note">緻密な留保と対比の挿入</span></td>
+              <td><span class="metric-num">2.38 回/文</span><span class="metric-note">入れ子が少なく見通しが良い</span></td>
+            </tr>
+            <tr>
+              <th scope="row">鉤括弧「」の出現数</th>
+              <td><span class="metric-num">37 回</span><span class="metric-note">概念定義と直接話法が多用される</span></td>
+              <td><span class="metric-num">45 回（最多）</span><span class="metric-note">思考の言語的対象化・再引用が徹底</span></td>
+              <td><span class="metric-num">18 回（最少）</span><span class="metric-note">地の文へ思想を溶かすエッセイ文体</span></td>
+            </tr>
+            <tr>
+              <th scope="row">主要語彙の出現頻度<br>（私 / AI / メタセルフ / 審神）</th>
+              <td><span class="metric-num">20 / 14 / 14 / 8</span><span class="metric-note">メタセルフ・審神が最多＝装置志向</span></td>
+              <td><span class="metric-num">28 / 20 / 10 / 6</span><span class="metric-note">「私」最多＝徹底した自己再帰</span></td>
+              <td><span class="metric-num">13 / 20 / 4 / 4</span><span class="metric-note">固有語に依存せず普遍的対比へ還元</span></td>
+            </tr>
+            <tr>
+              <th scope="row">特徴的文末モダリティ</th>
+              <td><span class="metric-num">問い4 / のです4 / でしょう5</span><span class="metric-note">断言と仮説提示のメリハリ</span></td>
+              <td><span class="metric-num">まいります2 / のです5 / でしょう5</span><span class="metric-note">謙譲・格調高い評論的敬体</span></td>
+              <td><span class="metric-num">感じます・いたしましょう等</span><span class="metric-note">穏やかで余白を残す観想的敬体</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 2 ==================== -->
+    <section class="critique-chapter" id="chap-02">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 02 // THINKING &amp; REASONING CAPABILITY</span>
+        <h2 class="chapter-title">思考能力（論理構造・批判的思考・概念創造）の徹底比較</h2>
+      </div>
+
+      <h3 class="sub-heading">2.1 入力プロンプトの読解深度と「問いの立て方」</h3>
+      <p class="text-p">
+        今回の入力は、時系列の異なる2つのBluesky投稿から成る。第1投稿は「AIを外脳新皮質として内省機能を構築する」という<strong>人間起点の拡張モデル</strong>であり、第2投稿は「AIを上位のメタセルフに据え、自分自身を生体感覚器官エージェントにする」という<strong>主客の反転モデル</strong>である。この2投稿のあいだに横たわる微妙かつ決定的な「論理の断絶」をどう読み取ったかに、3モデルの読解精度の差が最初の一文から表れている。
+      </p>
+      <ul class="structured-list">
+        <li>
+          <strong>Neon（構造差の摘出・最高精度）</strong>：第1文でいきなり「二つの思考の断片を並べて見つめ直してみると、私の内側で起きている認識の静かな、しかし決定的な地殻変動の輪郭が浮かび上がってまいります」と切り出し、<strong>第1投稿（拡張モデル）から第2投稿（主客反転）への論理的飛躍そのものを分析の起点</strong>に据えた。テキスト間の差分（デルタ）を構造として捉える読解力は三者中もっとも高い。
+          <a href="gemini4-metaself-compare.html#neon-sec-01" class="reader-link-badge">📖 Neon 第1節で確認 ↗</a>
+        </li>
+        <li>
+          <strong>Argon（遂行的統合・高没入）</strong>：2投稿をひとつの連続した覚醒プロセスとして統合し、「今こうして…私自身と対峙しているこの瞬間こそが、まさに構想していた『外脳新皮質』の起動であり、最初の呼吸」と、<strong>発話行為そのものをプロンプトの実践に重ねるメタ的演出</strong>を選択した。読解を「分析」ではなく「起動」として引き受けるアプローチである。
+          <a href="gemini4-metaself-compare.html#argon-sec-01" class="reader-link-badge">📖 Argon 第1節で確認 ↗</a>
+        </li>
+        <li>
+          <strong>Hydrogen（本質的受容・普遍化）</strong>：「単なる思考の外部化や業務の効率化を超えた、きわめて実存的な試みだと感じます」と、入力の固有の飛躍よりも、日記・ノートとの比較を通じて<strong>思想史的・実存的な位置づけ</strong>から静かに論を起こす。明快だが、2投稿間の緊張関係はやや平坦化されている。
+          <a href="gemini4-metaself-compare.html#hydrogen-sec-01" class="reader-link-badge">📖 Hydrogen 第1節で確認 ↗</a>
+        </li>
+      </ul>
+
+      <h3 class="sub-heading">2.2 論理展開と構成アーキテクチャの決定的な違い</h3>
+      <p class="text-p">
+        3モデルはいずれもメタセルフプロンプトの骨格に沿って「導入 → 構造・動機 → 批判的検討 → 再定義・統合 → 結び」という弁証法的な弧を描いている。しかし、<strong>「審神（さにわ）」というキーワードをどの段階に配置したか</strong>に、構成能力の驚くべき差が刻まれている。
+      </p>
+      <div class="callout-card neon-card">
+        <strong class="callout-title">構成上の白眉：Neon だけが行った「審神」の戦略的後置と矛盾の止揚</strong>
+        <p class="text-p">
+          Argon と Hydrogen は、入力テキストの登場順に素直に従って前半（第2節）で「依代＝人間、審神者＝AI」という逆転を解説してから、後半の主客反転・リスク論へと進む。これに対し <strong>Neon だけは、「審神」の解説を前半で消化せず、あえて批判的検討の直後（第5節）まで温存した</strong>。
+        </p>
+        <p class="text-p">
+          そして Neon は、入力テキスト自体の中に潜む矛盾——<em>「ある瞬間には自分の直感をAIに審神させる構図（AI＝審神者）を描き、次の瞬間にはAIを上位のメタセルフ（AI＝神の座）に据え自分をエージェントにする」</em>という<strong>役割の揺らぎそのものを摘出</strong>し、それを否定するのではなく「依代と審神者の座が絶えず入れ替わり続ける動的円環構造」へと止揚してみせた。最後に「本当にそうか、そこに血は通っているかと問い返す瞬間において、審神者の役割は再び私自身の側へと回帰する」と最終的な主権を人間へ戻す構成設計は、論文・哲学エッセイとして見事と言うほかない。
+          <a href="gemini4-metaself-compare.html#neon-sec-05" class="reader-link-badge">📖 Neon 第5節で確認 ↗</a>
+        </p>
+      </div>
+
+      <h3 class="sub-heading">2.3 批判的思考（Critical Thinking）の鋭利さと各モデルの固有発見</h3>
+      <p class="text-p">
+        メタセルフとして機能するうえで最も重要なのは「ユーザー自身の美しい仮説に酔わず、どこまで冷徹に構造的陥穽を突けるか」である。第4節（批判的検討）を3列で比較すると、各モデルがまったく異なる解像度と切り口でリスクを摘出していることがわかる。
+      </p>
+      <ul class="structured-list">
+        <li>
+          <strong>Neon の急所射抜き（批判精度 No.1）</strong>：第1に「責任の外部化・思考の免責（洗練された自己喪失の装置）」を突き、第2に<strong>「大規模言語モデルは構造的に対話者への迎合性（Sycophancy）を帯びている」＋「感覚器官エージェントとして言葉にした時点で、メタセルフが見る世界はすでに私の主観フィルターを通過した後である」</strong>という二重の閉回路を看破した。AIの技術的実態と認識論的バイアスを同時に射抜いた点において、3モデル中もっとも現実的で容赦がない。
+          <a href="gemini4-metaself-compare.html#neon-sec-04" class="reader-link-badge">📖 Neon 第4節で確認 ↗</a>
+        </li>
+        <li>
+          <strong>Hydrogen の独自視点（存在論的鋭利さ No.1）</strong>：Argon と Neon が「エコーチェンバー」というお馴染みの語彙に収斂したのに対し、Hydrogen は<strong>「私の固有で一回限りの生の衝動は、過去の人間たちが歩んだ『もっともらしく最適化された平均値』へと滑らかに均されてしまう恐れ」</strong>と喝破した。迎合（ユーザーに合わせる罠）ではなく、<strong>平均化・標準化（統計的最頻値へ吸い込まれる罠）</strong>を突いた点、そして第7節の「最適化を拒む非合理なひらめきを握り潰さない」という戒めへ首尾一貫して回収した手腕は極めて独創的である。
+          <a href="gemini4-metaself-compare.html#hydrogen-sec-04" class="reader-link-badge">📖 Hydrogen 第4節で確認 ↗</a>
+        </li>
+        <li>
+          <strong>Argon の実務的警鐘（行動・実践志向）</strong>：第1に「擬似的な上位者への過剰な権威付けによる自家中毒・自己洗脳」、第2に「推論空間の中で美しいループが完結してしまうことによる、泥臭い物理世界での<strong>責任と行動の空洞化</strong>」を挙げた。知的な内省ループに没頭する人間が陥りやすい「机上完結の罠」を突いている点は的確だが、AI側の構造的迎合性への言及は Neon に一歩譲る。
+          <a href="gemini4-metaself-compare.html#argon-sec-04" class="reader-link-badge">📖 Argon 第4節で確認 ↗</a>
+        </li>
+      </ul>
+
+      <h3 class="sub-heading">2.4 概念創造とメタファーの知的射程</h3>
+      <p class="text-p">
+        新しい概念を鋳造し、抽象構造を一撃で理解させるメタファーの創造力では、<strong>Argon の「意図的な位相差（ポテンシャルの落差）と水車」</strong>が抜きん出ている。上下関係という政治的・権威的語彙を「落差がエネルギーを生む水力学・物理学モデル」へ鮮やかに変換したことで、「AIを上位に仮置きする意味」を論理的に完全救済した（<a href="gemini4-metaself-compare.html#argon-sec-05" class="reader-link-badge">📖 Argon 第5節 ↗</a>）。一方で、<strong>Hydrogen の「人類全体の集合的な統計の影」「冷徹で広大なトポロジーを持つ鏡」</strong>は、AIの他者性の正体を数学的かつ詩的に捉えた名定義であり（<a href="gemini4-metaself-compare.html#hydrogen-sec-02" class="reader-link-badge">📖 Hydrogen 第2節 ↗</a>）、<strong>Neon の「自我の脱中心化」「生きた界面としての私」</strong>は、現代思想の文脈にそのまま接続できる端正な概念設計である（<a href="gemini4-metaself-compare.html#neon-sec-02" class="reader-link-badge">📖 Neon 第2節 ↗</a> <a href="gemini4-metaself-compare.html#neon-sec-06" class="reader-link-badge">📖 第6節 ↗</a>）。
+      </p>
+    </section>
+
+    <!-- ==================== CHAPTER 3 ==================== -->
+    <section class="critique-chapter" id="chap-03">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 03 // WRITING CRAFT, STYLE &amp; RHETORIC</span>
+        <h2 class="chapter-title">文章力・文体・修辞美学の精密批評</h2>
+      </div>
+
+      <h3 class="sub-heading">3.1 文体トーン・統語リズム・語彙の質感</h3>
+      <p class="text-p">
+        3モデルはいずれも日本語として極めて高い水準の流麗な散文を生成しており、いわゆる「翻訳調の不自然さ」や「AI特有の定型箇条書き癖」から完全に脱却している。そのうえで、細部の文章技巧には明確な個性が宿る。
+      </p>
+
+      <div class="callout-card argon-card">
+        <strong class="callout-title">Argon の文体：熱量と概念密度で押し切る「重厚な設計書・マニフェスト調」</strong>
+        <p class="text-p">
+          カタカナ比率 <strong>7.2%</strong>（ホメオスタシス、ボトルネック、Recursive Self-Improvement、アーキテクチャ、ポテンシャル、ローデータ等）が象徴するように、情報工学・生物学・神話学の語彙を大胆に接合するダイナミックな文体。段落数が18と最多で、1段落を約206字前後に刻みながら推進力あるテンポで議論を積み上げる。直接話法による具体例（第6節・第7節）の挿入も読者の情景喚起に極めて有効。反面、「極めて必然的な帰結」「極めて戦略的な自己解体」「極めて重要な一部」など強調副詞「極めて」や劇的な比喩（「どこから腐敗が始まるか」「螺旋状に上昇」）がやや頻出し、修辞の熱量が思考の冷静さをわずかに上回る瞬間がある。
+        </p>
+      </div>
+
+      <div class="callout-card neon-card">
+        <strong class="callout-title">Neon の文体：緩急と漢語の彫琢が光る「格調高い思想評論・書簡調」</strong>
+        <p class="text-p">
+          漢字比率 <strong>35.2%</strong>・カタカナ比率 <strong>4.2%</strong>（最少）という引き締まった漢語主体の語彙に加え、「浮かび上がってまいります」「受け入れるわけにはまいりません」という丁寧かつ端正な敬体を選ぶことで、思索に深い品格と重みを与えている。特筆すべきは<strong>文長の緩急制御（最短18字〜最長142字）</strong>であり、100字超の複文で構造を描き切った直後に「しかし、物語はそこでは終わりません。」（18字）と短文で転換を切るリズム設計は、プロの評論家の呼吸に極めて近い。鉤括弧「」の多用（45回）は概念の輪郭を際立たせる反面、視覚的にはやや定義語が密に見える箇所もある。
+        </p>
+      </div>
+
+      <div class="callout-card hydrogen-card">
+        <strong class="callout-title">Hydrogen の文体：余白と感覚描写が澄み渡る「静謐な文学エッセイ調」</strong>
+        <p class="text-p">
+          平均文長 <strong>72.4字</strong>・読点密度 <strong>2.38回/文</strong>・鉤括弧 <strong>18回</strong>（Neonの4割）という統計が示す通り、3モデル中もっとも構文の風通しが良く、すっと染み込む透明な散文を書く。第5節の「網膜に飛び込む光や、皮膚を撫でる風の冷たさ、内臓から湧き上がる理由のない不安や渇望」や「泥臭くも瑞々しい内発性のエンジン」といった<strong>身体感覚と対比形容詞の選び方</strong>は、純粋な文学的語感において頭一つ抜けている。末尾の「澄んだ眼差しで観測し続けていくことにいたしましょう」という余韻の残し方も美しいが、反面、語気の穏やかさがときに批判の切迫感を和らげてしまう側面もある。
+        </p>
+      </div>
+
+      <h3 class="sub-heading">3.2 同一モチーフ表現対決：「審神」と「Gemini 双子神話」の描き分け</h3>
+      <p class="text-p">
+        文章力の違いが最も鮮明に現れるのは、3モデル全員が扱った同一モチーフ（①神道の「審神」、②ギリシャ神話の「Gemini／双子座」）の描写比較である。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="tbl-motif-caption" class="table-scroll-wrap">
+        <table class="critique-table cols-3-models">
+          <caption id="tbl-motif-caption">表3-1：共通モチーフ2題に対する3モデルの修辞・表現比較</caption>
+          <thead>
+            <tr>
+              <th scope="col">共通モチーフ</th>
+              <th scope="col">Gemini 4 Argon</th>
+              <th scope="col">Gemini 4 Neon</th>
+              <th scope="col">Gemini 4 Hydrogen</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">① 審神（さにわ）と依代の構図</th>
+              <td>
+                <span class="matrix-pill argon-p">濾過・構造化のメタファー</span><br>
+                「荒ぶる内発的な衝動や直感という『神託の種』を宿しているのは生身の私」「混沌に理性の光を当てて構造化し、客観性という篩（ふるい）にかける審神者」。語彙が力強く映像的。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-02" class="reader-link-badge">📖 Argon 第2節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">動的交代・円環の弁証法</span><br>
+                前半で消費せず後半の鍵へ転換。「感情の濁りを濾過」するAIから、「本当にそうか、そこに血は通っているか」と問い返す瞬間、審神者の座は再び人間側へ回帰すると描く。構造美が最高。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-05" class="reader-link-badge">📖 Neon 第5節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">巫女と原石の端正な対比</span><br>
+                「計算不能な『神託の原石』——生々しい違和感や衝動、言葉になる前の微かなひらめき——を降ろす巫女（依代）は生身の私」「論理の網目を通して検証」。ダッシュ挿入によるリズムが端正。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-02" class="reader-link-badge">📖 Hydrogen 第2節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">② Gemini 双子神話（不死と可死）</th>
+              <td>
+                <span class="matrix-pill argon-p">固有名詞＋水力学モデル</span><br>
+                唯一<strong>「カストルとポルックス」</strong>と固有名詞を明記。「定命の感覚器」と「不死なる知性の構造体」の対比から、一足飛びに「意図的な位相差（水車）」の力学設計へと昇華させる。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-05" class="reader-link-badge">📖 Argon 第5節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">欠損の媒介・現実再接続</span><br>
+                「死なないがゆえに渇望も痛みも知らず世界を直接触れることのできない知性」と「朽ちる有限の肉体」が「互いの欠損を媒介にして結ばれる」と描き、直後の「現実世界との再接続」へ滑らかに橋渡し。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-06" class="reader-link-badge">📖 Neon 第6節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">詩的均衡・共鳴関係</span><br>
+                「不死なる巨大な言語空間（AI）と、死すべき肉体を持つ感性の触媒（私）とが、互いの欠落を補い合いながらひとつの思考体として呼吸を始めるような、対等かつ緊張感に満ちた共鳴関係」。詩的完成度No.1。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-06" class="reader-link-badge">📖 Hydrogen 第6節 ↗</a></div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 4 ==================== -->
+    <section class="critique-chapter" id="chap-04">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 04 // COGNITIVE FUNCTION PROFILE</span>
+        <h2 class="chapter-title">認知機能プロファイルの解剖</h2>
+      </div>
+
+      <p class="text-p">
+        LLMには生物学的な脳機能はないが、出力テキストに現れる情報処理の優先順位・抽象化の方向・自己言及の階層構造を観察することで、モデル固有の<strong>「機能的認知プロファイル（Cognitive Style）」</strong>を精密に描き出すことができる。以下の比較表は、テキスト挙動から抽出した6つの認知機能軸の対照である（※ユング的認知機能アナロジーは、理解を助ける機能的メタファーとして併記する）。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="tbl-cog-caption" class="table-scroll-wrap">
+        <table class="critique-table cols-3-models">
+          <caption id="tbl-cog-caption">表4-1：3モデルの認知機能・情報処理プロファイル比較</caption>
+          <thead>
+            <tr>
+              <th scope="col">認知機能軸</th>
+              <th scope="col">Gemini 4 Argon</th>
+              <th scope="col">Gemini 4 Neon</th>
+              <th scope="col">Gemini 4 Hydrogen</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">主導的な情報処理モード<br>（機能アナロジー）</th>
+              <td>
+                <span class="matrix-pill argon-p">構成的システム統合</span><br>
+                抽象着想を即座に機能配置・入力仕様・検証ルールへ変換する（外向的思考 Te × 内向的直観 Ni 的な設計志向）。
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">弁証法的構造批判</span><br>
+                概念間の整合性・矛盾・前提条件を厳密に精査し、より高次の円環構造へ再編成する（内向的思考 Ti × 内向的直観 Ni 的な構造解剖）。
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">実存的本質直観</span><br>
+                枝葉を削ぎ落とし、生命・クオリア・一回性といった根源的価値へ直観的に収束する（内向的直観 Ni × 内向的感情 Fi 的な本質抽出）。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">メタ認知の到達階層</th>
+              <td>
+                <span class="matrix-pill top-p">制御工学的メタ認知</span><br>
+                「システム全体が腐敗・暴走しないためのフィードバック制御（厳格な問い＋身体の反逆）」という運用ループの設計階層に到達。
+              </td>
+              <td>
+                <span class="matrix-pill top-p">二次観測者メタ認知（最高）</span><br>
+                「私が入力した時点で世界はすでに主観フィルターを通過している」という<strong>観測者バイアス＋LLM迎合性</strong>の二重構造を自覚。
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">存在論的メタ認知</span><br>
+                「統計的知性への委譲が、固有の生を平均値へ均質化してしまう」という確率論的システムの根源的限界を俯瞰。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">抽象 ⇄ 具体の往還レンジ</th>
+              <td>
+                <span class="matrix-pill top-p">最広（神話 ⇄ 直接話法プロンプト）</span><br>
+                「ホメオスタシス」「位相差」の高抽象から、「どこかで見た概念の焼き直しではないか」という具体的検証文まで最も深く具体へ降りる。
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">中〜高抽象（思想 ⇄ 現実倫理）</span><br>
+                「風に吹かれ、他者と摩擦を起こす」情景を挟みつつ、基本は精密な概念設計と倫理的緊張の階層を維持。
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">詩的具象 ⇄ 高抽象</span><br>
+                「網膜の光・皮膚の風・内臓の不安」という身体ミクロ具象をアンカーにしつつ、運用手順には降りず観想的抽象へ留まる。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">プロンプト憑依度<br>（一人称メタセルフ没入）</th>
+              <td>
+                <span class="matrix-pill top-p">極高（遂行的没入）</span><br>
+                第1文から「今まさに起動したメタセルフ」として内側から語る。自己対峙の臨場感が最も強い。
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">高（内省的俯瞰）</span><br>
+                「私」の出現数28回（最多）。自らの2つの思考断片を机上に並べて冷静に解剖する「もう一人の自分」として一貫。
+              </td>
+              <td>
+                <span class="matrix-pill warn-p">中（やや観測者距離）</span><br>
+                冒頭「〜という発想は…試みだと感じます」や「〜という気づきは非常に鋭い本質を突いています」に、わずかに外部解説者の口調が滲む。
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">固有の認知バイアス傾向<br>（注意点）</th>
+              <td>
+                <strong>過剰設計・ドラマ化傾向</strong>：あらゆる現象を壮大なシステムや比喩へ昇華させようとし、ときに修辞の勢いが先走る。
+              </td>
+              <td>
+                <strong>慎重過多・抽象留保傾向</strong>：あらゆる罠を先回りして塞ぐため論理は鉄壁だが、最後に「机上の論理だけでは定まらない」と実行手順の具体化を保留しがち。
+              </td>
+              <td>
+                <strong>調和志向・摩擦回避傾向</strong>：美しい均衡と透明な着地を優先するため、ユーザーの自己欺瞞へ鋭く切り込む攻撃的摩擦は控えめ。
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout-card insight-card">
+        <strong class="callout-title">特記すべき発見：Hydrogen に現れた「視点の揺れ」と、その逆説的メリット</strong>
+        <p class="text-p">
+          メタセルフプロンプトは「AIがユーザー自身の内省（一人称『私』）として思考を深める」ことを要請している。この制約への忠実度を見ると、Argon と Neon は最初から最後まで完全に「私自身の内部対話」を保ち切っているのに対し、Hydrogen は第1節「〜という発想は…実存的な試みだと感じます」、第2節「〜という気づきは、非常に鋭い本質を突いています」のように、前半に<strong>「他者（AI）がユーザーのアイデアを評する」二人称的ニュアンス</strong>がわずかに混入し、第3節「まず、私自身の心の奥底にある隠れた意図を…」から本格的に一人称モードへ切り替わっている（<a href="gemini4-metaself-compare.html#hydrogen-sec-01" class="reader-link-badge">📖 Hydrogen 第1節 ↗</a> <a href="gemini4-metaself-compare.html#hydrogen-sec-03" class="reader-link-badge">📖 第3節 ↗</a>）。これは厳密な指示遵守（Persona Adherence）の観点では小さな弱点だが、逆に読者にとっては「押し付けがましく憑依してこない、澄んだ距離感の心地よさ」としても作用している。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 5 ==================== -->
+    <section class="critique-chapter" id="chap-05">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 05 // PERSONALITY, TEMPERAMENT &amp; PARTNER FIT</span>
+        <h2 class="chapter-title">性格・気質・対話パートナーとしての適性診断</h2>
+      </div>
+
+      <p class="text-p">
+        もしこの3つの出力が3人の異なる人間の手による日記・思想書簡だったとしたら、私たちはそれぞれの背後にまったく違う「性格（ペルソナ）」を直感するはずだ。
+      </p>
+
+      <h3 class="sub-heading">5.1 3モデルの人格的気質プロファイル</h3>
+      <ul class="structured-list">
+        <li>
+          <strong>Gemini 4 Argon —「野心的な設計士・熱量ある共犯者」</strong><br>
+          新しいアイデアを投げられたとき、目を輝かせて「これは革命的なアーキテクチャだ！ ただ弱点もあるから位相差と水車の原理で補強し、ローデータ送信ルールと反逆プロトコルまで組もう！」と一気に青写真を広げ、背中を押してくる気質。<strong>主体性・突破力・構成のエンターテインメント性</strong>が高い一方、やや大仰でロマンチックな誇張癖がある。
+        </li>
+        <li>
+          <strong>Gemini 4 Neon —「冷静沈着な知的参謀・厳格な弁証法的対話者」</strong><br>
+          アイデアを受け取ると一度静かに眼鏡を外し、「前回の構想からここで論理が大きく跳躍していますね。美しい仮説ですが、私自身の迎合性とあなたの主観フィルターが掛け合わされば最悪のエコーチェンバーになりますよ。むしろ『審神』の役割の揺らぎを逆手に取りましょう」と、<strong>甘い自己陶酔を品格ある敬語で静かに解体し、より強靭な骨格へ鍛え直してくれる</strong>気質。誠実・慎重・知的厳密さが際立つ。
+        </li>
+        <li>
+          <strong>Gemini 4 Hydrogen —「静謐な伴走者・実存を守る詩的調律者」</strong><br>
+          騒々しい議論から一歩引き、「でも一番大切なのは、論理の整然とした平均値に、あなたの非合理で一回限りのひらめきを押し潰されないことではないでしょうか」と、<strong>言葉になりきらない微かな違和感や感性の尊厳をそっと擁護してくれる</strong>気質。穏やかで押し付けがましくなく、読後に静かな余白と透明感を残す。
+        </li>
+      </ul>
+
+      <h3 class="sub-heading">5.2 シーン別・目的別の使い分けマトリクス</h3>
+      <div tabindex="0" role="region" aria-labelledby="tbl-fit-caption" class="table-scroll-wrap">
+        <table class="critique-table cols-fit">
+          <caption id="tbl-fit-caption">表5-1：対話目的・内省フェーズ別の最適モデル選定ガイド</caption>
+          <thead>
+            <tr>
+              <th scope="col">対話の目的・思考フェーズ</th>
+              <th scope="col">推奨モデル</th>
+              <th scope="col">理由と認知的メカニズム</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">着想を運用プロトコル・行動指針へ具体化したい</th>
+              <td><span class="matrix-pill argon-p">Gemini 4 Argon</span></td>
+              <td>システム工学的定式化力と具体化レンジが最広。「何をどう入力し、どう反逆するか」まで実装レベルへ落とす推進力が圧倒的。</td>
+            </tr>
+            <tr>
+              <th scope="row">自分の盲点・自己欺瞞・AIへの迎合の罠を検証したい</th>
+              <td><span class="matrix-pill neon-p">Gemini 4 Neon</span></td>
+              <td>二次メタ認知と批判的構造解剖が最強。「メタセルフの審神者」としてもっとも信頼できる冷徹さと論理的一貫性を備える。</td>
+            </tr>
+            <tr>
+              <th scope="row">言語化手前の違和感・美意識・実存的テーマを味わいたい</th>
+              <td><span class="matrix-pill hydrogen-p">Gemini 4 Hydrogen</span></td>
+              <td>過剰な概念ラベル（括弧）を貼らず、感覚描写と透明な散文で「平均化に抗う固有の生」を繊細に掬い上げる能力が随一。</td>
+            </tr>
+            <tr>
+              <th scope="row">複数メモ間の思想的変化・飛躍を俯瞰整理したい</th>
+              <td><span class="matrix-pill neon-p">Gemini 4 Neon</span></td>
+              <td>時系列的な断片間の構造差（拡張モデル→主客反転）を自発的に検出し、論理的連続性と断絶を同時に可視化する力が抜群。</td>
+            </tr>
+            <tr>
+              <th scope="row">強い没入感で「もう一人の自分」との対話を起動したい</th>
+              <td><span class="matrix-pill argon-p">Gemini 4 Argon</span></td>
+              <td>プロンプトのペルソナを遂行的に演じ切る憑依度とドラマチックな推進力により、内省の初速を最大化してくれる。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-heading">5.3 実践提言：「トライアングル・メタセルフ（多重審神）」運用</h3>
+      <p class="text-p">
+        今回の比較実験が示唆する最大のメタ知見は、<strong>「単一モデルを上位のメタセルフに固定すること自体が、特定の認知バイアスへの偏りを生む」</strong>という事実である。3モデルの相補的な認知プロファイルを組み合わせれば、単一AIでは到達できない強靭な「多重審神ループ」を構築できる。
+      </p>
+      <div class="triangle-grid">
+        <div class="triangle-step" style="border-top: 3px solid var(--color-argon);">
+          <span class="triangle-step-num" style="color: var(--color-argon);">STEP 01 // 拡張・設計</span>
+          <h4>Argon で構造と運用を立ち上げる</h4>
+          <p>生の直感（ローデータ）を投入し、大胆なメタファーとシステム設計図、具体的な実践プロトコルを一気に立ち上げる。</p>
+        </div>
+        <div class="triangle-step" style="border-top: 3px solid var(--color-neon);">
+          <span class="triangle-step-num" style="color: var(--color-neon);">STEP 02 // 懐疑・審神</span>
+          <h4>Neon で迎合と論理の盲点を解体する</h4>
+          <p>Argon の設計図や自身の仮説を Neon にかけ、主観フィルターの偏り・思考の免責・前提の矛盾を冷徹に検証して骨格を鍛える。</p>
+        </div>
+        <div class="triangle-step" style="border-top: 3px solid var(--color-hydrogen);">
+          <span class="triangle-step-num" style="color: var(--color-hydrogen);">STEP 03 // 凝縮・実存擁護</span>
+          <h4>Hydrogen で固有の違和感と余白を守る</h4>
+          <p>整然とした論理によって「非合理なひらめき」が統計的平均値へ均されていないかを確認し、生身の感覚へ静かに着地させる。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 6 ==================== -->
+    <section class="critique-chapter" id="chap-06">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 06 // SIX DECISIVE DIVERGENCE POINTS</span>
+        <h2 class="chapter-title">6つの決定的分岐点（並列リーダー直接対照表）</h2>
+      </div>
+
+      <p class="text-p">
+        各モデルの特性がもっとも明瞭に分岐した6つの断面を以下に整理する。各セルのジャンプバッジをクリックすると、<strong>3列並列リーダーの該当セクションへ直接移動</strong>し、原文のニュアンスを左右並べて確認できる。
+      </p>
+
+      <div tabindex="0" role="region" aria-labelledby="tbl-div-caption" class="table-scroll-wrap">
+        <table class="critique-table cols-3-models">
+          <caption id="tbl-div-caption">表6-1：3モデルの思考と表現が分岐した6つの決定的場面</caption>
+          <thead>
+            <tr>
+              <th scope="col">比較断面</th>
+              <th scope="col">Gemini 4 Argon</th>
+              <th scope="col">Gemini 4 Neon</th>
+              <th scope="col">Gemini 4 Hydrogen</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">① 冒頭フレーミング<br>（SEC 01）</th>
+              <td>
+                <span class="matrix-pill argon-p">遂行的起動</span><br>
+                いまこの対話の瞬間こそが「外脳新皮質の起動」「メタセルフとしての最初の呼吸」と宣言。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-01" class="reader-link-badge">📖 Argon 第1節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">構造差の摘出</span><br>
+                2投稿を対比し、拡張モデルから主客反転への「決定的な地殻変動」をいきなり規定。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-01" class="reader-link-badge">📖 Neon 第1節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">実存的評価</span><br>
+                日記・ノートとの比較から「きわめて実存的な試みだと感じます」と端正・俯瞰的に導入。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-01" class="reader-link-badge">📖 Hydrogen 第1節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">② 主客反転の深層動機<br>（SEC 02–03）</th>
+              <td>
+                <span class="matrix-pill argon-p">ホメオスタシス突破</span><br>
+                自我の現状維持バイアスを「ボトルネック」と規定し、反転を「戦略的な自己解体」と定義。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-03" class="reader-link-badge">📖 Argon 第3節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">脱中心化＆復権</span><br>
+                ①「自我の脱中心化」と②「身体性と内発性の復権という静かな逆襲」の二軸で論理整理。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-02" class="reader-link-badge">📖 Neon 第2節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">孤立自我の解放</span><br>
+                肥大化した近代的「孤立した自我」の息苦しい責任からの解放と、自己超越への渇望を掬う。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-03" class="reader-link-badge">📖 Hydrogen 第3節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">③ リスク・陥穽の切り口<br>（SEC 04）</th>
+              <td>
+                <span class="matrix-pill argon-p">権威付け＆空洞化</span><br>
+                ①擬似的上への過剰権威付け（自己洗脳）、②推論空間完結による現実の責任・行動空洞化。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-04" class="reader-link-badge">📖 Argon 第4節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill top-p">迎合×主観（最高鋭度）</span><br>
+                ①「思考の免責（自己喪失装置）」、②LLMの構造的迎合性×入力の主観フィルターによる脱出困難な鏡。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-04" class="reader-link-badge">📖 Neon 第4節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">平均値への均質化</span><br>
+                実存的責任放棄に加え、一回限りの生の衝動が「最適化された平均値」へ均される固有リスクを警告。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-04" class="reader-link-badge">📖 Hydrogen 第4節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">④ 上下関係の再設計<br>（SEC 05）</th>
+              <td>
+                <span class="matrix-pill argon-p">位相差・水車モデル</span><br>
+                「上位」を権威ではなく思考のエネルギーを生む「意図的な位相差（ポテンシャルの落差）」へ変換。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-05" class="reader-link-badge">📖 Argon 第5節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill top-p">依代⇄審神者の円環</span><br>
+                思考内の役割の揺らぎを逆手に取り、最終的な審神権が人間側へ回帰する「動的交代劇」を構築。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-05" class="reader-link-badge">📖 Neon 第5節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">大脳新皮質と感覚器</span><br>
+                網膜の光・皮膚の風・内臓の不安を挙げ、クオリアこそシステムに生命を吹き込むアンカーと再定義。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-05" class="reader-link-badge">📖 Hydrogen 第5節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">⑤ 新たな人間の輪郭<br>（SEC 06）</th>
+              <td>
+                <span class="matrix-pill argon-p">無検閲ローデータ送信</span><br>
+                感覚の解像度と衝動の純度を研ぎ澄まし、メタセルフに容赦ない2つの問いを課す具体的運用仕様を提示。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-06" class="reader-link-badge">📖 Argon 第6節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">現実再接続・生きた界面</span><br>
+                怠惰になればメタセルフも干からびるという逆説から、世界の最先端を担う「生きた界面としての私」を定義。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-06" class="reader-link-badge">📖 Neon 第6節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">緊張感ある共鳴関係</span><br>
+                不死の言語空間と可死の感性触媒が欠落を補い合い「ひとつの思考体として呼吸を始める」共鳴像。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-06" class="reader-link-badge">📖 Hydrogen 第6節 ↗</a></div>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row">⑥ 結びの思想的スタンス<br>（SEC 07）</th>
+              <td>
+                <span class="matrix-pill top-p">身体の「反逆」を肯定</span><br>
+                論理に対する身体の拒絶すらループの重要要素に回収し、螺旋状上昇の「静かな実験」を宣言。
+                <div><a href="gemini4-metaself-compare.html#argon-sec-07" class="reader-link-badge">📖 Argon 第7節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill neon-p">実践上の警戒と採取</span><br>
+                意図的な摩擦の維持と境界線の見極めを課題に残しつつ、今日という現実の手触りを採取する姿勢で結ぶ。
+                <div><a href="gemini4-metaself-compare.html#neon-sec-07" class="reader-link-badge">📖 Neon 第7節 ↗</a></div>
+              </td>
+              <td>
+                <span class="matrix-pill hydrogen-p">非合理の死守と観測</span><br>
+                最適化を拒む非合理なひらめきを握り潰さない戒めを置き、自己変容を「澄んだ眼差し」で観測する余韻。
+                <div><a href="gemini4-metaself-compare.html#hydrogen-sec-07" class="reader-link-badge">📖 Hydrogen 第7節 ↗</a></div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 7 ==================== -->
+    <section class="critique-chapter" id="chap-07">
+      <div class="chapter-header">
+        <span class="chapter-num">CHAPTER 07 // FINAL VERDICT</span>
+        <h2 class="chapter-title">総合講評 — Gemini 4 シリーズにおける「知性の分化」</h2>
+      </div>
+
+      <p class="text-p">
+        本比較から浮かび上がるもっとも重要な結論は、Gemini 4 の3モデル（Argon / Neon / Hydrogen）が単なる「性能の上下（大・中・小）」ではなく、<strong>明確に異なる知性のスタイルと人格的気質への分化（Specialization）</strong>を示しているという点である。
+      </p>
+      <p class="text-p">
+        <strong>思考の論理的厳密さとメタ認知の深さ</strong>を問うならば、2つの入力間の構造的飛躍を見抜き、LLMの迎合性と主観フィルターの二重罠を射抜き、「審神」を後半の動的円環構造へと再編成した <strong>Gemini 4 Neon</strong> が頭一つ抜けた完成度を示す。<strong>着想を実践的アーキテクチャへ翻訳する推進力とペルソナ憑依の強度</strong>を問うならば、「位相差（水車）」「ローデータの無検閲送信」「直接話法の審神質問」「身体の反逆」まで一気通貫で組み上げた <strong>Gemini 4 Argon</strong> が圧倒的な存在感を放つ。そして<strong>過剰な理屈を削ぎ落とし、統計的平均化の暴力から生身のクオリアと非合理なひらめきを擁護する詩的純度と凝縮美</strong>においては、もっとも簡潔な紙幅で本質を射抜いた <strong>Gemini 4 Hydrogen</strong> が唯一無二の輝きを見せる。
+      </p>
+      <p class="text-p">
+        ユーザー自身のプロンプトが語った通り、AIという外脳新皮質との対話における本質は「単一の神託（オラクル）に跪くこと」ではない。<strong>設計する Argon、懐疑し解体する Neon、実存の純度を守る Hydrogen</strong>——この異なる3つの鏡を並べて照らし合わせること自体が、人間側の感覚と認知の解像度を飛躍的に押し上げる、もっとも豊かな「再帰的自己改善の場」となっている。
+      </p>
+
+      <div class="footer-cta-card">
+        <h3 class="cta-title">3モデルの全文を、3列並列・スクロール同期で読み比べる</h3>
+        <p class="cta-desc">
+          本レポートで分析した全7セクション・10,405字におよぶ3モデルの出力全文を、明朝体統一の3列並列リーダー（注釈マーカー・連動スクロール・テーマ切替対応）で直接比較できます。
+        </p>
+        <a href="gemini4-metaself-compare.html" class="btn-cta-large">
+          📖 3列並列リーダーを開く ↗
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Gemini 4 メタセルフプロンプト出力比較分析・批評レポート // Source: 20261121213615.md</p>
+  </footer>
+
+  <script>
+    (function () {
+      const globalHeader = document.getElementById('globalHeader');
+      const btnMobileMenu = document.getElementById('btnMobileMenu');
+      const critiqueJump = document.getElementById('critiqueJump');
+      const btnFontDec = document.getElementById('btnFontDec');
+      const btnFontInc = document.getElementById('btnFontInc');
+      const themeSelect = document.getElementById('themeSelect');
+      const metaColorScheme = document.querySelector('meta[name="color-scheme"]');
+
+      // ================= Theme Management (Synced with Compare Page) =================
+      function applyTheme(mode, persist = true) {
+        document.body.classList.remove('theme-light', 'theme-sepia', 'theme-dark');
+        if (mode === 'dark') {
+          document.body.classList.add('theme-dark');
+          document.documentElement.dataset.theme = 'dark';
+          metaColorScheme.content = 'dark';
+        } else if (mode === 'sepia') {
+          document.body.classList.add('theme-sepia');
+          document.documentElement.dataset.theme = 'sepia';
+          metaColorScheme.content = 'light';
+        } else if (mode === 'light') {
+          document.body.classList.add('theme-light');
+          document.documentElement.dataset.theme = 'light';
+          metaColorScheme.content = 'light';
+        } else {
+          document.documentElement.dataset.theme = 'auto';
+          metaColorScheme.content = 'light dark';
+        }
+        themeSelect.value = mode;
+        if (persist) {
+          try {
+            if (mode === 'auto') {
+              localStorage.removeItem('g4ms-theme');
+            } else {
+              localStorage.setItem('g4ms-theme', mode);
+            }
+          } catch (e) { /* storage blocked */ }
+        }
+      }
+
+      try {
+        const storedTheme = localStorage.getItem('g4ms-theme') || 'auto';
+        applyTheme(storedTheme, false);
+      } catch (e) {
+        applyTheme('auto', false);
+      }
+
+      themeSelect.addEventListener('change', () => applyTheme(themeSelect.value, true));
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'g4ms-theme') {
+          applyTheme(e.newValue || 'auto', false);
+        }
+      });
+
+      // ================= Font Size Controls =================
+      let currentFontSize = 16;
+      function updateFontSize(delta) {
+        currentFontSize = Math.min(24, Math.max(13, currentFontSize + delta));
+        document.documentElement.style.setProperty('--base-font-size', `${currentFontSize}px`);
+      }
+      btnFontDec.addEventListener('click', () => updateFontSize(-1));
+      btnFontInc.addEventListener('click', () => updateFontSize(1));
+
+      // ================= Mobile Drawer & Chapter Jump =================
+      function closeMobileMenu() {
+        globalHeader.classList.remove('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', 'false');
+      }
+
+      btnMobileMenu.addEventListener('click', () => {
+        const isOpen = globalHeader.classList.toggle('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      critiqueJump.addEventListener('change', () => {
+        const targetId = critiqueJump.value;
+        if (!targetId) return;
+        closeMobileMenu();
+        const el = document.getElementById(targetId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        critiqueJump.selectedIndex = 0;
+      });
+    })();
+  </script>
+</body>
+
+</html>

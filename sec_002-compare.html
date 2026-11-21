@@ -647,8 +647,59 @@
     .diff-badge.danger { background: #dc2626; }
     .diff-badge.warning { background: #d97706; }
 
+    /* Mobile Header Helpers (Hidden on Desktop) */
+    .title-mobile {
+      display: none;
+    }
+
+    .mobile-header-actions {
+      display: none;
+      align-items: center;
+      gap: 0.4rem;
+      margin-left: auto;
+    }
+
+    .btn-mobile-critique {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: #0284c7;
+      text-decoration: none;
+      padding: 0.26rem 0.55rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-main);
+      background: var(--bg-pane-subtle);
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-mobile-menu[aria-expanded="true"] {
+      background: var(--primary-light);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .header-tools-group {
+      display: contents;
+    }
+
     /* Responsive */
-    @media (max-width: 1100px) {
+    @media (max-width: 1100px) and (min-width: 769px) {
       .panes-container {
         grid-template-columns: 1fr 1fr;
       }
@@ -658,18 +709,135 @@
     }
 
     @media (max-width: 768px) {
+      .global-header {
+        padding: 0.4rem 0.75rem;
+        gap: 0.35rem;
+      }
+
       .header-top {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
+        gap: 0.38rem;
       }
-      .panes-container {
-        grid-template-columns: 1fr;
+
+      .nav-brand {
+        width: 100%;
+        gap: 0.45rem;
       }
+
+      .btn-back {
+        padding: 0.22rem 0.45rem;
+        font-size: 0.75rem;
+      }
+
+      .btn-back .back-label {
+        display: none;
+      }
+
+      .page-title-wrap h1 {
+        font-size: 0.92rem;
+      }
+
+      .title-full,
+      .page-title-wrap .model-tag {
+        display: none;
+      }
+
+      .title-mobile {
+        display: inline;
+      }
+
+      .mobile-header-actions {
+        display: flex;
+      }
+
+      .header-controls {
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.38rem;
+      }
+
+      .btn-critique-link {
+        display: none;
+      }
+
+      /* Full-width 3-tab Single-View Switcher on Mobile */
+      .view-toggle {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        padding: 3px;
+        gap: 3px;
+      }
+
+      #btnAll3,
+      #btnJp2 {
+        display: none !important;
+      }
+
+      .view-btn {
+        justify-content: center;
+        padding: 0.34rem 0.4rem;
+        font-size: 0.78rem;
+      }
+
+      /* Collapsible tools drawer on mobile */
+      .header-tools-group {
+        display: none;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.45rem;
+        padding-top: 0.35rem;
+        border-top: 1px dashed var(--border);
+      }
+
+      .global-header.mobile-menu-open .header-tools-group {
+        display: flex;
+      }
+
+      .header-tools-group #sectionJump {
+        flex: 1 1 100%;
+        width: 100%;
+      }
+
+      .sync-toggle-label {
+        display: none !important;
+      }
+
+      .query-banner {
+        display: none;
+      }
+
+      .global-header.mobile-menu-open .query-banner {
+        display: block;
+      }
+
+      /* Force single column pane layout on mobile */
+      .panes-container,
+      .panes-container.view-jp2 {
+        grid-template-columns: 1fr !important;
+      }
+
+      .pane-original,
       .pane-personal {
         border-right: none;
       }
+
+      .pane-header {
+        padding: 0.35rem 0.85rem;
+      }
+
+      .pane-title {
+        font-size: 0.8rem;
+      }
+
+      .pane-stats {
+        font-size: 0.65rem;
+      }
+
       .pane-content {
-        padding: 1.2rem 1.1rem 4rem;
+        padding: 1rem 0.95rem 4rem;
       }
     }
   </style>
@@ -677,20 +845,29 @@
 <body>
   <div class="app-layout">
     <!-- GLOBAL HEADER -->
-    <header class="global-header">
+    <header class="global-header" id="globalHeader">
       <div class="header-top">
         <div class="nav-brand">
-          <a href="index.html" class="btn-back">
+          <a href="index.html" class="btn-back" title="Pages目録へ戻る">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
-            Pages
+            <span class="back-label">Pages</span>
           </a>
           <div class="page-title-wrap">
             <h1>
-              『オデュッセイア』第1巻 3列並列リーダー
+              <span class="title-full">『オデュッセイア』第1巻 3列並列リーダー</span>
+              <span class="title-mobile">オデュッセイア 第1巻</span>
               <span class="model-tag orig-tag">Pope 原文</span>
               <span class="model-tag">Gemini</span>
               <span class="model-tag plamo-tag">PLaMo</span>
             </h1>
+          </div>
+          <div class="mobile-header-actions">
+            <a href="sec_002-critique.html" class="btn-mobile-critique" title="翻訳の分析と批評を読む">
+              📊 批評
+            </a>
+            <button type="button" class="btn-mobile-menu" id="btnMobileMenu" aria-expanded="false" aria-controls="headerToolsGroup" title="セクション移動・文字サイズ・テーマ設定">
+              ⚙️ 設定
+            </button>
           </div>
         </div>
 
@@ -701,7 +878,7 @@
           </a>
 
           <!-- View Switcher -->
-          <div class="view-toggle">
+          <div class="view-toggle" role="tablist" aria-label="表示モード切替">
             <button class="view-btn active" id="btnAll3" title="3列並行表示（原文・Gemini・PLaMo）">3列並行</button>
             <button class="view-btn" id="btnJp2" title="日日比較（GeminiとPLaMoの2列並列）">日日比較(2列)</button>
             <button class="view-btn" id="btnOrigOnly" title="英語原文のみ">原文</button>
@@ -709,43 +886,45 @@
             <button class="view-btn" id="btnNeutral" title="PLaMo版のみ">PLaMo</button>
           </div>
 
-          <!-- Section Quick-Jump Dropdown -->
-          <select class="theme-select" id="sectionJump" title="セクションへジャンプ">
-            <option value="">セクション移動...</option>
-            <option value="sec-01">第01節：要綱（あらすじ）＆ 序歌：ムーサへの祈祷と神...</option>
-            <option value="sec-02">第02節：オリュンポスの神々の会議：ゼウスが語るアイギ...</option>
-            <option value="sec-03">第03節：アテナの嘆願とゼウスの応答：ポセイドンの怒り...</option>
-            <option value="sec-04">第04節：アテナの計画とイタケ降臨：メンテス王への変身...</option>
-            <option value="sec-05">第05節：テレマコスによる客人の歓待と求婚者たちの宴...</option>
-            <option value="sec-06">第06節：吟遊詩人ペミオスの歌とテレマコスの嘆き...</option>
-            <option value="sec-07">第07節：メンテス（アテナ）の名乗りとユリシーズ帰還の...</option>
-            <option value="sec-08">第08節：親子の相似とテレマコスの悲憤：荒らされる王家...</option>
-            <option value="sec-09">第09節：アテナの憤りと助言：民会の召集とペネロペの去...</option>
-            <option value="sec-10">第10節：ピュロス・スパルタへの探索行の勧めとオレステ...</option>
-            <option value="sec-11">第11節：アテナの飛翔・神性の顕現とペネロペの涙...</option>
-            <option value="sec-12">第12節：母ペネロペを諭すテレマコスと求婚者への宣戦布...</option>
-            <option value="sec-13">第13節：アンティノオス・エウリュマコスとの舌戦...</option>
-            <option value="sec-14">第14節：宴の終わりと老乳母エウリュクレイアに導かれる...</option>
-          </select>
+          <div class="header-tools-group" id="headerToolsGroup">
+            <!-- Section Quick-Jump Dropdown -->
+            <select class="theme-select" id="sectionJump" title="セクションへジャンプ">
+              <option value="">セクション移動...</option>
+              <option value="sec-01">第01節：要綱（あらすじ）＆ 序歌：ムーサへの祈祷と神...</option>
+              <option value="sec-02">第02節：オリュンポスの神々の会議：ゼウスが語るアイギ...</option>
+              <option value="sec-03">第03節：アテナの嘆願とゼウスの応答：ポセイドンの怒り...</option>
+              <option value="sec-04">第04節：アテナの計画とイタケ降臨：メンテス王への変身...</option>
+              <option value="sec-05">第05節：テレマコスによる客人の歓待と求婚者たちの宴...</option>
+              <option value="sec-06">第06節：吟遊詩人ペミオスの歌とテレマコスの嘆き...</option>
+              <option value="sec-07">第07節：メンテス（アテナ）の名乗りとユリシーズ帰還の...</option>
+              <option value="sec-08">第08節：親子の相似とテレマコスの悲憤：荒らされる王家...</option>
+              <option value="sec-09">第09節：アテナの憤りと助言：民会の召集とペネロペの去...</option>
+              <option value="sec-10">第10節：ピュロス・スパルタへの探索行の勧めとオレステ...</option>
+              <option value="sec-11">第11節：アテナの飛翔・神性の顕現とペネロペの涙...</option>
+              <option value="sec-12">第12節：母ペネロペを諭すテレマコスと求婚者への宣戦布...</option>
+              <option value="sec-13">第13節：アンティノオス・エウリュマコスとの舌戦...</option>
+              <option value="sec-14">第14節：宴の終わりと老乳母エウリュクレイアに導かれる...</option>
+            </select>
 
-          <!-- Sync Scroll Switch -->
-          <label class="sync-toggle-label" title="左右の読書位置をセクション単位で完全同期させます">
-            <input type="checkbox" id="syncScrollCheck" checked>
-            <span>連動スクロール</span>
-          </label>
+            <!-- Sync Scroll Switch -->
+            <label class="sync-toggle-label" title="左右の読書位置をセクション単位で完全同期させます">
+              <input type="checkbox" id="syncScrollCheck" checked>
+              <span>連動スクロール</span>
+            </label>
 
-          <!-- Font Size Adjustment -->
-          <div class="font-controls" title="文字サイズ変更">
-            <button class="font-btn" id="btnFontDec">A-</button>
-            <button class="font-btn" id="btnFontInc">A+</button>
+            <!-- Font Size Adjustment -->
+            <div class="font-controls" title="文字サイズ変更">
+              <button class="font-btn" id="btnFontDec">A-</button>
+              <button class="font-btn" id="btnFontInc">A+</button>
+            </div>
+
+            <!-- Theme Selector -->
+            <select class="theme-select" id="themeSelect" title="テーマ切り替え">
+              <option value="light">ライト</option>
+              <option value="sepia">セピア（読書）</option>
+              <option value="dark">ダーク</option>
+            </select>
           </div>
-
-          <!-- Theme Selector -->
-          <select class="theme-select" id="themeSelect" title="テーマ切り替え">
-            <option value="light">ライト</option>
-            <option value="sepia">セピア（読書）</option>
-            <option value="dark">ダーク</option>
-          </select>
         </div>
       </div>
 
@@ -3253,20 +3432,15 @@ And in his raptured soul the vision glows.
       }, { passive: true });
     });
 
-    function mapScrollPosition(sourcePane, targetPane, sTop) {
-      const sPoints = getAnchorPoints(sourcePane);
-      const tPoints = getAnchorPoints(targetPane);
-      if (sPoints.length < 2 || tPoints.length < 2 || sPoints.length !== tPoints.length) {
-        const sMax = Math.max(1, sourcePane.scrollHeight - sourcePane.clientHeight);
-        const tMax = Math.max(0, targetPane.scrollHeight - targetPane.clientHeight);
-        return (sTop / sMax) * tMax;
+    function mapPointsPosition(sPoints, tPoints, sTop, sMaxFallback, tMaxFallback) {
+      if (!sPoints || !tPoints || sPoints.length < 2 || tPoints.length < 2 || sPoints.length !== tPoints.length) {
+        return (sTop / Math.max(1, sMaxFallback)) * Math.max(0, tMaxFallback);
       }
 
       if (sTop <= sPoints[0].pos) return tPoints[0].pos;
       const lastIdx = sPoints.length - 1;
       if (sTop >= sPoints[lastIdx].pos) return tPoints[lastIdx].pos;
 
-      // Find segment [i, i+1] containing sTop
       let segIdx = 0;
       for (let i = 0; i < lastIdx; i++) {
         if (sTop >= sPoints[i].pos && sTop <= sPoints[i + 1].pos) {
@@ -3282,6 +3456,14 @@ And in his raptured soul the vision glows.
       const tStart = tPoints[segIdx].pos;
       const tSpan = tPoints[segIdx + 1].pos - tStart;
       return tStart + ratio * tSpan;
+    }
+
+    function mapScrollPosition(sourcePane, targetPane, sTop) {
+      const sPoints = getAnchorPoints(sourcePane);
+      const tPoints = getAnchorPoints(targetPane);
+      const sMax = Math.max(1, sourcePane.scrollHeight - sourcePane.clientHeight);
+      const tMax = Math.max(0, targetPane.scrollHeight - targetPane.clientHeight);
+      return mapPointsPosition(sPoints, tPoints, sTop, sMax, tMax);
     }
 
     function sync3Panes(sourcePane, forceSync = false) {
@@ -3307,11 +3489,30 @@ And in his raptured soul the vision glows.
     scrollPersonal.addEventListener('scroll', () => sync3Panes(scrollPersonal), { passive: true });
     scrollNeutral.addEventListener('scroll', () => sync3Panes(scrollNeutral), { passive: true });
 
+    // Mobile Menu Drawer Toggle
+    const globalHeader = document.getElementById('globalHeader');
+    const btnMobileMenu = document.getElementById('btnMobileMenu');
+
+    function closeMobileMenu() {
+      if (globalHeader && btnMobileMenu) {
+        globalHeader.classList.remove('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    if (btnMobileMenu && globalHeader) {
+      btnMobileMenu.addEventListener('click', () => {
+        const isOpen = globalHeader.classList.toggle('mobile-menu-open');
+        btnMobileMenu.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    }
+
     // Section Quick Jump Dropdown
     sectionJump.addEventListener('change', (e) => {
       const secId = e.target.value;
       if (!secId) return;
 
+      closeMobileMenu();
       isProgrammaticJump = true;
       activeDriverPane = null;
       invalidateMilestoneCache();
@@ -3334,10 +3535,27 @@ And in his raptured soul the vision glows.
 
     // View Switcher (All 3, JP 2, Orig Only, Personal Only, Neutral Only)
     const viewButtons = [btnAll3, btnJp2, btnOrigOnly, btnPersonal, btnNeutral];
-    let isSmallScreen = window.innerWidth <= 1100;
+    function getScreenTier() {
+      if (window.innerWidth <= 768) return 'mobile';
+      if (window.innerWidth <= 1100) return 'tablet';
+      return 'desktop';
+    }
+    let currentScreenTier = getScreenTier();
     let desktopLastView = 'all3';
+    let mobileLastView = 'personal';
 
     function setView(viewMode) {
+      // On mobile (<= 768px), enforce single-pane display
+      if (getScreenTier() === 'mobile' && (viewMode === 'all3' || viewMode === 'jp2')) {
+        viewMode = mobileLastView || 'personal';
+      }
+
+      // Capture reading position from currently visible pane BEFORE switching display
+      const prevPane = allPanes.find(p => p.offsetParent !== null);
+      const prevTop = prevPane ? prevPane.scrollTop : 0;
+      const prevMax = prevPane ? Math.max(1, prevPane.scrollHeight - prevPane.clientHeight) : 1;
+      const prevPoints = prevPane ? getAnchorPoints(prevPane) : null;
+
       viewButtons.forEach(btn => btn.classList.remove('active'));
       panesContainer.classList.remove('view-jp2', 'view-orig-only', 'view-personal-only', 'view-neutral-only');
 
@@ -3349,43 +3567,66 @@ And in his raptured soul the vision glows.
         btnJp2.classList.add('active');
         panesContainer.classList.add('view-jp2');
       } else if (viewMode === 'orig') {
+        mobileLastView = 'orig';
         btnOrigOnly.classList.add('active');
         panesContainer.classList.add('view-orig-only');
       } else if (viewMode === 'personal') {
+        mobileLastView = 'personal';
         btnPersonal.classList.add('active');
         panesContainer.classList.add('view-personal-only');
       } else if (viewMode === 'neutral') {
+        mobileLastView = 'neutral';
         btnNeutral.classList.add('active');
         panesContainer.classList.add('view-neutral-only');
       }
 
-      // Re-synchronize remaining visible panes
-      setTimeout(() => {
+      // Transfer reading position to newly visible pane(s)
+      requestAnimationFrame(() => {
         invalidateMilestoneCache();
         const visiblePanes = allPanes.filter(p => p.offsetParent !== null);
-        if (visiblePanes.length > 0) {
-          sync3Panes(visiblePanes[0], true);
+        if (prevPane && prevPoints && visiblePanes.length > 0) {
+          isProgrammaticJump = true;
+          visiblePanes.forEach(tp => {
+            if (tp !== prevPane) {
+              const tPoints = getAnchorPoints(tp);
+              const tMax = Math.max(0, tp.scrollHeight - tp.clientHeight);
+              tp.scrollTop = mapPointsPosition(prevPoints, tPoints, prevTop, prevMax, tMax);
+            }
+          });
+          requestAnimationFrame(() => {
+            isProgrammaticJump = false;
+          });
         }
-      }, 50);
+      });
     }
 
     function checkResponsiveView() {
       invalidateMilestoneCache();
-      const currentSmall = window.innerWidth <= 1100;
-      if (currentSmall !== isSmallScreen) {
-        isSmallScreen = currentSmall;
-        if (isSmallScreen) {
+      const nextTier = getScreenTier();
+      if (nextTier !== currentScreenTier) {
+        currentScreenTier = nextTier;
+        if (nextTier === 'mobile') {
+          setView(mobileLastView);
+        } else if (nextTier === 'tablet') {
+          closeMobileMenu();
           if (btnAll3.classList.contains('active')) {
+            setView('jp2');
+          } else {
             setView('jp2');
           }
         } else {
+          closeMobileMenu();
           setView(desktopLastView);
         }
       }
     }
 
     window.addEventListener('resize', checkResponsiveView);
-    if (isSmallScreen) setView('jp2');
+    if (currentScreenTier === 'mobile') {
+      setView(mobileLastView);
+    } else if (currentScreenTier === 'tablet') {
+      setView('jp2');
+    }
 
     btnAll3.addEventListener('click', () => setView('all3'));
     btnJp2.addEventListener('click', () => setView('jp2'));
