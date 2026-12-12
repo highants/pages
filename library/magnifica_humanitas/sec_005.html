@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第2章（3）（第82〜89項）の日本語全訳。パウロ6世の「総合的な人間開発」をAIとデジタル革命の識別軸に据えつつ、2024年シノドス最終文書を引用して、教会内部の透明性・参加機関・あらゆる虐待の是正と補償を自らに課す。">
+  <title>【並列リーダー】第2章（3）— 総合的な人間開発と教会のための良心の糾明 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_005</span>
+            <h1 class="header-title">
+              <span class="title-full">第2章（3）— 総合的な人間開発と教会のための良心の糾明</span>
+              <span class="title-mobile">SEC_005 第2章（3）— 総合的な人間開発と教会のための良心の糾明</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_004.html" class="pager-btn" title="前のセクション">← SEC_004</a>
+            <a href="sec_006.html" class="pager-btn" title="次のセクション">SEC_006 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">総合的な人間開発</option>
+              <option value="h-02">教会のための良心の糾明</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">総合的な人間開発</option>
+              <option value="h-02">教会のための良心の糾明</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_005)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_005)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_005)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_005</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:20:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">6</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 総合的な人間開発, シノダリティ, 良心の糾明</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（3）（第82〜89項）の日本語全訳。パウロ6世の「総合的な人間開発」をAIとデジタル革命の識別軸に据えつつ、2024年シノドス最終文書を引用して、教会内部の透明性・参加機関・あらゆる虐待の是正と補償を自らに課す。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_005</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:20:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">6</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 総合的な人間開発, シノダリティ, 良心の糾明</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（3）（第82〜89項）の原文。総合的な人間開発と総合的エコロジーをAI時代の識別基準として統合したうえで、社会教説を教会自身の「良心の糾明」として適用し、シノダリティ・透明性・虐待被害者への傾聴と補償を訴える。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_005</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:20:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">6</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 総合的な人間開発, シノダリティ, 良心の糾明</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（3）（第82〜89項）の読み解きガイド。総合的な人間開発とAI評価の決定的問い、社会教説の四原理を教会内部の自己点検（「良心の糾明」）へ反転させる構造、2024年シノドス最終文書との接続を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_005
+title: 【翻訳】第2章（3）— 総合的な人間開発と教会のための良心の糾明
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:20:00&quot;
+description: 回勅『Magnifica Humanitas』第2章（3）（第82〜89項）の日本語全訳。パウロ6世の「総合的な人間開発」をAIとデジタル革命の識別軸に据えつつ、2024年シノドス最終文書を引用して、教会内部の透明性・参加機関・あらゆる虐待の是正と補償を自らに課す。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 総合的な人間開発
+- シノダリティ
+- 良心の糾明
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 6
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_005</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 2-3 — Integral human development &amp; An examen for the Church</h1>
+<h2 data-section="h-01" id="orig-h-01">Integral human development</h2>
+<p class="para-block" data-section="p-82" id="orig-p-82"><span class="para-num">82.</span>In his Encyclical <em>Populorum Progressio</em>, Paul VI affirmed that development is authentic only if it is “integral,” meaning that it can “foster the development of each man and of the whole man.” <a class="fn-ref" href="#orig-note-110">[110]</a> In the decades that followed, the Social Doctrine of the Church reprised and reflected on this expression in order to indicate the practical ways in which the noble principles — dignity, the common good, the universal destination of goods, subsidiarity, solidarity and social justice — are implemented in real life. By “integral human development,” we mean a process in which the growth of individuals and peoples encompasses all dimensions of existence and opens the future to subsequent generations as well.</p>
+<p class="para-block" data-section="p-83" id="orig-p-83"><span class="para-num">83.</span>For individuals as well as for nations, development is both a duty and a right. Minimum conditions are required for enabling every person and people to flourish in accord with their dignity, without being kept in a state of dependence or excluded from access to necessary goods. Development is truly human when it places people at the center instead of the accumulation of wealth, and when it concerns peoples as well as individuals. Justice demands the recognition of the rights of society and the rights of peoples, and includes a responsibility toward future generations. Development is not truly human if it increases consumption for some while shifting costs and burdens onto others, or relegates entire regions to subordinate roles, preventing them from realizing their full potential. <a class="fn-ref" href="#orig-note-111">[111]</a> Development is integral when it is not limited to the economic sphere, but promotes quality of life in its spiritual, cultural, moral and relational dimensions, while respecting our common home, the diversity of peoples and their ways of life. <a class="fn-ref" href="#orig-note-112">[112]</a></p>
+<p class="para-block" data-section="p-84" id="orig-p-84"><span class="para-num">84.</span>Today, the concept of integral human development is a benchmark for the evaluation of integral ecology, which has become an indispensable dimension of the Church’s Social Doctrine. Indeed, the quality of development is measured by the ability to integrate justice toward people and the care of our common home, and to promote dignified living conditions, access to necessary goods, just social relations, care of creation and consideration for future generations. It follows that true progress is not what increases the wellbeing of some by degrading ecosystems, shifting costs onto the most disadvantaged communities, or compromising the living conditions of those who will follow us.</p>
+<p class="para-block" data-section="p-85" id="orig-p-85"><span class="para-num">85.</span>Seen in this light, integral human development is the framework through which we can interpret the changes of our time, including those brought about by the digital revolution. Technological innovations, including artificial intelligence, are not neutral, for they can either foster participation and justice or exacerbate inequality, control and exclusion. For this reason, they must be evaluated by asking a crucial question: Do they truly help individuals and peoples to become more humane and fraternal, while respecting our common home and future generations? It is here that the principles of Social Doctrine become concrete criteria for discernment regarding the issues which we will address in the following chapters.</p>
+<h2 data-section="h-02" id="orig-h-02">An examen for the Church</h2>
+<p class="para-block" data-section="p-86" id="orig-p-86"><span class="para-num">86.</span>In conclusion, I would like to touch on a point that is particularly close to my heart. Social Doctrine is not merely a message addressed to society; it is also an examination of conscience for the Church — a home and school of communion that is always called to ensure that the principles outlined in this chapter are applied, especially within its own structures. In the ecclesial context, the common good takes the form of a synodal approach for mission at the service of the Kingdom. Indeed, the Church is the “communitarian and historical subject of synodality and mission.” <a class="fn-ref" href="#orig-note-113">[113]</a> This requires attention to the way decisions are taken and responsibilities are exercised. The Final Document of the Synod identifies a culture of transparency, accountability and evaluation as key practices for missionary transformation. <a class="fn-ref" href="#orig-note-114">[114]</a></p>
+<p class="para-block" data-section="p-87" id="orig-p-87"><span class="para-num">87.</span>With this in mind, subsidiarity becomes the guiding principle for governance and pastoral life. It involves recognizing and supporting the faithful and intermediary ecclesial organizations as they carry out their responsibilities, valuing charisms and skills and avoiding any form of paternalism that suffocates evangelical freedom. In practical terms, the participation of the baptized in decision-making processes and their shared responsibility in the mission are achieved through genuine, rather than merely nominal, participatory bodies. <a class="fn-ref" href="#orig-note-115">[115]</a></p>
+<p class="para-block" data-section="p-88" id="orig-p-88"><span class="para-num">88.</span>For the Christian community, solidarity finds its source in the mystery of Christ and is nourished by the Eucharist. Solidarity emerges from communion in faith and the Sacraments: Baptism and Confirmation unite us in Christ, so that we may become one Body and one Spirit, one heart and one soul (cf. Eph 4:4; Acts 4:32). The Eucharist, which is the sacrament of unity, nurtures our belonging to the Body of Christ and teaches us how to share. The diverse sensibilities present in the Church and the strong convictions that animate each person are a source of richness if they remain anchored in the certainty that unity is a gift received and a responsibility to be fulfilled.</p>
+<p class="para-block" data-section="p-89" id="orig-p-89"><span class="para-num">89.</span>Living out justice in the Church means purifying ecclesial relationships and structures from distortions that give rise to inequality, lack of transparency and abuse of power. In this regard, listening to the victims of spiritual, economic, institutional, sexual and power-based abuse, as well as abuses of conscience, is an integral part of a journey toward justice, which includes acknowledging the harm done, just reparation and taking steps to prevent it from happening again. Every power is at the service of communion and mission. All authority is at the service of the People of God. This ministry of service is expressed not only through our faith celebrated and lived in the Sacraments, and in the adoption of a synodal style, but also in the concrete sharing of goods. Following the example of the early Church, ecclesial resources need to be shared so that no one among us may be in need (cf. Acts 4:34), and so that their administration may support the mission of proclaiming the Gospel to the poorest. Regular assessments of the exercise of ministerial responsibilities should be encouraged, not as judgments on individuals, but as tools for learning and correction oriented toward mission. <a class="fn-ref" href="#orig-note-116">[116]</a> Only to the extent that we are open to the action of the Holy Spirit will these principles of Social Doctrine become incarnate in ecclesial life. In this way, the Church will be able to bear credible witness to society that seeking the common good together, with shared responsibility and fraternity, is not a utopia, but a real possibility. <a class="fn-ref" href="#orig-note-117">[117]</a></p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-110"><strong>[110]</strong> Saint Paul VI, Encyclical Letter <em>Populorum Progressio</em> (26 March 1967), 14: AAS 59 (1967), 264.</li>
+<li id="orig-note-111"><strong>[111]</strong> Cf. ibid., 17: AAS 59 (1967), 265-266; Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 125-127: AAS 112 (2020), 1012-1013.</li>
+<li id="orig-note-112"><strong>[112]</strong> Cf. Saint Paul VI, Encyclical Letter <em>Populorum Progressio</em> (26 March 1967), 14: AAS 59 (1967), 264; Benedict XVI, Address to the Diplomatic Corps accredited to the Holy See (8 January 2007): AAS 99 (2007), 73; Francis, Address to Participants of the 3rd Global Meeting of the Indigenous Peoples’ Forum of the International Fund for Agricultural Development (15 February 2017): AAS 109 (2017), 244-245.</li>
+<li id="orig-note-113"><strong>[113]</strong> Final Document of the Second Session of the XVI Ordinary General Assembly of the Synod of Bishops (26 October 2024), 17.</li>
+<li id="orig-note-114"><strong>[114]</strong> Cf. ibid., 11.</li>
+<li id="orig-note-115"><strong>[115]</strong> Cf. ibid., 103-108.</li>
+<li id="orig-note-116"><strong>[116]</strong> Cf. ibid., 100-101.</li>
+<li id="orig-note-117"><strong>[117]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 94: AAS 112 (2020), 1001.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_004.html" class="pager-btn">← SEC_004</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_006.html" class="pager-btn">SEC_006 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_005</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第2章（3）— 総合的な人間開発と教会のための良心の糾明</h1>
+<h2 data-section="h-01" id="trans-h-01">総合的な人間開発</h2>
+<p class="para-block" data-section="p-82" id="trans-p-82"><span class="para-num">82.</span>パウロ6世は回勅『ポプロルム・プログレシオ』において、開発が真正であるのはそれが「総合的（インテグラル）」である場合のみ、すなわち「すべての人、そして人間全体の発展を促進する」<a class="fn-ref" href="#trans-note-110">[110]</a> ことができる場合のみであると明言されました。その後の数十年間にわたり、教会の社会教説は、尊厳・共通善・財の普遍的用途・補完性・連帯・社会正義という崇高な諸原理が現実の生活のなかで実践される具体的な道を示すために、この表現を受け継ぎ省察してきました。「<strong>総合的な人間開発</strong>」によってわたしたちが意味するのは、個人と諸民族の成長が存在のあらゆる次元を包み込み、さらに後の世代へと未来を開くプロセスなのです。</p>
+<p class="para-block" data-section="p-83" id="trans-p-83"><span class="para-num">83.</span>個人にとっても諸国家にとっても、開発は義務であると同時に権利です。すべての人と諸民族が、従属状態に留め置かれたり必要な財へのアクセスから排除されたりすることなく、自らの尊厳にふさわしく花開くためには、最低限の諸条件が不可欠です。開発が真に人間的であるのは、富の蓄積ではなく人間を中心におき、個人だけでなく諸民族全体に関わるときです。正義は、社会の権利と諸民族の権利の承認を求め、将来世代に対する責任を含みます。一部の人々の消費を増やす一方で他者にコストや負担を押しつけたり、地域全体を従属的な役割に追いやったりして、その潜在能力を十分に発揮する道を阻むような開発は、真に人間的とは言えません <a class="fn-ref" href="#trans-note-111">[111]</a>。開発が「総合的」であるのは、経済領域にとどまらず、わたしたちの共通の家と諸民族の多様性・生活様式を尊重しながら、霊的・文化的・道徳的・関係的な諸次元における生の質を高めるときなのです <a class="fn-ref" href="#trans-note-112">[112]</a>。</p>
+<p class="para-block" data-section="p-84" id="trans-p-84"><span class="para-num">84.</span>今日、総合的な人間開発の概念は、教会の社会教説の不可欠な次元となった「<strong>総合的なエコロジー</strong>」を評価するための基準点となっています。実際、開発の質は、人々に対する正義とわたしたちの共通の家への配慮とを統合し、尊厳ある生活条件、必要な財へのアクセス、公正な社会関係、被造物への配慮、そして将来世代への配慮を促進する力によって測られます。したがって、生態系を劣化させたり、最も不利な立場にある共同体にコストを転嫁したり、わたしたちの後に続く人々の生活条件を損なったりすることによって一部の人々の福利を高めるものは、真の進歩ではないのです。</p>
+<p class="para-block" data-section="p-85" id="trans-p-85"><span class="para-num">85.</span>この光に照らして見れば、総合的な人間開発は、デジタル革命がもたらす変化を含め、現代の諸変化を読み解くための枠組みとなります。人工知能を含む技術革新は中立ではありません。なぜならそれらは、参加と正義を促進することもあれば、不平等・支配・排除を悪化させることもあるからです。それゆえ技術革新は、次のような決定的な問いを立てることによって評価されなければなりません。「<strong>それらは、わたしたちの共通の家と将来世代を尊重しながら、個人と諸民族がより人間的で友愛に満ちた存在となるのを真に助けているだろうか</strong>」。ここにおいてこそ、社会教説の諸原理は、以下の諸章でわたしたちが取り組む諸問題に関する具体的な識別の基準となるのです。</p>
+<h2 data-section="h-02" id="trans-h-02">教会のための良心の糾明</h2>
+<p class="para-block" data-section="p-86" id="trans-p-86"><span class="para-num">86.</span>結びに、わたしの心に特段近くある一点に触れたいと思います。社会教説は単に社会に向けて発せられるメッセージではありません。それは、交わりの家であり学校である<strong>教会自身のための良心の糾明</strong>でもあるのです。教会は常に、本章で概説した諸原理がとりわけ自らの諸構造のなかで適用されるよう努めるべく招かれています。教会の文脈において、共通善は、神の国に奉仕する宣教のためのシノダルな姿勢というかたちをとります。実際、教会は「シノダリティと宣教の共同体的かつ歴史的な主体」<a class="fn-ref" href="#trans-note-113">[113]</a> なのです。このことは、決定がどのように下され、責任がどのように行使されるかに注意を払うことを求めます。シノドス最終文書は、宣教的刷新のための鍵となる実践として、「<strong>透明性・説明責任・評価の文化</strong>」を挙げています <a class="fn-ref" href="#trans-note-114">[114]</a>。</p>
+<p class="para-block" data-section="p-87" id="trans-p-87"><span class="para-num">87.</span>このことを念頭におけば、補完性は教会の統治と司牧生活のための指導原理となります。それは、信徒および教会内の中間諸組織が自らの責任を果たす際にそれを認め支え、カリスマ（賜物）と専門的能力を重んじ、福音的自由を窒息させるいかなる形態のパターナリズム（温情主義的支配）も避けることを意味します。実践的には、洗礼を受けたすべての信徒が意思決定プロセスに参加し、宣教における共同責任を担うことは、単なる名目上のものではなく実質的な参加機関を通じて実現されるのです <a class="fn-ref" href="#trans-note-115">[115]</a>。</p>
+<p class="para-block" data-section="p-88" id="trans-p-88"><span class="para-num">88.</span>キリスト教共同体にとって、連帯はキリストの神秘にその源泉を見いだし、聖体（エウカリスチア）によって養われます。連帯は信仰と秘跡における交わりから生まれます。洗礼と堅信はわたしたちをキリストのうちに結び合わせ、一つの体、一つの霊、一つの心、一つの魂とします（エフェソ4・4、使徒言行録4・32参照）。一致の秘跡である聖体は、キリストの体へのわたしたちの帰属を育み、分かち合うすべを教えてくれます。教会のなかに存在する多様な感性や一人ひとりを突き動かす強い確信は、一致とは与えられた賜物であり果たすべき責任であるという確信に根ざし続ける限り、豊かさの源泉となるのです。</p>
+<p class="para-block" data-section="p-89" id="trans-p-89"><span class="para-num">89.</span>教会のなかで正義を生きるとは、不平等、透明性の欠如、権力の濫用を生み出す歪みから、教会内の人間関係と諸構造を浄化することを意味します。この点において、<strong>霊的・経済的・制度的・性的および権力に基づく虐待、ならびに良心の虐待の被害者たちに耳を傾けること</strong>は、正義へ向かう歩みの不可欠な一部です。そこには、引き起こされた害を認めること、公正な補償を行うこと、そして再発を防ぐための措置を講じることが含まれます。すべての権力は交わりと宣教への奉仕のためにあります。すべての権威は神の民への奉仕のためにあるのです。この奉仕の務めは、秘跡において祝われ生きられる信仰やシノダルなスタイルの採用を通してだけでなく、財の具体的な分かち合いを通しても表されます。初代教会の模範に倣い、わたしたちのなかに乏しい者が一人もいないように（使徒言行録4・34参照）、またその管理が最も貧しい人々へ福音を告げ知らせる宣教を支えるように、教会の資源は分かち合われなければなりません。奉仕職の責任の行使について定期的な評価を行うことは、個人に対する裁きとしてではなく、宣教へと方向づけられた学びと是正のための道具として奨励されるべきです <a class="fn-ref" href="#trans-note-116">[116]</a>。わたしたちが聖霊の働きに心を開く度合いに応じてのみ、社会教説のこれらの諸原理は教会生活のなかに受肉していくのです。こうして教会は、共同責任と友愛をもって共に共通善を追求することはユートピアではなく現実の可能性であるという信頼に足る証しを、社会に向けて立てることができるようになるでしょう <a class="fn-ref" href="#trans-note-117">[117]</a>。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-110"><strong>[110]</strong> 聖パウロ6世、回勅『ポプロルム・プログレシオ（<em>Populorum Progressio</em>）』（1967年3月26日）14: AAS 59 (1967), 264.</li>
+<li id="trans-note-111"><strong>[111]</strong> 同上、17参照: AAS 59 (1967), 265-266; フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）125-127: AAS 112 (2020), 1012-1013.</li>
+<li id="trans-note-112"><strong>[112]</strong> 聖パウロ6世、回勅『ポプロルム・プログレシオ（<em>Populorum Progressio</em>）』（1967年3月26日）14参照: AAS 59 (1967), 264; ベネディクト16世、教皇庁駐在外交団への講話（2007年1月8日）: AAS 99 (2007), 73; フランシスコ、国際農業開発基金（IFAD）先住民族フォーラム第3回世界会議参加者への講話（2017年2月15日）: AAS 109 (2017), 244-245.</li>
+<li id="trans-note-113"><strong>[113]</strong> 第16回世界代表司教会議（シノドス）通常総会第2会期最終文書（2024年10月26日）17.</li>
+<li id="trans-note-114"><strong>[114]</strong> 同上、11参照。</li>
+<li id="trans-note-115"><strong>[115]</strong> 同上、103-108参照。</li>
+<li id="trans-note-116"><strong>[116]</strong> 同上、100-101参照。</li>
+<li id="trans-note-117"><strong>[117]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）94参照: AAS 112 (2020), 1001.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_004.html" class="pager-btn">← SEC_004</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_006.html" class="pager-btn">SEC_006 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_005</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第2章（3）— 総合的な人間開発と教会のための良心の糾明</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第82〜89項）は、第2章の締めくくりであり、前半（<code>SEC_003</code>〜<code>SEC_004</code>）で定式化した社会教説の諸原理を<strong>実践的な評価軸へと統合し、さらにその刃をまず教会自身へ向ける</strong>きわめて誠実な転換点です。</p>
+<ol>
+<li><strong>総合的な人間開発（82〜85項）</strong>: パウロ6世の「総合的な人間開発」とフランシスコの「総合的なエコロジー」を接続し、次章（第3章）以降のAI・技術論を貫く<strong>決定的な識別基準</strong>を提示する。</li>
+<li><strong>教会のための良心の糾明（86〜89項）</strong>: 社会へ説教する前に、まず教会自身が自らの統治構造・参加機関・資産運用・虐待対応において社会教説の諸原理を実践できているかを厳しく自己点検する。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>AI・技術革新を測る「決定的な問い」（第85項）</h3>
+<p>第85項は、第3章以降（テクノロジーと支配・真理・労働・自由）を読み解く際の合言葉となる評価基準を1文に凝縮しています。</p>
+<blockquote>
+<p>それらは、わたしたちの共通の家と将来世代を尊重しながら、個人と諸民族がより人間的で友愛に満ちた存在となるのを真に助けているだろうか。</p>
+</blockquote>
+<p>ここには、(1) 個人と諸民族の人間化・友愛、(2) 共通の家（環境・生態系）への敬意、(3) 将来世代への責任、という3つの評価軸が同時に組み込まれています。</p>
+<h3>社会教説の諸原理を「教会内部」へ適用する構造（第86〜89項）</h3>
+<p>レオ14世は、直前の節（<code>SEC_004</code>）で社会・国家・テック企業に向けて論じた4つの原理を、そのまま教会自身の自己点検項目へとミラーリングしています。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>社会教説の原理</th>
+<th>教会内部での実践・良心の糾明（第86〜89項）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>共通善</strong>（86項）</td>
+<td>宣教のための<strong>シノダルな姿勢</strong>。2024年シノドス最終文書が掲げた「透明性・説明責任・評価の文化」の導入</td>
+</tr>
+<tr>
+<td><strong>補完性</strong>（87項）</td>
+<td>信徒や教会内中間組織のカリスマと専門性の尊重。パターナリズムの排除と、<strong>名目ではない実質的な参加機関</strong>の整備</td>
+</tr>
+<tr>
+<td><strong>連帯</strong>（88項）</td>
+<td>洗礼・堅信・聖体（エウカリスチア）に根ざす一致。多様な感性や確信を分断ではなく豊かさへ転化する</td>
+</tr>
+<tr>
+<td><strong>社会正義</strong>（89項）</td>
+<td>不平等・不透明・権力濫用の浄化。<strong>霊的・経済的・制度的・性的・権力・良心の虐待</strong>の被害者への傾聴・認知・公正な補償・再発防止。教会資源の分かち合いと、奉仕職の定期的評価</td>
+</tr>
+</tbody>
+</table></div>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart LR
+    A[&quot;社会教説の五原理（第2章-2）&quot;] --&gt; B[&quot;総合的な人間開発と総合的エコロジー&quot;]
+    B --&gt; C[&quot;外向き: 第3章以降のAI・技術評価の識別基準&quot;]
+    B --&gt; D[&quot;内向き: 教会自身の良心の糾明（86〜89項）&quot;]
+    D --&gt; E[&quot;シノダリティ・透明性・説明責任・虐待是正と補償&quot;]
+    E --&gt; F[&quot;社会に対する信頼に足る証し（Credible Witness）&quot;]
+</div></div>
+<ul>
+<li><strong>「自己点検なき倫理批判は説得力をもたない」という誠実さ</strong>: 第3章で巨大テック企業やテクノクラシーに対して「透明性・説明責任・独立した評価」を求める直前に、まず教会自身の統治に「透明性・説明責任・評価の文化」（86項）と「奉仕職の定期的評価」（89項）を課している構成は、文書全体の信頼性（Credibility）を飛躍的に高めています。</li>
+<li><strong>虐待の6類型を明示（89項）</strong>: 性的虐待だけでなく、「<strong>霊的・経済的・制度的・性的・権力に基づく虐待、ならびに良心の虐待</strong>」と6つの領域を明確に列挙し、傾聴・害の承認・公正な補償・再発防止の4ステップを正義の不可欠な要素と明言している点が注目されます。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>2024年シノドス最終文書の積極的継承（86〜89項・脚注[113]〜[116]）</strong>: 本節で4度にわたり引用されているのは、前教皇フランシスコのもとで2024年10月26日に採択された「第16回世界代表司教会議（シノドス）通常総会第2会期最終文書」です。教皇レオ14世は、シノドスが打ち出した教会統治の透明性・説明責任・評価・実質的参加機関という改革路線を、単なる一過性の会議文書にとどめず、社会回勅の正式な教導権のうちに組み込んで定着させています。</li>
+<li><strong>「良心の糾明（<em>examen</em>）」という語</strong>: 見出しの <em>An examen for the Church</em> は、キリスト教霊性（とりわけイグナチオ霊性など）で日々の祈りのなかで神の前に自らを振り返る「良心の糾明（エグザメン）」を指す語です。制度改革を単なる組織マネジメントではなく、聖霊に開かれた霊的回心のプロセスとして捉えるニュアンスが込められています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_004.html" class="pager-btn">← SEC_004</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_006.html" class="pager-btn">SEC_006 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

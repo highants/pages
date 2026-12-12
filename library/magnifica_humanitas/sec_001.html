@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第1章前半（第17〜27項）の日本語全訳。第2バチカン公会議『現代世界憲章』60周年を踏まえ、地上の自律性、諸科学との対話、真理の非独占と「多面体」の比喩を通じ、歴史における交わりの神学としての社会教説を解説する。">
+  <title>【並列リーダー】第1章（1）— 人類の歴史を共に歩む教会 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_001</span>
+            <h1 class="header-title">
+              <span class="title-full">第1章（1）— 人類の歴史を共に歩む教会</span>
+              <span class="title-mobile">SEC_001 第1章（1）— 人類の歴史を共に歩む教会</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_000.html" class="pager-btn" title="前のセクション">← SEC_000</a>
+            <a href="sec_002.html" class="pager-btn" title="次のセクション">SEC_002 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">人類の歴史を共に歩む教会</option>
+              <option value="h-02">人文・社会科学と対話する神のことばの知恵</option>
+              <option value="h-03">共同の識別としての社会教説</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">人類の歴史を共に歩む教会</option>
+              <option value="h-02">人文・社会科学と対話する神のことばの知恵</option>
+              <option value="h-03">共同の識別としての社会教説</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_001)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_001)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_001)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_001</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:00:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">2</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, 第2バチカン公会議, 共同の識別</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章前半（第17〜27項）の日本語全訳。第2バチカン公会議『現代世界憲章』60周年を踏まえ、地上の自律性、諸科学との対話、真理の非独占と「多面体」の比喩を通じ、歴史における交わりの神学としての社会教説を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_001</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:00:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">2</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, 第2バチカン公会議, 共同の識別</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章前半（第17〜27項）の原文。地上の現実の自律性と教会・政治共同体の区別、人文・社会科学との対話、真理を独占せず多面体として共有する「共同の識別」としての社会教説の動態的性格を論じる。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_001</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:00:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">2</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, 第2バチカン公会議, 共同の識別</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章前半（第17〜27項）の読み解きガイド。地上の自律性と政教分離の原理、善きサマリア人の比喩、教皇レオ14世の「真理の独占否定」、フランシスコの「時間は空間に優る」「多面体」概念とAI議論への接続を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_001
+title: 【翻訳】第1章（1）— 人類の歴史を共に歩む教会
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:00:00&quot;
+description: 回勅『Magnifica Humanitas』第1章前半（第17〜27項）の日本語全訳。第2バチカン公会議『現代世界憲章』60周年を踏まえ、地上の自律性、諸科学との対話、真理の非独占と「多面体」の比喩を通じ、歴史における交わりの神学としての社会教説を解説する。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 社会教説
+- 第2バチカン公会議
+- 共同の識別
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 2
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_001</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 1-1 — A Church journeying through human history</h1>
+<p class="para-block" data-section="p-17" id="orig-p-17"><span class="para-num">17.</span>In this first chapter, I intend to present synthetically how the Social Doctrine of the Church has taken shape in the recent Papal Magisterium and in the Second Vatican Council, in order to demonstrate its dynamic character. Indeed, in each era the <em>res novae</em> require that this teaching address historical questions in the light of revealed Truth. In this regard, artificial intelligence, too, should not be considered as merely yet another theme to be studied or a crisis to be managed, but rather as a development that challenges the categories of Social Doctrine from within, calling for their further development in fidelity to the Gospel.</p>
+<p class="para-block" data-section="p-18" id="orig-p-18"><span class="para-num">18.</span>This overview, however, would not be very comprehensible if, before reflecting on the contribution of individual popes and their most relevant documents, we do not first clarify some fundamental principles concerning the way in which the Church exists in history and relates to the world. Failing to do so would expose Social Doctrine to the risk of being perceived as an undue interference in “worldly” matters or as an external code of ethics imposed from above. In reality, it stems from a Church that walks alongside humanity, recognizing the autonomy of earthly realities and the distinction between ecclesial and political communities. Indeed, it is for this very reason that she strives to serve the common good.</p>
+<h2 data-section="h-01" id="orig-h-01">A Church journeying through human history</h2>
+<p class="para-block" data-section="p-19" id="orig-p-19"><span class="para-num">19.</span>The Church is present in the world as a sign of unity for the entire human family. She recognizes today’s questions and challenges as the current setting in which to carry out her particular vocation of listening, dialogue and service, and of being responsive to everything concerning the lives of contemporary men and women. This involvement in people’s lives helps the Church understand ever more clearly that her mission has a historical scope and entails a responsibility for the way in which social relations are built. For this reason, she cannot consider herself a stranger to the forces shaping society. On the contrary, the Church actively participates in the processes by which society grows and is organized, and she offers her own contribution to the creation of a more just and fraternal society. Pope Francis emphasized this historical dimension of the Church’s mission: “No one can demand that religion should be relegated to the inner sanctum of personal life, without influence on societal and national life, without concern for the soundness of civil institutions, without a right to offer an opinion on events affecting society.” <a class="fn-ref" href="#orig-note-9">[9]</a></p>
+<p class="para-block" data-section="p-20" id="orig-p-20"><span class="para-num">20.</span>The Church’s vocation and duty to accompany humanity in the specifics of history leads her to recognize that earthly realities possess their own proper character and order. The Second Vatican Council expressed this principle with particular precision in the Pastoral Constitution <em>Gaudium et Spes</em>, whose sixtieth anniversary we remembered and celebrated with gratitude on 7 December 2025: “If by the autonomy of earthly affairs is meant that created things and societies themselves enjoy their own laws and values… then the demand for autonomy is perfectly in order.” <a class="fn-ref" href="#orig-note-10">[10]</a> This affirmation shows that creation bears the imprint of an original goodness that our human outlook must preserve, cultivate and bring to fulfilment. In this regard, the Church offers herself in a way that helps to interpret reality in all its depth. She supports with humble firmness the choices that promote the dignity of every person, the cohesion of communities and the good of all. The Church thus stands alongside the world without overpowering it, so that the promise of justice and peace that the Holy Spirit continues to sustain in the heart of humanity may come to fruition in every human endeavor.</p>
+<p class="para-block" data-section="p-21" id="orig-p-21"><span class="para-num">21.</span>Recognizing that God upholds the freedom of men and women in the unfolding of history, the Second Vatican Council affirmed the distinction between the ecclesial community and the political community, emphasizing that each must operate with full autonomy. The Church’s presence in the world is also expressed through her relationship with civil society and public institutions. By engaging with these entities, the Church acknowledges the value of social and political realities and honors their specific responsibilities, supporting everything that fosters the wellbeing of individuals and strengthens the fabric of society. The Church does not claim to assume the functions belonging to the State. On the contrary, she esteems those who serve the common good, and she firmly acknowledges the responsibility that civil institutions hold within society. At the same time, the mission entrusted to the Church prompts her to address the real suffering of the men and women of our time. This closeness does not stem from an intent to supplant civil institutions, much less from an implicit criticism of their work. Rather, it stems from evangelical charity, which impels the Church to draw near to the wounds of humanity whenever they surface with greater severity. When the Church intervenes, she does so following the example of the Good Samaritan, with discretion and closeness, aware that what arises from urgent necessity cannot become the norm, nor replace the institutional responsibilities proper to the civil community.</p>
+<p class="para-block" data-section="p-22" id="orig-p-22"><span class="para-num">22.</span>Starting from this twofold acknowledgment — the autonomy of earthly realities and the distinction between ecclesiastical and political spheres of competence — allows for a clearer understanding of the direction that the Second Vatican Council set for the Church in her relationship with the world. <em>Gaudium et Spes</em> reminds us that “it is the task of the whole People of God, particularly of its pastors and theologians, to listen to and distinguish the many voices of our times and to interpret them in the light of God’s word, in order that the revealed Truth may be more deeply penetrated, better understood and more suitably presented.” <a class="fn-ref" href="#orig-note-11">[11]</a> Listening to the “many voices” is no mere sociological exercise, but instead requires spiritual discernment. Guided by the Spirit, the People of God come to recognize in cultural and social transformations both the signs of the presence of Christ, who comes and guides history toward its fulfilment, and those aberrations that obscure his face. In this way, the essential core of revealed Truth is not altered, but made explicit and adopted as a living standard for guiding concrete choices, inspiring paths of personal and communal conversion, promoting structural reforms and supporting new forms of evangelical witness in public life. History is thus understood as one of the places in which the Church allows herself to be taught by the Spirit about the humanizing power of the Gospel; and she learns to develop her own teaching at the service of the dignity of every person and the good of all peoples.</p>
+<h2 data-section="h-02" id="orig-h-02">The wisdom of the word of God in dialogue with the human sciences</h2>
+<p class="para-block" data-section="p-23" id="orig-p-23"><span class="para-num">23.</span>The Church regards all who sincerely seek “truth, goodness and beauty” as companions on the journey, and considers them as “precious allies” <a class="fn-ref" href="#orig-note-12">[12]</a> in defending the dignity of every person and in caring for creation. Adopting the pastoral approach of the Second Vatican Council, which invites us to listen, discern and interpret the signs of the times, and enlightened by the wisdom of the word, the Church is not afraid to encounter human knowledge. Indeed, the word of God provides reliable standards for establishing paths of justice and opening ways of reconciliation and peace among peoples. When it comes to applying these standards to the complex situations of our time, the contributions of philosophy and of the human and social sciences is essential. These disciplines help us understand and analyze cultural, economic and political dynamics more deeply. Saint John Paul II recalled that the Church welcomes the contributions of the social sciences in order “to draw from them concrete insights that help her carry out her magisterial office.” <a class="fn-ref" href="#orig-note-13">[13]</a> A dialogue with such kinds of knowledge does not diminish the power of the Gospel. On the contrary, it makes it possible to identify with greater clarity what genuinely fosters the lives of individuals and communities. Following this perspective, Pope Francis emphasized that when dealing with many specific questions, the Church does not claim to offer “a definitive opinion,” <a class="fn-ref" href="#orig-note-14">[14]</a> but recognizes the importance of listening to scientific research and of encouraging a serious and honest debate among experts while welcoming a diversity of opinions.</p>
+<p class="para-block" data-section="p-24" id="orig-p-24"><span class="para-num">24.</span>Nourished by this fruitful dialogue between the Gospel and human knowledge, the Church has progressively developed her Social Doctrine, cultivating in history a wise patrimony marked by theological and anthropological coherence rooted in the Christian understanding of the person. Precisely because this patrimony arises from faith and a corresponding vision of reality, it does not amount to a repertoire of technical solutions or an economic or political model to be set against others. Instead, it belongs to a different order, <a class="fn-ref" href="#orig-note-15">[15]</a> namely that of the principles that guide the interpretation of events and sustain an evangelical understanding of historical processes and the choices these entail. Herein lies the proper function of Social Doctrine, which does not claim to supplant the responsibilities of politics or institutions, but offers itself as a foundation for collective discernment, helping to recognize and promote whatever serves the dignity of persons, the vitality of communities and the common good.</p>
+<h2 data-section="h-03" id="orig-h-03">Social Doctrine as a shared discernment</h2>
+<p class="para-block" data-section="p-25" id="orig-p-25"><span class="para-num">25.</span>Understanding that the truth is a gift to be shared, not a possession to be monopolized, frees the Church from the temptation of seeking forms of presence based on power. In order to rediscover the evangelical approach of a gentle proclamation of truth that is not imposed, Saint John Paul II invited us to examine honestly the times when acquiescence was given to “intolerance and even the use of violence in the service of truth.” <a class="fn-ref" href="#orig-note-16">[16]</a> In this same vein, I too have reaffirmed that the Church “does not claim to possess a monopoly on truth,” <a class="fn-ref" href="#orig-note-17">[17]</a> because truth is not a territory to be defended, but a good to be shared. For his part, Pope Francis expressed this same perspective in his striking phrase, “time is greater than space.” <a class="fn-ref" href="#orig-note-18">[18]</a> What matters most is not occupying positions of power or defending cultural strongholds, but initiating good processes and enabling them to mature. In this way, the truth of the Gospel is not imposed from above, but grows over time within the concrete interweaving of lives, communities and cultures. This is not a truth that fears diversity, but instead welcomes and guides it. It does not eliminate conflicts, but transforms them, reuniting that which history tends to scatter. This concept can also be illustrated by the image of a multifaceted polyhedron, <a class="fn-ref" href="#orig-note-19">[19]</a> in which the one truth of the Gospel is reflected from different angles.</p>
+<p class="para-block" data-section="p-26" id="orig-p-26"><span class="para-num">26.</span>This attitude of openness to truth, which is at the same time both one and diverse, profoundly expresses the catholicity of the Church, for she embraces the entire human family yet is also immersed in the concrete situations of peoples and cultures. The Second Vatican Council reminds us that, in virtue of this very catholicity, “each part contributes its own gifts to other parts and to the entire Church.” <a class="fn-ref" href="#orig-note-20">[20]</a> In this way, the Church grows as a whole and as individual communities thanks to a mutual exchange and to shared efforts toward an ever fuller communion. It follows, then, that the People of God are not only gathered together from many peoples, but are also intertwined through different functions, vocations, cultures and traditions, each being called to support and enrich one another. From this perspective, Saint Paul VI acknowledged that, given the great variety of historical situations, it is unrealistic to think that the Church’s Social Doctrine can propose a single response that is valid in all contexts. <a class="fn-ref" href="#orig-note-21">[21]</a> For this reason, he invited each Christian community to interpret the reality in its own country with clarity and responsibility. The fruitful tension between the universality of the Church’s mission and her local roots is an intrinsic aspect of her life, for she encompasses the whole world, while addressing the specific issues of each context as the real setting in which the Gospel takes shape.</p>
+<p class="para-block" data-section="p-27" id="orig-p-27"><span class="para-num">27.</span>In light of what has been said so far, the Church’s Social Doctrine can be seen more authentically. It is not a handbook of principles and norms to be applied, but a process of shared discernment. It is born from the encounter between the eternal truth of the Gospel and the questions of history. It allows itself to be challenged by the signs of the times, and draws nourishment from the contributions of science, culture and human experience. Therefore, when the dignity of our brothers and sisters is violated, when politics fails to address the tragedies of humanity, when the economy turns against the person or science oversteps the limits of its competence, <a class="fn-ref" href="#orig-note-22">[22]</a> the Church — together with other Christian denominations and believers of other religions — must make her voice heard, not in order to dominate, but to promote communion. Understood in this way, Social Doctrine becomes a theology of communion in history, a history in which the Word made flesh continues to be present through dialogue, memory and prophecy.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-9"><strong>[9]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 183: AAS 105 (2013), 1097.</li>
+<li id="orig-note-10"><strong>[10]</strong> Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 36: AAS 58 (1966), 1054; cf. Decree on the Apostolate of the Laity <em>Apostolicam Actuositatem</em>, 7: AAS 58 (1966), 843-844.</li>
+<li id="orig-note-11"><strong>[11]</strong> Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 44: AAS 58 (1966), 1065.</li>
+<li id="orig-note-12"><strong>[12]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 257; AAS 105 (2013), 1123.</li>
+<li id="orig-note-13"><strong>[13]</strong> Saint John Paul II, Apostolic Letter issued “Motu Proprio” <em>Socialium Scientiarum</em> (1 January 1994): AAS 86 (1994), 209.</li>
+<li id="orig-note-14"><strong>[14]</strong> Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 61: AAS 107 (2015), 871.</li>
+<li id="orig-note-15"><strong>[15]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 41: AAS 80 (1988), 570-572.</li>
+<li id="orig-note-16"><strong>[16]</strong> Saint John Paul II, Apostolic Letter <em>Tertio Millennio Adveniente</em> (10 November 1994), 35: AAS 87 (1995), 27.</li>
+<li id="orig-note-17"><strong>[17]</strong> Address to the Members of the “Centesimus Annus Pro Pontifice” Foundation (17 May 2025): AAS 117 (2025), 696.</li>
+<li id="orig-note-18"><strong>[18]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 222: AAS 105 (2013), 1111.</li>
+<li id="orig-note-19"><strong>[19]</strong> Cf. ibid., 236: AAS 105 (2013), 1115; Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 215: AAS 112 (2020), 1045-1046.</li>
+<li id="orig-note-20"><strong>[20]</strong> Second Vatican Ecumenical Council, Dogmatic Constitution <em>Lumen Gentium</em>, 13: AAS 57 (1965), 17.</li>
+<li id="orig-note-21"><strong>[21]</strong> Cf. Saint Paul VI, Apostolic Letter <em>Octogesima Adveniens</em> (14 May 1971), 4: AAS 63 (1971), 403.</li>
+<li id="orig-note-22"><strong>[22]</strong> Cf. Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 243: AAS 105 (2013), 1118.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_000.html" class="pager-btn">← SEC_000</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_002.html" class="pager-btn">SEC_002 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_001</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第1章（1）— 人類の歴史を共に歩む教会</h1>
+<p class="para-block" data-section="p-17" id="trans-p-17"><span class="para-num">17.</span>この第1章において、わたしは近年の教皇教導権および第2バチカン公会議のなかで、教会の社会教説がどのように形づくられてきたかを総合的に提示し、その動態的な性格を明らかにしたいと思います。実際、いつの時代においても「新しい事態（<em>res novae</em>）」は、この教えが啓示された真理の光のもとで歴史的問いに応答することを求めます。この点において、人工知能もまた、単に研究すべきもう一つのテーマや管理すべき危機として捉えられるべきではなく、むしろ社会教説の諸カテゴリーを内側から問い直し、福音への忠実さのうちにそのさらなる発展を促す出来事として受け止められるべきなのです。</p>
+<p class="para-block" data-section="p-18" id="trans-p-18"><span class="para-num">18.</span>しかしながら、個々の教皇たちの貢献やその最も重要な文書について省察する前に、教会が歴史のなかでどのように存在し、世界とどう関わるのかという幾つかの基本原理をあらかじめ明確にしておかなければ、この概観は十分に理解されないでしょう。そうしなければ、社会教説は「世俗的な」事柄への不当な干渉、あるいは上から押しつけられる外的な倫理規範のように受け取られる危険にさらされます。実際には、社会教説は、地上の現実の自律性と教会共同体・政治共同体の区別を認めつつ、人類と並んで歩む教会から生まれるものです。まさしくそれゆえにこそ、教会は共通善に奉仕しようと努めるのです。</p>
+<h2 data-section="h-01" id="trans-h-01">人類の歴史を共に歩む教会</h2>
+<p class="para-block" data-section="p-19" id="trans-p-19"><span class="para-num">19.</span>教会は、全人類家族にとっての一致のしるしとして世界のうちに存在しています。教会は、今日の問いと課題を、傾聴・対話・奉仕という自らの固有の召命を実践し、現代の男女の生活に関わるすべての事柄に応答するための現在の場として認識しています。人々の生活へのこの関わりは、教会の使命が歴史的な射程をもち、社会関係がどのように築かれるかに対する責任を伴うことを、教会にいっそう明確に理解させます。それゆえ、教会は社会を形づくる諸力に対して自らを無縁な存在と見なすことはできません。それどころか、教会は社会が成長し組織されていくプロセスに積極的に参与し、より公正で友愛に満ちた社会の創造に向けて自らの貢献を捧げるのです。教皇フランシスコは、教会の使命がもつこの歴史的次元を次のように強調されました。「宗教は個人の内面の聖域に押し込められるべきであり、社会生活や国家生活に影響を及ぼすことも、市民的諸制度の健全さに関心を寄せることも、社会に影響を与える出来事について意見を述べる権利ももつべきではない、と要求できる者は誰もいません」<a class="fn-ref" href="#trans-note-9">[9]</a>。</p>
+<p class="para-block" data-section="p-20" id="trans-p-20"><span class="para-num">20.</span>歴史の具体的な歩みのなかで人類に寄り添うという教会の召命と務めは、地上の現実が固有の性格と秩序を備えていることを教会に認めさせます。第2バチカン公会議は、2025年12月7日に感謝のうちに60周年を記念し祝った現代世界憲章『ガウディウム・エト・スペス』のなかで、この原理をとりわけ明晰に表現しました。「もし地上の事柄の自律性ということが、被造物や社会そのものが固有の法則と価値を備えていることを意味するのであれば……自律性の要求はまったく正当なものです」<a class="fn-ref" href="#trans-note-10">[10]</a>。この肯定は、被造界が根源的な善さの刻印を帯びており、わたしたち人間の眼差しはそれを守り、育み、完成へと導かなければならないことを示しています。この点において教会は、現実をそのあらゆる深みにおいて解釈する助けとなる仕方で自らを差し出します。教会は、すべての人の尊厳、共同体の結束、そしてすべての人の善を促進する選択を、謙虚でありながら確固とした態度で支えます。こうして教会は、世界を圧倒することなく世界に寄り添い、聖霊が人類の心のなかに絶えず支え続けている正義と平和の約束が、あらゆる人間の営みにおいて実を結ぶようにするのです。</p>
+<p class="para-block" data-section="p-21" id="trans-p-21"><span class="para-num">21.</span>歴史の展開のなかで神が男女の自由を支えておられることを認め、第2バチカン公会議は、教会共同体と政治共同体の区別を明言し、双方が完全な自律性をもって活動しなければならないことを強調しました。世界における教会の現存は、市民社会や公的諸制度との関係を通じても表されます。これらの主体と関わることによって、教会は社会的・政治的現実の価値を認め、それら固有の責任に敬意を払い、個人の福利を育み社会の絆を強めるすべての事柄を支援します。教会は、国家に属する機能を自ら引き受けようとは主張しません。それどころか、共通善に奉仕する人々を尊び、市民的諸制度が社会のなかで担う責任をしっかりと認めます。同時に、教会に委ねられた使命は、現代の男女が抱える現実の苦しみに向き合うよう教会を促します。この寄り添いは、市民的諸制度に取って代わろうとする意図から生じるものではなく、ましてやその働きへの暗黙の批判から生じるものでもありません。むしろそれは、人類の傷がとりわけ深刻な形で現れるたびにそこへ近づくよう教会を駆り立てる、福音的な愛から生まれるのです。教会が介入するとき、それは「善きサマリア人」の模範に倣い、節度と親密さをもって行われます。切迫した必要から生じた対応が常態となってはならず、市民共同体に固有の制度的責任に取って代わることもできないと自覚しながら行動するのです。</p>
+<p class="para-block" data-section="p-22" id="trans-p-22"><span class="para-num">22.</span>この二重の承認――すなわち、地上の現実の自律性と、教会と政治それぞれの管轄領域の区別――を出発点とすることで、第2バチカン公会議が世界との関係において教会に示した方向性を、より明瞭に理解することができます。『ガウディウム・エト・スペス』はわたしたちにこう思い起こさせます。「現代のさまざまな声に耳を傾け、それらを見分け、神のことばの光のもとで解釈することは、神の民全体、とりわけその司牧者と神学者の務めであり、それによって啓示された真理がいっそう深く洞察され、よりよく理解され、より適切に提示されるためです」<a class="fn-ref" href="#trans-note-11">[11]</a>。「さまざまな声」に耳を傾けることは、単なる社会学的な作業ではなく、霊的な識別を必要とします。霊に導かれて、神の民は文化的・社会的変容のなかに、到来して歴史を完成へと導かれるキリストの現存のしるしと、主の御顔を覆い隠す歪みとの双方を見分けるようになります。こうして、啓示された真理の本質的な核は変質することなく、むしろ明確にされ、具体的な選択を導き、個人と共同体の回心の道を促し、構造的改革を推し進め、公的生活における新たな福音的証しを支える生きた基準として受け入れられるのです。こうして歴史は、福音がもつ人間化の力について教会が聖霊から教えを受ける場の一つとして理解され、教会はすべての人の尊厳とすべての民の善に奉仕する自らの教えを発展させることを学ぶのです。</p>
+<h2 data-section="h-02" id="trans-h-02">人文・社会科学と対話する神のことばの知恵</h2>
+<p class="para-block" data-section="p-23" id="trans-p-23"><span class="para-num">23.</span>教会は、「真・善・美」を誠実に探求するすべての人々を旅の同伴者と見なし、すべての人の尊厳を守り被造物を大切にする営みにおける「<strong>かけがえのない同盟者</strong>」<a class="fn-ref" href="#trans-note-12">[12]</a> と考えています。時代のしるしに耳を傾け、識別し、解釈するよう招く第2バチカン公会議の司牧的姿勢を受け継ぎ、みことばの知恵に照らされた教会は、人間の知識と出会うことを恐れません。実際、神のことばは、正義の道を確立し、諸国民のあいだに和解と平和の道を開くための確かな基準を与えてくれます。しかし、これらの基準を現代の複雑な状況に適用するにあたっては、哲学ならびに人文・社会科学の貢献が不可欠です。これらの学問分野は、文化的・経済的・政治的力学をより深く理解し分析する助けとなります。聖ヨハネ・パウロ2世は、教会が社会科学の貢献を歓迎するのは、「教導職の務めを果たす助けとなる具体的な洞察をそこから引き出すため」<a class="fn-ref" href="#trans-note-13">[13]</a> であると述べられました。こうした知識との対話は、福音の力を弱めることはありません。それどころか、個人と共同体の生を真に育むものをいっそう明確に見極めることを可能にするのです。この視点に沿って、教皇フランシスコは、多くの具体的な問題に関して教会は「決定的な見解」<a class="fn-ref" href="#trans-note-14">[14]</a> を提示しようとは主張せず、科学的研究に耳を傾け、意見の多様性を歓迎しながら専門家のあいだで真剣かつ誠実な議論を促すことの重要性を認めている、と強調されました。</p>
+<p class="para-block" data-section="p-24" id="trans-p-24"><span class="para-num">24.</span>福音と人間の知識とのこの実り豊かな対話に養われて、教会は歴史のなかで社会教説を段階的に発展させ、キリスト教的な人格理解に根ざした神学的・人間学的一貫性を備えた英知の遺産を培ってきました。この遺産はまさしく信仰とそれに対応する現実観から生じるものであるため、技術的な解決策の目録や、他のモデルに対抗して提示される経済的・政治的モデルではありません。そうではなく、それは異なる次元に属するもの <a class="fn-ref" href="#trans-note-15">[15]</a>、すなわち出来事の解釈を導き、歴史的プロセスとそれに伴う選択についての福音的理解を支える諸原理の次元に属するのです。ここにこそ社会教説固有の役割があります。社会教説は、政治や諸制度の責任に取って代わろうとは主張せず、集団的な識別の土台として自らを差し出し、人格の尊厳、共同体の活力、そして共通善に資するすべてのものを認識し促進する助けとなるのです。</p>
+<h2 data-section="h-03" id="trans-h-03">共同の識別としての社会教説</h2>
+<p class="para-block" data-section="p-25" id="trans-p-25"><span class="para-num">25.</span>真理は独占すべき所有物ではなく、分かち合われるべき賜物であると理解することは、権力に基づく存在様式を追い求める誘惑から教会を解放します。押しつけではなく穏やかに真理を告げるという福音的姿勢を再発見するため、聖ヨハネ・パウロ2世は、「真理への奉仕の名のもとに不寛容や暴力の行使さえ容認された」<a class="fn-ref" href="#trans-note-16">[16]</a> 時代を誠実に省みるようわたしたちに呼びかけられました。同じ流れのなかで、わたし自身も、教会は「<strong>真理の独占権を主張しない</strong>」<a class="fn-ref" href="#trans-note-17">[17]</a> と改めて明言しました。真理とは防衛すべき領土ではなく、分かち合われるべき善だからです。教皇フランシスコもまた、この同じ視点を「<strong>時間は空間に優る</strong>」<a class="fn-ref" href="#trans-note-18">[18]</a> という印象的な言葉で表されました。最も大切なのは、権力の座を占めることや文化的牙城を守ることではなく、良いプロセスを始動させ、それが成熟していくのを可能にすることです。このようにして、福音の真理は上から押しつけられるのではなく、人々の生と共同体と文化とが具体的に織りなされるなかで、時をかけて成長していくのです。それは多様性を恐れる真理ではなく、むしろ多様性を歓迎し導く真理です。それは対立を消し去るのではなく変容させ、歴史が散らそうとするものを再び一つに結び合わせます。この考え方は、福音のただ一つの真理がさまざまな角度から映し出される「<strong>多面体</strong>」<a class="fn-ref" href="#trans-note-19">[19]</a> のイメージによっても示すことができます。</p>
+<p class="para-block" data-section="p-26" id="trans-p-26"><span class="para-num">26.</span>一つであると同時に多様でもある真理に対するこの開かれた姿勢は、教会の普遍性（カトリシティー）を深く表現しています。というのも、教会は全人類家族を包み込みながらも、諸民族や諸文化の具体的な状況のなかに根を下ろしているからです。第2バチカン公会議は、まさにこの普遍性によって「各部分が自らの賜物を他の部分および教会全体にもたらす」<a class="fn-ref" href="#trans-note-20">[20]</a> と思い起こさせています。こうして教会は、相互の交換と、いっそう豊かな交わりへ向けた共同の努力によって、全体としても個々の共同体としても成長していくのです。したがって、神の民は多くの民族から集められているだけでなく、さまざまな務め、召命、文化、伝統によって互いに織り合わされており、それぞれが互いを支え豊かにするよう招かれています。この観点から、聖パウロ6世は、歴史的状況の大きな多様性を踏まえれば、教会の社会教説があらゆる文脈に通用する単一の解答を提示できると考えるのは非現実的であると認められました <a class="fn-ref" href="#trans-note-21">[21]</a>。それゆえ聖パウロ6世は、それぞれのキリスト教共同体に対し、自国の現実を明晰さと責任をもって解釈するよう招かれたのです。教会の使命の普遍性と地域への根ざしとのあいだにある実り豊かな緊張は、教会のいのちに本質的な側面です。教会は全世界を包み込みながら、福音が具体化される現実の場として、それぞれの文脈固有の課題に向き合うからです。</p>
+<p class="para-block" data-section="p-27" id="trans-p-27"><span class="para-num">27.</span>これまで述べてきたことに照らせば、教会の社会教説はいっそう本来の姿において見えてきます。それは機械的に適用すべき原理や規範の手引書ではなく、<strong>共同の識別のプロセス</strong>なのです。それは福音の永遠の真理と歴史の問いとの出会いから生まれます。時代のしるしによって自らを問い直されることを受け入れ、科学・文化・人間の経験からの貢献によって養われます。それゆえ、わたしたちの兄弟姉妹の尊厳が踏みにじられるとき、政治が人類の悲劇に向き合わないとき、経済が人間に敵対するとき、あるいは科学がその管轄の限界を踏み越えるとき <a class="fn-ref" href="#trans-note-22">[22]</a>、教会は他のキリスト教諸教派や他宗教の信者たちと共に、支配するためではなく交わりを促進するために、自らの声を上げなければなりません。このように理解されるとき、社会教説は「<strong>歴史における交わりの神学</strong>」となります。すなわち、肉となられたみことばが、対話と記憶と預言を通して現存し続ける歴史のなかの神学となるのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-9"><strong>[9]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）183: AAS 105 (2013), 1097.</li>
+<li id="trans-note-10"><strong>[10]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』36: AAS 58 (1966), 1054; 信徒使徒職に関する教令『アポストリカム・アクツオジターテム（<em>Apostolicam Actuositatem</em>）』7参照: AAS 58 (1966), 843-844.</li>
+<li id="trans-note-11"><strong>[11]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』44: AAS 58 (1966), 1065.</li>
+<li id="trans-note-12"><strong>[12]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）257: AAS 105 (2013), 1123.</li>
+<li id="trans-note-13"><strong>[13]</strong> 聖ヨハネ・パウロ2世、自発教令『ソチアリウム・シエンチアルム（<em>Socialium Scientiarum</em>）』（1994年1月1日）: AAS 86 (1994), 209.</li>
+<li id="trans-note-14"><strong>[14]</strong> フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）61: AAS 107 (2015), 871.</li>
+<li id="trans-note-15"><strong>[15]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）41参照: AAS 80 (1988), 570-572.</li>
+<li id="trans-note-16"><strong>[16]</strong> 聖ヨハネ・パウロ2世、使徒的書簡『紀元2000年の到来（<em>Tertio Millennio Adveniente</em>）』（1994年11月10日）35: AAS 87 (1995), 27.</li>
+<li id="trans-note-17"><strong>[17]</strong> レオ14世、「チェンテジムス・アンヌス・プロ・ポンティフィチェ」財団会員への講話（2025年5月17日）: AAS 117 (2025), 696.</li>
+<li id="trans-note-18"><strong>[18]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）222: AAS 105 (2013), 1111.</li>
+<li id="trans-note-19"><strong>[19]</strong> 同上、236参照: AAS 105 (2013), 1115; フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）215: AAS 112 (2020), 1045-1046.</li>
+<li id="trans-note-20"><strong>[20]</strong> 第2バチカン公会議、教会憲章『ルーメン・ゲンティウム（<em>Lumen Gentium</em>）』13: AAS 57 (1965), 17.</li>
+<li id="trans-note-21"><strong>[21]</strong> 聖パウロ6世、使徒的書簡『オクトジェジマ・アドヴェニエンス（<em>Octogesima Adveniens</em>）』（1971年5月14日）4参照: AAS 63 (1971), 403.</li>
+<li id="trans-note-22"><strong>[22]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）243参照: AAS 105 (2013), 1118.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_000.html" class="pager-btn">← SEC_000</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_002.html" class="pager-btn">SEC_002 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_001</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第1章（1）— 人類の歴史を共に歩む教会</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第17〜27項）は、第1章「福音に忠実な動態的アプローチ」の前半にあたります。次セクション（<code>SEC_002</code>）でレオ13世から現代までの歴代教皇の社会教説を歴史的に概観するに先立ち、<strong>「そもそもなぜ教会が社会・政治・AIについて語るのか」「その発言は世俗領域への不当な干渉ではないのか」</strong>という根本的な前提と方法論を整理する重要なパートです。</p>
+<p>構成は以下の4つに分かれます。</p>
+<ol>
+<li><strong>問題設定（17〜18項）</strong>: AIは社会教説にとって「管理すべき一つの危機」にとどまらず、社会教説のカテゴリーそのものを内側から問い直す出来事であると位置づける。</li>
+<li><strong>歴史を歩む教会の二つの前提（19〜22項）</strong>: 第2バチカン公会議『現代世界憲章（<em>Gaudium et Spes</em>）』に基づき、「<strong>地上の現実の自律性</strong>」と「<strong>教会共同体と政治共同体の区別</strong>」を明言。教会は国家に取って代わらず、「善きサマリア人」として寄り添いながら時代の声を霊的に識別する。</li>
+<li><strong>神のことばと人文・社会科学との対話（23〜24項）</strong>: 教会は個別科学の問題に「決定的な見解」を押しつけず、哲学・社会科学の洞察を積極的に吸収する。社会教説は技術的解決策のリストや特定の政治経済モデルではなく、集団的識別の原理的土台である。</li>
+<li><strong>共同の識別としての社会教説（25〜27項）</strong>: 教会は「<strong>真理の独占権を主張しない</strong>」と明言し、フランシスコの「時間は空間に優る」「多面体」の比喩、パウロ6世の地域的識別を統合して、社会教説を「<strong>歴史における交わりの神学</strong>」と定義づける。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>地上の現実の自律性（<em>Autonomy of earthly realities</em>）と政教の区別</h3>
+<p>第20〜21項で繰り返し強調される第2バチカン公会議『現代世界憲章』36項の原則です。科学・経済・政治といった世俗の営みは神に創造された固有の法則と価値をもっており、教会がそれを上から支配・代替することはしません。一方で、第19項（『福音の喜び』183引用）にある通り、宗教を「個人の内面の聖域」に閉じ込めて社会問題への発言権を奪う極端な世俗主義も退けます。この緊張のなかで教会がとる姿勢が「<strong>善きサマリア人</strong>」の模範（第21項）です。</p>
+<h3>社会教説は「異なる次元（<em>a different order</em>）」に属する（第24項）</h3>
+<p>聖ヨハネ・パウロ2世『真の開発（<em>Sollicitudo Rei Socialis</em>）』41項を踏まえた重要な規定です。社会教説は「資本主義 vs 社会主義」のような第三の経済モデルや、AI規制の具体的アルゴリズム仕様書を提供するものではありません。それらは政治家・技術者・市民社会の固有の責任であり、社会教説はそれらの選択を評価・方向づける<strong>人間学的・神学的な識別原理</strong>を提供します。</p>
+<h3>真理の非独占・「時間は空間に優る」・「多面体」（第25項）</h3>
+<p>本セクションで最も現代的かつ注目度の高い箇所です。
+- <strong>真理の非独占</strong>: レオ14世は、教皇就任直後の2025年5月17日に行った「チェンテジムス・アンヌス・プロ・ポンティフィチェ」財団への講話を自ら引用し、教会は「真理の独占権を主張しない」と再確認しています。
+- <strong>時間は空間に優る（<em>Time is greater than space</em>）</strong>: 教皇フランシスコ『福音の喜び』222項の原則。権力や領土（空間）を即座に確保・防衛することよりも、長期的に善いプロセス（時間）を立ち上げて成熟させることを優先する姿勢です。
+- <strong>多面体（<em>Polyhedron</em>）</strong>: すべての差異を均質に潰す「球体（グローバルな画一化）」ではなく、各部分の独自性を保ちながら全体として一つの真理を映し出す多面体のモデル。序論の「バベルの画一性 vs ネヘミヤの多様性」とも響き合っています。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;啓示された真理（福音）&quot;] --&gt; C[&quot;共同の識別としての社会教説&quot;]
+    B[&quot;哲学・人文・社会科学・時代の声&quot;] --&gt; C
+    D[&quot;地上の現実の自律性と政教の区別&quot;] --&gt; C
+    C --&gt; E[&quot;技術的モデルや強制規範ではない&quot;]
+    C --&gt; F[&quot;歴史における交わりの神学&quot;]
+    F --&gt; G[&quot;対話・記憶・預言を通じて共通善へ奉仕&quot;]
+</div></div>
+<ul>
+<li><strong>AI時代における「内発的挑戦」（第17項）</strong>: レオ14世が「AIは単に研究すべきもう一つのテーマではなく、社会教説のカテゴリーを内側から問い直す」と述べている点は、後半の第3〜4章（労働・人格・真理・自由の再定義）に向けた決定的な予告です。</li>
+<li><strong>教会の自己謙抑と預言的批判の両立</strong>: 第23〜25項で「専門家の議論を尊重する」「真理を独占しない」と徹底して謙虚な立場をとりつつ、第27項では「人間の尊厳が踏みにじられ、科学が管轄の限界を踏み越えるときは、他宗教の信者とも連帯して声を上げる」と預言的役割を明確に線引きしています。</li>
+<li><strong>地域文脈の尊重（第26項）</strong>: パウロ6世『オクトジェジマ・アドヴェニエンス』4項を引用し、単一の処方箋が全世界に通用するわけではないと述べている点は、AI規制やデジタル移行において各国・地域の文化や経済格差を考慮すべきだという議論の根拠になります。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>『現代世界憲章（<em>Gaudium et Spes</em>）』60周年（第20項）</strong>: 本文中で言及されている「2025年12月7日」は、1965年12月7日に第2バチカン公会議で『現代世界憲章』が公布された日からちょうど60周年の記念日です。</li>
+<li><strong>教皇レオ14世の自己引用（第25項・脚注[17]）</strong>: 脚注[17]に挙げられた2025年5月17日の「チェンテジムス・アンヌス・プロ・ポンティフィチェ」財団への講話は、レオ14世（2025年5月8日選出）が教皇就任からわずか9日後に社会教説について語った最初期の重要演説の一つです。この財団自体が『レールム・ノヴァルム』100周年回勅『チェンテジムス・アンヌス』（1991年）を記念して設立された組織であり、レオ13世〜ヨハネ・パウロ2世〜レオ14世の系譜を象徴しています。</li>
+<li><strong>自発教令『ソチアリウム・シエンチアルム』（第23項・脚注[13]）</strong>: 1994年1月1日に聖ヨハネ・パウロ2世が「教皇庁社会科学アカデミー」を設立した際の文書です。バチカンが経済学・社会学・政治学・法学の国際的専門家と組織的に対話する基盤となりました。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_000.html" class="pager-btn">← SEC_000</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_002.html" class="pager-btn">SEC_002 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

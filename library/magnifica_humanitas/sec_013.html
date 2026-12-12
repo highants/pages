@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世回勅『Magnifica Humanitas』結論の全訳。受肉の神秘、聖体による教会的一致（In Illo uno unum）、現代の建設現場での4つの実践、ネヘミヤと新しいエルサレム、そして希望の賛歌マニフィカトをもって全編を結びます。">
+  <title>【並列リーダー】Conclusion — 言は肉となった〜マニフィカト | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_013</span>
+            <h1 class="header-title">
+              <span class="title-full">Conclusion — 言は肉となった〜マニフィカト</span>
+              <span class="title-mobile">SEC_013 Conclusion — 言は肉となった〜マニフィカト</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_012.html" class="pager-btn" title="前のセクション">← SEC_012</a>
+            <a href="#" class="pager-btn disabled" title="次のセクション">最終 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">言は肉となった</option>
+              <option value="h-02">キリストにおける一つの体</option>
+              <option value="h-03">現代の建設現場</option>
+              <option value="h-04">希望の賛歌――マニフィカト</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">言は肉となった</option>
+              <option value="h-02">キリストにおける一つの体</option>
+              <option value="h-03">現代の建設現場</option>
+              <option value="h-04">希望の賛歌――マニフィカト</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_013)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_013)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_013)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_013</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">14</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 受肉の神秘, 聖体と一致, マニフィカト</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』結論の全訳。受肉の神秘、聖体による教会的一致（In Illo uno unum）、現代の建設現場での4つの実践、ネヘミヤと新しいエルサレム、そして希望の賛歌マニフィカトをもって全編を結びます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_013</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">14</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 受肉の神秘, 聖体と一致, マニフィカト</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』結論の原文。受肉の神秘（言は肉となった）、聖体による教会的一致（In Illo uno unum）、現代の建設現場における4つの実践（真理・教育・関係性・正義と平和）、そして希望の賛歌マニフィカトをもって全編を結びます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_013</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">14</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 受肉の神秘, 聖体と一致, マニフィカト</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』結論の読書ガイド。AI時代を福音の光で歩む「4本柱（信仰・愛・希望・祈り）」と現代の建設現場における4つの実践、受肉と総括の神秘、そして回勅冒頭と響き合うマニフィカトの結びを解説します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_013
+title: 【翻訳】Conclusion — 言は肉となった〜マニフィカト
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 17:45:00&quot;
+description: 教皇レオ14世回勅『Magnifica Humanitas』結論の全訳。受肉の神秘、聖体による教会的一致（In Illo uno unum）、現代の建設現場での4つの実践、ネヘミヤと新しいエルサレム、そして希望の賛歌マニフィカトをもって全編を結びます。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 受肉の神秘
+- 聖体と一致
+- マニフィカト
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 14
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_013</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Conclusion — The Word became flesh to the Magnificat</h1>
+<p class="para-block" data-section="p-229" id="orig-p-229"><span class="para-num">229.</span>“Let each builder choose with care how to build” (1 Cor 3:10). With these words, Saint Paul encouraged the Christians of Corinth to preserve unity. Dear brothers and sisters, we have reflected on the world we are building, and we asked ourselves what it means to safeguard the human person in the era of artificial intelligence. At the end of this reflection, I would like to propose a sober yet demanding program of Christian life with which we can navigate this epochal change in the light of the Gospel. This avenue emerges through contemplating God’s plan, living ecclesial unity by partaking of the Eucharist, building a world centered on the common good and praying in union with the Blessed Virgin Mary.</p>
+<h2 data-section="h-01" id="orig-h-01">The Word became flesh</h2>
+<p class="para-block" data-section="p-230" id="orig-p-230"><span class="para-num">230.</span>Our world is filled with attempts to seize control of markets and spheres of influence, often shrouded in reassuring rhetoric and seductive ideologies. Yet our hearts yearn for an approach that is wise and benevolent, akin to that which Mary praises in her <em>Magnificat</em>, when she proclaims that God’s mercy extends in every generation to those who fear him. <a class="fn-ref" href="#orig-note-205">[205]</a> This plan of mercy continues to unfold throughout history today, even amid the rapid and unsettling changes brought by algorithms and global networks, and it becomes a compass in the digital era for living our lives according to the Gospel.</p>
+<p class="para-block" data-section="p-231" id="orig-p-231"><span class="para-num">231.</span>At the heart of everything is the mystery of the Incarnation, the Word who became flesh and dwelt among us. The flesh of the Son, poor and vulnerable, evokes the flesh of so many brothers and sisters stripped of their dignity and reduced to silence. <a class="fn-ref" href="#orig-note-206">[206]</a> Through the Lord’s closeness, the gift of peace enters into the world in a paradoxical way. It does so through the power to become children of God, and is awakened when we allow ourselves to be moved by the tears of the little ones, the fragility of the elderly, the silence of victims and the struggle of those who fight against the evil they do not wish to commit. <a class="fn-ref" href="#orig-note-207">[207]</a> In this wounded yet beloved flesh, the Father shows us the true humanity of a life fulfilled through openness and communion, which leads us to desire that his will be done on earth as it is in heaven. <a class="fn-ref" href="#orig-note-208">[208]</a></p>
+<p class="para-block" data-section="p-232" id="orig-p-232"><span class="para-num">232.</span>In the promises of transhumanism and some posthumanist currents of thought, which seek an enhanced and almost disembodied humanity, we recognize a yearning that is of concern to us, namely the need for a fuller life, less exposed to limitations and suffering. Yet the Incarnation opens a different pathway. On the one hand, old and new ideologies alike urge humanity to overcome limitations through technology, and to rise above others by asserting dominance. Contrary to this, the mystery of the Son of God entering into our human condition promises something quite different. The living God descends into our history in order to free us from all forms of slavery. <a class="fn-ref" href="#orig-note-209">[209]</a> He takes upon himself our weakness and transforms it into a setting for salvation. There is no moment or human situation that is not worthy of God. “According to the teaching of our faith, we have and adore, in our mysteries, a God who is born in a manger, a God who lives and travels in Judea, a God who dies on the cross, a dead God who lies in the tomb.” <a class="fn-ref" href="#orig-note-210">[210]</a> The future of humanity, therefore, finds its standard in the ability to welcome this divine way of drawing near, of sharing the burden of the world, of transforming relationships from within. “O wonder... man is God and this God-Man passes through all those stages, endures all those states and ennobles them, sanctifies them, deifies them in himself!” <a class="fn-ref" href="#orig-note-211">[211]</a> What saves humanity is the divine love that descends into the most fragile point of our history and renews it from within.</p>
+<p class="para-block" data-section="p-233" id="orig-p-233"><span class="para-num">233.</span>For this reason, as a believer among believers, I invite everyone to contemplate, in the face of the Son of God, the grandeur of humanity that shines a light also on the era of AI. In Christ, we are called to cooperate in the work of creation, rather than be disinterested observers of technological processes that limit our freedom and responsibility. <a class="fn-ref" href="#orig-note-212">[212]</a> The dignity inscribed in each of us by the Holy Spirit can also be seen in our capacity to reflect critically, choose and love freely, and form authentic relationships. No computational system, however sophisticated, can create a heart that gives itself, or a conscience that discerns good from evil. Even when machines excel in efficiency, a human face that asks to be gazed upon remains the center of our history. This human face is the fullness toward which history is moving. It is the mystery of “recapitulation”: the certainty that the Father has decreed to bring all things, those in heaven and those on earth, back to Christ, the one Head (cf. Eph 1:10). In this plan, nothing will be lost that is authentically human. Indeed, everything will be purified and reunited in the One, who gathers every fragment of life, every tear and every authentically human achievement, rescuing them from nothingness and delivering them, redeemed, to the Father.</p>
+<h2 data-section="h-02" id="orig-h-02">One body in Christ</h2>
+<p class="para-block" data-section="p-234" id="orig-p-234"><span class="para-num">234.</span>The spirituality that we need is a Eucharistic spirituality, that is, a spirituality of ecclesial unity in love. The Incarnation and the Paschal Mystery reveal God entering into our human condition and transforming it through the gift of himself. This gift remains present and active in the Eucharist, in which the Lord gives himself and gathers the Church together, so that his offering becomes the principle of unity and source of new life. It is from this communion that Christian solidarity also arises, since “union with Christ is also union with all those to whom he gives himself.” <a class="fn-ref" href="#orig-note-213">[213]</a> As Saint Augustine explained to the new Christians of his local Church, the bread and wine on the altar are the sacrament of the unity of the faithful in Christ: “What is seen is a mere physical likeness; what is grasped bears spiritual fruit. So now, if you want to understand the body of Christ, listen to the Apostle Paul speaking to the faithful: together you are the body of Christ (1 Cor 12:27). If you are the body and members of Christ, then it is your sacrament that is placed on the table of the Lord; it is your sacrament that you receive. You respond ‘Amen,’ and by responding in this way you assent to it. For you hear the words, ‘the Body of Christ’ and respond ‘Amen.’ Be then a member of the Body of Christ that your Amen may be true!” <a class="fn-ref" href="#orig-note-214">[214]</a></p>
+<p class="para-block" data-section="p-235" id="orig-p-235"><span class="para-num">235.</span>The “Amen” that we say in the liturgy, the Body we eat and the Blood we drink shape our entire lives. The Eucharist “is an extremely personal encounter with the Lord and yet never simply an act of individual piety.” <a class="fn-ref" href="#orig-note-215">[215]</a> In the Eucharist we find a visible manifestation of the reality that we “are the Church of Christ, his members, his body. We are brothers and sisters in him. And in Christ, though many and diverse, we are one: <em>In Illo uno unum</em>.” <a class="fn-ref" href="#orig-note-216">[216]</a> The Eucharist opens us to justice and sharing, with a preferential concern for those who are burdened by poverty or marginalization. And while new economic and technological networks can generate exclusion, isolation and dependencies, the Church — nourished by the Eucharist — is called to make visible a different paradigm, one that preserves human connections, gives a voice to the invisible and ensures that processes are aimed at respecting people’s dignity.</p>
+<h2 data-section="h-03" id="orig-h-03">The construction site of our time</h2>
+<p class="para-block" data-section="p-236" id="orig-p-236"><span class="para-num">236.</span>The spirituality I wish to commend is that of the “wise architect” who, driven by hope for the Kingdom of God, is committed to building the world for the common good (cf. 1 Cor 3:10). As I mentioned at the beginning of this reflection, <a class="fn-ref" href="#orig-note-217">[217]</a> the task of building in our time must place our relationship with God at its center. Our rule must be the acceptance of human limitations as a natural and positive reality, and should be characterized by shared responsibility and a language characterized by the Gospel. At the end of this reflection, the plan for a civilization of love can be seen more clearly, and the construction site appears to be already up and running, thanks especially to the many living stones solidly united to Christ the cornerstone (cf. 1 Pet 2:4-6). In this task, we are called to assume an active role, without taking refuge in spiritual sentimentality or retreating into our own little worlds. We must be faithful to the truth, invest in education, cultivate relationships and love justice and peace.</p>
+<p class="para-block" data-section="p-237" id="orig-p-237"><span class="para-num">237.</span>Let us remain faithful to the truth! Living amid incessant flows of information, opinions and images, we know how easy it can be to influence decisions and preferences through increasingly sophisticated algorithms. <a class="fn-ref" href="#orig-note-218">[218]</a> In this context, it is imperative to cultivate hearts that love the truth, prefer what is right despite the most appealing content and pursue wisdom rather than immediate results. We must always keep before us the truth about God and humanity, just as Christ has revealed them to us. We must lay aside an individualistic and technical view of humanity, as if reality were mere matter to be shaped according to selfish interests, whether individual or collective. <a class="fn-ref" href="#orig-note-219">[219]</a> Instead, let us cultivate what Pope Francis called a “situated anthropocentrism,” <a class="fn-ref" href="#orig-note-220">[220]</a> which recognizes the human being as a creature embedded in a network of relationships with other living beings and with all of creation. Fidelity to the truth requires integrating the possibilities offered by technology within a framework marked by wisdom, which is capable of safeguarding both the dignity of each person and the future of our common home.</p>
+<p class="para-block" data-section="p-238" id="orig-p-238"><span class="para-num">238.</span>Let us invest in education, beginning with ourselves! We all need to learn how to engage with the digital world in a human way, as an integral part of our education in the faith and in a life lived according to the Gospel. Indeed, we must consider the digital world as a new continent to be evangelized, one that requires generous missionaries who are mature in the faith. In a particular way, we need adults to rediscover their vocation as artisans of education, prepared to work patiently each day, with the support of extensive and shared educational partnerships. Today, accompanying children and young people in using technology for developing responsible relationships, helping them to recognize the risks and choose what fosters inner freedom, is a concrete form of charity and will safeguard their dignity. Teaching new generations that technological evolution does not follow a predetermined path, but can be guided by personal and collective responsibility, constitutes one of the most valuable services to the common good.</p>
+<p class="para-block" data-section="p-239" id="orig-p-239"><span class="para-num">239.</span>Let us cultivate relationships! In an era that favors speed and fragmentation, the human person still yearns to receive care and recognition from attentive minds, kind words and hands capable of tenderness. The digital culture multiplies connections and offers new opportunities for interaction; yet, the human heart retains an irrevocable need for genuine closeness. I invite everyone to cherish places and times where physical presence remains crucial, such as shared meals, Christian community gatherings, time spent with the lonely and serving the poor. These are signs of a humanity that continues to believe that every person’s body is a dwelling place of God and a temple of the Holy Spirit. It is precisely this covenant between glory and fragility that becomes the criterion for evaluating the anthropological models offered by contemporary culture.</p>
+<p class="para-block" data-section="p-240" id="orig-p-240"><span class="para-num">240.</span>Let us love justice and peace! The same technologies that facilitate communication and access to resources can also support models that exploit the most vulnerable, create new forms of slavery and derive profit from conflict. Every technical or economic decision should include spiritual discernment and be an opportunity for assessing whether the advances in AI are promoting justice and participation or concentrating wealth and power in the hands of a select few. I would encourage a careful examination of the supply chains of digital production, the working conditions hidden behind our devices and the mechanisms that profit from manipulation and war. At the same time, practical ways of fostering fairness, participation and care for creation must be found. We proclaim a hope rooted in the One who came down from heaven to “create a new story here below.” For this reason, those who believe are committed to ensuring that a greater justice will take the place of inequality, and that the industry of war will be replaced by the craft of peace. <a class="fn-ref" href="#orig-note-221">[221]</a></p>
+<p class="para-block" data-section="p-241" id="orig-p-241"><span class="para-num">241.</span>As we look to the future, I would like to recall the image of Nehemiah whom we chose as our companion and guide at the outset. Nehemiah heard the cry of a devastated city, brought that pain to prayer, discerned before God, asked for help, received permission to return, organized the work, confronted internal and external resistance and rebuilt the walls of Jerusalem with the assistance of the people, brick by brick. In this era of digital transformation, I see in him a striking parable of our own vocation, which is not to be passive spectators of social and cultural fractures, nor mere commentators on what is crumbling, but men and women prepared to enter the construction sites of history — research laboratories, technology companies, schools, the media, institutions and local communities — in order to rebuild what has collapsed and protect what is threatened. Like Nehemiah, we too are called to unite listening and courage, prayer and responsibility, so that, even when a technocratic mentality or partisan interests seem to prevail, the human city may become a more fitting place to live.</p>
+<p class="para-block" data-section="p-242" id="orig-p-242"><span class="para-num">242.</span>The image of rebuilding Jerusalem evokes the New Testament promise of the holy city, which is given to us first and foremost as a gift. In the Book of Revelation, the new Jerusalem descends as a gift for all God’s people, “prepared as a bride adorned for her husband” (Rev 21:2). The walls of Jerusalem are no longer defensive fortifications, but the precious adornments of the Bride of the Lamb. Its gates, which Nehemiah guarded so diligently, remain permanently open to all nations. God’s presence offers light and life to all. The city is a new Eden, with its living water offered to the thirsty, and its tree of life whose leaves “are for the healing of the nations” (Rev 22:2). As we await its fulfillment, this vision is set before us as an encouragement — a call to overcome our divisions and to work together — for this is the way of Jesus Christ, yesterday, today and forever.</p>
+<h2 data-section="h-04" id="orig-h-04">The song of hope: the <em>Magnificat</em></h2>
+<p class="para-block" data-section="p-243" id="orig-p-243"><span class="para-num">243.</span>After having considered faith, which contemplates the Father’s loving plan; love, which unites us in one ecclesial body; and hope, which sustains our actions in the world, the fourth pillar of this program for Christian life is prayer. Mary’s song accompanies our commitment. Before Elizabeth who announces to her that she has become the mother of the Lord, Mary bursts into a hymn of praise and joy. Her soul magnifies the Lord, and her spirit rejoices in God her Savior, for he chose a young, poor and humble girl for his plan of salvation. Mary suddenly sees all of history through the lens of this revelation. Nothing has changed around her; the socio-political situation of her time remains the same. The Romans continue to control her land, and her people are still subjugated and humiliated. Yet, everything has changed within her, and this allows her to see what is invisible. God has already shown the strength of his arm; he has already scattered the proud, cast down the mighty, lifted up the lowly, filled the hungry with good things and sent the rich away empty-handed. He has already helped Israel, his servant. God “takes the part of the lowly. His plan is one that is often hidden beneath the opaque context of human events that see ‘the proud, the mighty and the rich’ triumph. Yet his secret strength is destined in the end to be revealed.” <a class="fn-ref" href="#orig-note-222">[222]</a></p>
+<p class="para-block" data-section="p-244" id="orig-p-244"><span class="para-num">244.</span>The Blessed Virgin Mary not only teaches us to recognize God’s invisible work, but also directs our gaze to “the points at which humanity is broken and the world becomes distorted: the contrast between the humble and the powerful, the poor and the rich, the satiated and the hungry,” teaching us “to look at the world from a lower position: through the eyes of those who suffer rather than the mighty; to view history through the eyes of the little ones, rather than through the perspective of the powerful; to interpret the events of history from the viewpoint of the widow, the orphan, the stranger, the wounded child, the exile and the fugitive.” <a class="fn-ref" href="#orig-note-223">[223]</a> The Blessed Virgin thus becomes “poet and prophetess of Redemption,” because on her lips is proclaimed “the strongest and most innovative hymn ever articulated, the <em>Magnificat</em>; it is she who reveals the transformative vision of the Christian economy, the historical and social result that still draws its origin and strength from Christianity.” <a class="fn-ref" href="#orig-note-224">[224]</a></p>
+<p class="para-block" data-section="p-245" id="orig-p-245"><span class="para-num">245.</span>With the same faith as Mary, let us become “weavers of hope” in our world, sharing who we are and what we have, so that the presence of Jesus may grow among us and his Kingdom take shape. In the humble fidelity of daily life, even the era of AI can become a time in which the Holy Spirit brings about the civilization of love in our lives. Indeed, the Lord continues to make all things new and offers every era the possibility of becoming part of salvation history in the light of the Incarnation. I entrust our desire to the Mother of Christ, to the Woman of the <em>Magnificat</em>, that she may guide our steps through this time of change and preserve in each of us true faith in the Gospel, so that we may bear witness to the grandeur of humanity, in which God has made his dwelling.</p>
+<p><em>Given in Rome, at Saint Peter’s, on 15 May, in the year 2026, the second of my Pontificate.</em></p>
+<p><strong>LEO PP. XIV</strong></p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-205"><strong>[205]</strong> Cf. Homily at First Vespers on the Solemnity of Mary the Most Holy Mother of God (31 December 2025): <em>L’Osservatore Romano</em>, 2 January 2026, 1-2.</li>
+<li id="orig-note-206"><strong>[206]</strong> Cf. Homily of the Mass during the Day (25 December 2025): <em>L’Osservatore Romano</em>, 27 December 2025, 3.</li>
+<li id="orig-note-207"><strong>[207]</strong> Cf. ibid.</li>
+<li id="orig-note-208"><strong>[208]</strong> Cf. Angelus on the Solemnity of the Epiphany (6 January 2026): <em>L’Osservatore Romano</em>, 7 January 2026, 3.</li>
+<li id="orig-note-209"><strong>[209]</strong> Cf. Homily of the Mass during the Night (24 December 2025): <em>L’Osservatore Romano</em>, 27 December 2025, 2.</li>
+<li id="orig-note-210"><strong>[210]</strong> P. de Bérulle, <em>Discours de l’état et des grandeurs de Jésus</em>, Discours IV, <em>Unité de Dieu en l’incarnation</em>: <em>Œuvres complètes</em>, Paris 1856, col. 218.</li>
+<li id="orig-note-211"><strong>[211]</strong> Ibid.</li>
+<li id="orig-note-212"><strong>[212]</strong> Cf. Address to the Conference “Artificial Intelligence and Care of Our Common Home” (5 December 2025): <em>L’Osservatore Romano</em>, 5 December 2025, 2.</li>
+<li id="orig-note-213"><strong>[213]</strong> Benedict XVI, Encyclical Letter <em>Deus Caritas Est</em> (25 December 2005), 14: <em>AAS</em> 98 (2006), 228.</li>
+<li id="orig-note-214"><strong>[214]</strong> Saint Augustine, <em>Sermons</em>, 272: <em>In die Pentecostes ad infantes de sacramento</em>: <em>PL</em> 38, Paris 1865, col. 1247.</li>
+<li id="orig-note-215"><strong>[215]</strong> Benedict XVI, Homily at the Mass of the Lord’s Supper (21 April 2011): <em>AAS</em> 103 (2011), 321.</li>
+<li id="orig-note-216"><strong>[216]</strong> Address to the Roman Curia for the Exchange of Christmas Greetings (22 December 2025): <em>L’Osservatore Romano</em>, 22 December 2025, 6-7.</li>
+<li id="orig-note-217"><strong>[217]</strong> Cf. above, nos. 11-14.</li>
+<li id="orig-note-218"><strong>[218]</strong> Cf. Address to the Conference “The Dignity of Children and Adolescents in the Age of Artificial Intelligence” (13 November 2025): <em>L’Osservatore Romano</em>, 13 November 2025, 3.</li>
+<li id="orig-note-219"><strong>[219]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 34: <em>AAS</em> 101 (2009), 668-670.</li>
+<li id="orig-note-220"><strong>[220]</strong> Francis, Apostolic Exhortation <em>Laudate Deum</em> (4 October 2023), 67: <em>AAS</em> 115 (2023), 1059.</li>
+<li id="orig-note-221"><strong>[221]</strong> Cf. Angelus on the Solemnity of the Epiphany (6 January 2026): <em>L’Osservatore Romano</em>, 7 January 2026, 3.</li>
+<li id="orig-note-222"><strong>[222]</strong> Benedict XVI, General Audience (15 February 2006): <em>L’Osservatore Romano</em>, 16 February 2006, 4.</li>
+<li id="orig-note-223"><strong>[223]</strong> Meditation on the occasion of the Prayer Vigil and Rosary for Peace (11 October 2025): <em>L’Osservatore Romano</em>, 13 October 2025, 2.</li>
+<li id="orig-note-224"><strong>[224]</strong> Saint Paul VI, Homily at the Marian Shrine of Our Lady of Bonaria (24 April 1970): <em>AAS</em> 62 (1970), 301.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_012.html" class="pager-btn">← SEC_012</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="#" class="pager-btn disabled">最終 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_013</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】Conclusion — 言は肉となった〜マニフィカト</h1>
+<p class="para-block" data-section="p-229" id="trans-p-229"><span class="para-num">229.</span>「おのおの、どのように建てるかに気をつけなければなりません」（一コリント3・10）。この言葉をもって聖パウロは、コリントのキリスト者たちに一致を保つよう励ましました。親愛なる兄弟姉妹の皆さん、わたしたちは自らが築きつつある世界について省察し、人工知能の時代において人間のペルソナを守るとはどういうことかを自らに問いかけてきました。この省察の結びに当たり、福音の光のうちにこの時代の転換期を歩み抜くための、質素でありながらも厳しい要請を伴うキリスト教的生活のプログラムを提案したいと思います。この道は、神のご計画を観想すること、聖体に与ることによって教会の一致を生きること、共通善を中心とした世界を築くこと、そして至聖なるおとめマリアと結ばれて祈ることから開かれます。</p>
+<h2 data-section="h-01" id="trans-h-01">言は肉となった</h2>
+<p class="para-block" data-section="p-230" id="trans-p-230"><span class="para-num">230.</span>わたしたちの世界は、しばしば心地よい美辞麗句や魅惑的なイデオロギーに覆われながら、市場や勢力圏の支配権を握ろうとする試みに満ちています。しかし、わたしたちの心は、マリアが「マニフィカト」の中で神を畏れる人々の上に代々及ぶ神のいつくしみを賛美するときに歌い上げたような、知恵深く慈悲深い歩みを渇望しています。<a class="fn-ref" href="#trans-note-205">[205]</a> このいつくしみの計画は、アルゴリズムやグローバル・ネットワークがもたらす急速で心乱される変化のただ中にあっても、今日なお歴史を通して展開され続けており、デジタル時代において福音に従って生きるための羅針盤となるのです。</p>
+<p class="para-block" data-section="p-231" id="trans-p-231"><span class="para-num">231.</span>すべての中心にあるのは、受肉の神秘――肉となり、わたしたちのあいだに住まわれた言（ことば）――です。貧しく傷つきやすい御子の肉は、尊厳を奪われ沈黙を強いられた多くの兄弟姉妹の肉を思い起こさせます。<a class="fn-ref" href="#trans-note-206">[206]</a> 主の寄り添いを通して、平和の賜物は逆説的な仕方で世界へと入ります。それは神の子となる力を通じて実現し、小さな者たちの涙、高齢者の脆さ、犠牲者たちの沈黙、そして犯したくはない悪と闘う人々の苦闘に、わたしたちが心を動かされるときに呼び覚まされるのです。<a class="fn-ref" href="#trans-note-207">[207]</a> この傷つきながらも愛された肉のうちに、父は、開かれた姿勢と交わりによって満たされる真の人間性をわたしたちに示してくださり、御心が天に行われるように地にも行われるようにという願いへとわたしたちを導かれます。<a class="fn-ref" href="#trans-note-208">[208]</a></p>
+<p class="para-block" data-section="p-232" id="trans-p-232"><span class="para-num">232.</span>拡張された、ほとんど肉体から切り離された人間性を追い求めるトランスヒューマニズムや一部のポストヒューマニズム思想の約束のうちに、わたしたちは自らにとっても切実な一つの渇望――すなわち、限界や苦しみにさらされることの少ない、より豊かな生への希求――を見いだします。しかし、受肉は別の道を開きます。一方では、新旧のイデオロギーがともに、技術によって限界を克服し、支配を主張することで他者の上に立つよう人類を駆り立てています。これとは対照的に、神の御子がわたしたちの人間の条件のうちに入ってこられる神秘は、まったく異なるものを約束します。生ける神は、あらゆる形態の奴隷状態からわたしたちを解放するために、わたしたちの歴史の中へと降りてこられるのです。<a class="fn-ref" href="#trans-note-209">[209]</a> 主はわたしたちの弱さを自ら引き受け、それを救いの場へと変容させられます。神にふさわしくない瞬間も、人間の状況も、一つとしてありません。「わたしたちの信仰の教えによれば、わたしたちは秘義のうちに、飼い葉桶にお生まれになる神、ユダヤの地で生き旅をされる神、十字架の上でお亡くなりになる神、墓に横たえられる死せる神をいただき、礼拝するのです」<a class="fn-ref" href="#trans-note-210">[210]</a>。それゆえ、人類の未来は、近づき、世界の重荷を分かち合い、人間関係を内側から変革されるこの神のやり方を受け入れる能力のうちに、その基準を見いだします。「おお、何という驚異か……人間が神であり、この神人がこれらすべての段階を通り抜け、これらすべての状態を耐え忍び、ご自身のうちにそれらを高貴なものとし、聖化し、神化されるとは！」<a class="fn-ref" href="#trans-note-211">[211]</a>。人類を救うのは、わたしたちの歴史の最も脆い地点へと降りてきて、それを内側から新たにする神の愛なのです。</p>
+<p class="para-block" data-section="p-233" id="trans-p-233"><span class="para-num">233.</span>それゆえわたしは、信じる者たちの中の一人の信じる者として、すべての人に対し、神の御子の顔のうちに、AIの時代にも光を放つ「人間の偉大さ（<em>Magnifica Humanitas</em>）」を観想するよう招きます。キリストのうちにわたしたちは、自由と責任を制限する技術的プロセスの無関心な傍観者となるのではなく、創造のわざに協力するよう召されています。<a class="fn-ref" href="#trans-note-212">[212]</a> 聖霊によってわたしたち一人ひとりに刻まれた尊厳は、批判的に省察し、自由に選択して愛し、真正な人間関係を築くわたしたちの能力のうちにも表れています。どれほど洗練された計算システムであっても、自らを与える心や、善と悪を識別する良心を創り出すことはできません。機械が効率性においてどれほど優れていても、見つめられることを求める人間の顔こそが、わたしたちの歴史の中心であり続けます。この人間の顔こそ、歴史がそこへ向かって歩んでいる充満です。これこそ「総括（レカピトゥラツィオ）」の神秘――天にあるものも地にあるものもすべてを、唯一の頭であるキリストのもとに一つに集めるという父の定め（エフェソ1・10参照）――の確信です。この計画において、真に人間的なものは何一つ失われません。実にすべてが、生のあらゆる断片、あらゆる涙、あらゆる真に人間的な達成を集め、それらを虚無から救い出して贖われたものとして父に差し出される「お一人」のうちに浄化され、再び一つに結ばれるのです。</p>
+<h2 data-section="h-02" id="trans-h-02">キリストにおける一つの体</h2>
+<p class="para-block" data-section="p-234" id="trans-p-234"><span class="para-num">234.</span>わたしたちが必要としている霊性は、聖体の霊性、すなわち愛における教会的一致の霊性です。受肉と過越の神秘は、神がわたしたちの人間の条件に入り込み、ご自身の賜物を通してそれを変革される姿を啓示しています。この賜物は聖体のうちに現存し、働き続けており、そこで主はご自身を与え、教会を一つに集められることで、ご自身の捧げものを一致の原理かつ新しいいのちの源とされます。キリスト教的連帯もまたこの交わりから生じます。なぜなら、「キリストとの一致は、主がご自身をお与えになるすべての人々との一致でもある」<a class="fn-ref" href="#trans-note-213">[213]</a>からです。聖アウグスティヌスが自らの地方教会の新受洗者たちに説いたように、祭壇の上のパンとぶどう酒は、キリストにおける信徒の一致の秘跡です。「目に見えるものは単なる物質的な姿にすぎず、悟られるものが霊的な実りをもたらします。さあ、キリストの体を理解したいのなら、信徒に向かって語る使徒パウロの言葉に耳を傾けなさい。『あなたがたは皆でキリストの体なのです』（一コリント12・27）。もしあなたがたがキリストの体であり、その肢体であるなら、主の食卓に置かれているのはあなたがたの秘跡であり、あなたがたが拝領するのはあなたがたの秘跡なのです。あなたがたは『アーメン』と答え、そう答えることでそれに同意します。『キリストの体』という言葉を聞き、『アーメン』と答えるのですから。では、あなたの『アーメン』が真実となるように、キリストの体の肢体でありなさい！」<a class="fn-ref" href="#trans-note-214">[214]</a>。</p>
+<p class="para-block" data-section="p-235" id="trans-p-235"><span class="para-num">235.</span>わたしたちが典礼の中で唱える「アーメン」、わたしたちが食べる御体と飲む御血は、わたしたちの人生全体を形づくります。聖体は「主とのきわめて個人的な出会いでありながら、決して単なる個人的な信心の行為にとどまるものではありません」<a class="fn-ref" href="#trans-note-215">[215]</a>。聖体のうちにわたしたちは、わたしたちが「キリストの教会であり、その肢体であり、その体である。わたしたちは主のうちに兄弟姉妹である。そしてキリストのうちに、わたしたちは多くて多様でありながらも一つである――<em>In Illo uno unum</em>（あのお一人のうちに一つ）」<a class="fn-ref" href="#trans-note-216">[216]</a>という現実の目に見える現れを見いだします。聖体はわたしたちを正義と分かち合いへと開き、貧困や周縁化の重荷を負う人々への優先的な配慮へと導きます。そして、新たな経済的・技術的ネットワークが排除や孤立や依存を生み出し得る一方で、聖体に養われた教会は、人間のつながりを守り、見えない人々に声を与え、諸プロセスが人々の尊厳を尊重する方向へ向かうようにする、異なるパラダイムを目に見えるものとするよう召されているのです。</p>
+<h2 data-section="h-03" id="trans-h-03">現代の建設現場</h2>
+<p class="para-block" data-section="p-236" id="trans-p-236"><span class="para-num">236.</span>わたしが勧めたい霊性は、神の国への希望に動かされて共通善のために世界を築くことに献身する「賢明な建築家」の霊性です（一コリント3・10参照）。この省察の冒頭で述べたように<a class="fn-ref" href="#trans-note-217">[217]</a>、現代における建設の務めは、神との関係をその中心に据えなければなりません。わたしたちの規範は、人間の限界を自然で肯定的な現実として受け入れることでなければならず、共有された責任と福音に特徴づけられた言葉遣いによって特徴づけられるべきです。この省察の終わりにあたり、愛の文明の設計図はより鮮明に見えてきており、とりわけ礎石であるキリストに堅く結ばれた多くの生きた石のおかげで（一ペトロ2・4‐6参照）、その建設現場はすでに動き出しているように見えます。この務めにおいて、わたしたちは霊的な感傷主義に逃げ込んだり、自分だけの小さな世界に閉じこもったりすることなく、能動的な役割を引き受けるよう召されています。わたしたちは真理に忠実であり、教育に投資し、人間関係を育み、正義と平和を愛さなければなりません。</p>
+<p class="para-block" data-section="p-237" id="trans-p-237"><span class="para-num">237.</span>真理に忠実であり続けましょう！絶え間なく押し寄せる情報、意見、イメージの流れの中で生きるわたしたちは、ますます洗練されたアルゴリズムによって意思決定や嗜好がいかに容易に影響を受け得るかを知っています。<a class="fn-ref" href="#trans-note-218">[218]</a> この文脈において、真理を愛し、最も魅力的なコンテンツに抗してでも正しいものを選び、目先の結果ではなく知恵を追い求める心を培うことが不可欠です。キリストがわたしたちに啓示してくださった通りの、神と人間についての真理をつねに目の前に保ち続けなければなりません。あたかも現実が個人あるいは集団の利己的な利益に従って形づくられる単なる素材であるかのような、個人主義的かつ技術的な人間観は捨て去らなければなりません。<a class="fn-ref" href="#trans-note-219">[219]</a> その代わりに、教皇フランシスコが「位置づけられた人間中心主義（situated anthropocentrism）」<a class="fn-ref" href="#trans-note-220">[220]</a>と呼んだもの――人間を、他の生きとし生けるものや被造物全体との関係の網の目の中に置かれた被造物として認識する姿勢――を培いましょう。真理への忠実さは、一人ひとりの尊厳とわたしたちの共通の家の未来の双方を守ることのできる、知恵に刻まれた枠組みのうちに、技術がもたらす可能性を統合することを求めているのです。</p>
+<p class="para-block" data-section="p-238" id="trans-p-238"><span class="para-num">238.</span>まずわたしたち自身から始めて、教育に投資しましょう！わたしたちは皆、信仰の教育と福音に従って生きる生活の本質的な一部として、デジタル世界と人間的に関わる方法を学ぶ必要があります。実際、わたしたちはデジタル世界を、信仰において成熟した寛大な宣教者を必要とする、福音宣教すべき新たな大陸と見なさなければなりません。とりわけ、大人が広範で共有された教育的パートナーシップに支えられながら、日々忍耐強く働く覚悟を備えた「教育の職人」としての召命を再発見する必要があります。今日、子どもや若者が責任ある人間関係を築くために技術を用い、リスクを見抜き、内面の自由を育むものを選べるよう寄り添うことは、愛徳の具体的な形であり、彼らの尊厳を守ることになります。技術的進化はあらかじめ定められた道筋をたどるのではなく、個人的および共同的な責任によって導くことができるのだと新しい世代に教えることは、共通善に対する最も価値ある奉仕の一つなのです。</p>
+<p class="para-block" data-section="p-239" id="trans-p-239"><span class="para-num">239.</span>人間関係を育みましょう！速度と断片化を好む時代にあっても、人間のペルソナはなお、注意深い心、優しい言葉、そして温もりのある手からケアと承認を受けることを渇望しています。デジタル文化はつながりを増やし、相互作用の新たな機会をもたらしますが、それでも人間の心は真の親密さに対する取り消すことのできない必要性を保ち続けています。共に食卓を囲むこと、キリスト教共同体の集い、孤独な人々と過ごす時間、貧しい人々への奉仕など、身体的な現存が不可欠であり続ける場と時間を大切にするよう、すべての人に呼びかけます。これらは、すべての人の身体が神の住まいであり聖霊の神殿であると信じ続ける人間性のしるしです。まさにこの「栄光と脆さとの契約」こそが、現代文化が提示する人間学的モデルを評価する基準となるのです。</p>
+<p class="para-block" data-section="p-240" id="trans-p-240"><span class="para-num">240.</span>正義と平和を愛しましょう！コミュニケーションや資源へのアクセスを容易にするのと同じ技術が、最も弱い立場にある人々を搾取し、新たな形態の奴隷制を生み出し、紛争から利益を得るモデルをも支え得ます。あらゆる技術的・経済的決定には霊的識別が含まれるべきであり、AIの進歩が正義と参加を促進しているのか、それとも富と権力を一握りの手に集中させているのかを評価する機会としなければなりません。デジタル生産のサプライチェーン、わたしたちの機器の背後に隠された労働条件、そして操作や戦争から利益を得る仕組みを注意深く検証することを勧めたいと思います。同時に、公正さ、参加、そして被造物のケアを育む実践的な方法を見いださなければなりません。わたしたちは、「この地上に新しい物語を創る」ために天から降られたお方に根ざした希望を告げ知らせます。それゆえ、信じる者は、不平等に代わってより大きな正義が実現し、戦争の産業に代わって平和の手仕事が根づくように献身するのです。<a class="fn-ref" href="#trans-note-221">[221]</a></p>
+<p class="para-block" data-section="p-241" id="trans-p-241"><span class="para-num">241.</span>未来を見つめながら、冒頭でわたしたちの伴走者および導き手として選んだネヘミヤの姿を思い起こしたいと思います。ネヘミヤは荒廃した都の叫びを聞き、その痛みを祈りへと運び、神の前で識別し、助けを求め、帰還の許可を得て、作業を組織し、内外の抵抗に立ち向かい、民の協力を得てエルサレムの城壁を煉瓦一つひとつ積み上げて再建しました。このデジタル変革の時代において、わたしは彼のうちにわたしたち自身の召命の印象的なたとえを見いだします。わたしたちの召命とは、社会的・文化的な亀裂の受動的な傍観者になることでも、崩れゆくものを論評するだけの評論家になることでもなく、崩れたものを再建し脅かされているものを守るために、歴史の建設現場――研究所、テクノロジー企業、学校、メディア、諸制度、地域社会――へと踏み込んでいく男女となることです。ネヘミヤのように、わたしたちもまた傾聴と勇気、祈りと責任を結びつけるよう召されています。たとえテクノクラシー的な心性や党派的な利害が優勢に見えるときであっても、人間の都がより住みよい場所となるためです。</p>
+<p class="para-block" data-section="p-242" id="trans-p-242"><span class="para-num">242.</span>エルサレム再建のイメージは、何よりもまず賜物としてわたしたちに与えられる聖なる都という新約聖書の約束を呼び起こします。ヨハネの黙示録において、新しいエルサレムは神のすべての民への賜物として、「夫のために着飾った花嫁のように用意を整えて」（黙示録21・2）降ってきます。エルサレムの城壁はもはや防衛のための要塞ではなく、小羊の花嫁の尊い飾りとなっています。ネヘミヤがあれほど熱心に守ったその門は、すべての国民に向かって永遠に開かれたままです。神の臨在がすべての人に光といのちをもたらします。その都は新しいエデンであり、渇く人にいのちの水が差し出され、いのちの木の葉は「諸国民の癒やしのためのもの」（黙示録22・2）となります。その成就を待ち望むあいだ、このビジョンはわたしたちの前に励ましとして――分裂を乗り越えて共に働くことへの呼びかけとして――置かれています。これこそ、昨日も今日も、そして永遠に変わらないイエス・キリストの道だからです。</p>
+<h2 data-section="h-04" id="trans-h-04">希望の賛歌――マニフィカト</h2>
+<p class="para-block" data-section="p-243" id="trans-p-243"><span class="para-num">243.</span>父の愛のご計画を観想する「信仰」、わたしたちを一つの教会的身体へと結ぶ「愛」、そして世界におけるわたしたちの行動を支える「希望」について考察してきた今、このキリスト教的生活のプログラムの第四の柱は「祈り」です。マリアの賛歌がわたしたちの献身に寄り添います。主の母となったことを告げるエリサベトの前で、マリアは賛美と喜びの歌を迸らせます。主がご自分の救いの計画のために若く貧しく謙遜な少女を選ばれたゆえに、彼女の魂は主をあがめ、その霊は救い主である神を喜びたたえます。マリアはこの啓示のレンズを通して、突如として歴史のすべてを見通します。彼女の周囲では何一つ変わっていません。当時の社会・政治状況は同じままです。ローマ人は依然として彼女の土地を支配し、彼女の民はなお服従させられ屈辱を受けています。しかし、彼女の内側ですべてが変わり、それによって彼女は目に見えないものを見ることができるようになったのです。神はすでに御腕の力を振るい、思い上がる者を打ち散らし、権力ある者をその座から引き降ろし、身分の低い者を高く上げ、飢えた人を良いもので満たし、富める者を空手で追い返されました。神はすでに僕イスラエルを助けられたのです。神は「身分の低い者の味方となられます。神のご計画は、『思い上がる者、権力ある者、富める者』が勝利を収めるように見える人間の出来事の不透明な文脈の下に、しばしば隠されています。しかし、神の秘められた力は、ついには現されるよう定められているのです」<a class="fn-ref" href="#trans-note-222">[222]</a>。</p>
+<p class="para-block" data-section="p-244" id="trans-p-244"><span class="para-num">244.</span>至聖なるおとめマリアは、神の目に見えない働きを認めることをわたしたちに教えるだけでなく、「人間性が引き裂かれ世界が歪められている地点――謙遜な者と権力者、貧しい者と富める者、満ち足りた者と飢えた者との対比――」へとわたしたちの眼差しを向け、「より低い立場から世界を見つめること、すなわち権力者ではなく苦しむ人々の目を通して見ること、強者の視点ではなく小さな者たちの目を通して歴史を見ること、そしてやもめ、孤児、寄留者、傷ついた子ども、追放された者、難民の視点から歴史の出来事を解釈すること」<a class="fn-ref" href="#trans-note-223">[223]</a>をわたしたちに教えてくださいます。こうして聖なるおとめは「贖いの詩人にして預言者」となられます。なぜなら、彼女の唇から「これまで紡がれた中で最も力強く最も革新的な賛歌であるマニフィカト」が宣言され、「キリスト教に今なおその起源と力を汲み出す歴史的・社会的帰結、すなわちキリスト教的経綸の変革的ビジョンを啓示するのは彼女にほかならない」<a class="fn-ref" href="#trans-note-224">[224]</a>からです。</p>
+<p class="para-block" data-section="p-245" id="trans-p-245"><span class="para-num">245.</span>マリアと同じ信仰をもって、わたしたちは世界において「希望を織りなす者」となり、わたしたち自身と自らが持つものを分かち合いましょう。そうしてイエスの臨在がわたしたちのあいだで成長し、主の国が形づくられるためです。日々の生活における謙遜な忠実さのうちに、AIの時代でさえ、聖霊がわたしたちの人生に愛の文明をもたらす時となり得ます。実に、主はすべてのものを新しくし続けておられ、受肉の光のうちに、あらゆる時代に救いの歴史の一部となる可能性を差し出してくださるのです。わたしはわたしたちの願いをキリストの母、マニフィカトの女性に委ねます。彼女がこの変革の時を通してわたしたちの歩みを導き、わたしたち一人ひとりのうちに福音への真の信仰を守ってくださいますように。こうしてわたしたちが、神がその住まいを定められた「人間の偉大さ（<em>Magnifica Humanitas</em>）」を証しすることができますように。</p>
+<p><em>ローマ、聖ペトロ大聖堂にて、2026年5月15日、教皇職第2年に発布。</em></p>
+<p><strong>教皇レオ十四世（LEO PP. XIV）</strong></p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-205"><strong>[205]</strong> 参照：神の母聖マリアの祭日・第一晩の祈りにおける説教（2025年12月31日）：<em>L’Osservatore Romano</em>, 2026年1月2日、1-2頁。</li>
+<li id="trans-note-206"><strong>[206]</strong> 参照：主の降誕の祭日・日中のミサにおける説教（2025年12月25日）：<em>L’Osservatore Romano</em>, 2025年12月27日、3頁。</li>
+<li id="trans-note-207"><strong>[207]</strong> 参照：同上。</li>
+<li id="trans-note-208"><strong>[208]</strong> 参照：主の公現の祭日「お告げの祈り」（2026年1月6日）：<em>L’Osservatore Romano</em>, 2026年1月7日、3頁。</li>
+<li id="trans-note-209"><strong>[209]</strong> 参照：主の降誕の祭日・夜半のミサにおける説教（2025年12月24日）：<em>L’Osservatore Romano</em>, 2025年12月27日、2頁。</li>
+<li id="trans-note-210"><strong>[210]</strong> ピエール・ド・ベリュル、『イエスの状態と偉大さに関する講話（<em>Discours de l’état et des grandeurs de Jésus</em>）』、第4講話「受肉における神の一致」：<em>Œuvres complètes</em>, パリ、1856年、col. 218。</li>
+<li id="trans-note-211"><strong>[211]</strong> 同上。</li>
+<li id="trans-note-212"><strong>[212]</strong> 参照：「人工知能とわたしたちの共通の家のケア」会議への演説（2025年12月5日）：<em>L’Osservatore Romano</em>, 2025年12月5日、2頁。</li>
+<li id="trans-note-213"><strong>[213]</strong> ベネディクト十六世、回勅『神は愛（<em>Deus Caritas Est</em>）』（2005年12月25日）、14：<em>AAS</em> 98 (2006), 228。</li>
+<li id="trans-note-214"><strong>[214]</strong> 聖アウグスティヌス、『説教集（<em>Sermons</em>）』、272（聖霊降臨の日に新受洗者へ秘跡について）：<em>PL</em> 38、パリ、1865年、col. 1247。</li>
+<li id="trans-note-215"><strong>[215]</strong> ベネディクト十六世、主の晩餐のミサにおける説教（2011年4月21日）：<em>AAS</em> 103 (2011), 321。</li>
+<li id="trans-note-216"><strong>[216]</strong> ローマ教皇庁職員とのクリスマスの挨拶交換における演説（2025年12月22日）：<em>L’Osservatore Romano</em>, 2025年12月22日、6-7頁。</li>
+<li id="trans-note-217"><strong>[217]</strong> 参照：上記、第11〜14項。</li>
+<li id="trans-note-218"><strong>[218]</strong> 参照：「人工知能の時代における子どもと青少年の尊厳」会議への演説（2025年11月13日）：<em>L’Osservatore Romano</em>, 2025年11月13日、3頁。</li>
+<li id="trans-note-219"><strong>[219]</strong> 参照：ベネディクト十六世、回勅『真理に根ざした愛（<em>Caritas in Veritate</em>）』（2009年6月29日）、34：<em>AAS</em> 101 (2009), 668-670。</li>
+<li id="trans-note-220"><strong>[220]</strong> フランシスコ、使徒的勧告『ラウダーテ・デウム（<em>Laudate Deum</em>）』（2023年10月4日）、67：<em>AAS</em> 115 (2023), 1059。</li>
+<li id="trans-note-221"><strong>[221]</strong> 参照：主の公現の祭日「お告げの祈り」（2026年1月6日）：<em>L’Osservatore Romano</em>, 2026年1月7日、3頁。</li>
+<li id="trans-note-222"><strong>[222]</strong> ベネディクト十六世、一般謁見講話（2006年2月15日）：<em>L’Osservatore Romano</em>, 2006年2月16日、4頁。</li>
+<li id="trans-note-223"><strong>[223]</strong> 平和のための祈りの徹夜祭とロザリオにおける黙想（2025年10月11日）：<em>L’Osservatore Romano</em>, 2025年10月13日、2頁。</li>
+<li id="trans-note-224"><strong>[224]</strong> 聖パウロ六世、ボナリアの聖母マリア聖堂における説教（1970年4月24日）：<em>AAS</em> 62 (1970), 301。</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_012.html" class="pager-btn">← SEC_012</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="#" class="pager-btn disabled">最終 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_013</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】Conclusion — 言は肉となった〜マニフィカト</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>全245段落に及ぶ回勅『<em>Magnifica Humanitas</em>』の最終セクションである本節（段落229〜245）は、これまで5章にわたって展開してきたAI・倫理・社会・平和の議論を、<strong>「信仰・愛・希望・祈り」という4本柱のキリスト教的生活プログラム</strong>へと美しく統合します。</p>
+<p>冒頭（<code>SEC_000</code>）で掲げられたネヘミヤのエルサレム再建のイメージがここで再び回収され（段落241）、ヨハネの黙示録の「新しいエルサレム」（段落242）へと開かれた後、最後にマリアの賛歌『マニフィカト』とともに回勅の表題そのものである「<strong>人間の偉大さ（<em>Magnifica Humanitas</em>）</strong>」の証しへと帰着する、見事な円環構造を描いています。</p>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>受肉の神秘と「総括（レカピトゥラツィオ）」（段落231〜233）</h3>
+<p>肉体からの離脱や技術による限界克服を夢見るトランスヒューマニズムに対し、神の御子が人間の最も脆い現実へと降りてこられた「<strong>受肉の神秘</strong>」を対置します。17世紀フランスの霊性家ピエール・ド・ベリュルを引用しつつ、人間の尊厳は効率性ではなく「自らを与える心と良心」にあり、歴史の終わりにすべての真に人間的なものがキリストのうちに集められる「<strong>総括（recapitulation, エフェソ1・10）</strong>」の希望を語ります。</p>
+<h3>聖体の霊性と <em>In Illo uno unum</em>（段落234〜235）</h3>
+<p>聖アウグスティヌスの有名な説教第272番（「あなたがたはキリストの体である。その『アーメン』が真実となるように生きなさい」）を引き、聖体を個人的な信心にとどめない「教会的一致と連帯の源泉」として位置づけます。ここで引用される <strong><em>In Illo uno unum</em>（あのお一人のうちに一つ）</strong> は、教皇レオ14世自身の司教・教皇標語でもあります。</p>
+<h3>位置づけられた人間中心主義（situated anthropocentrism）（段落237・注220）</h3>
+<p>教皇フランシスコの使徒的勧告『ラウダーテ・デウム』第67項から継承された概念です。自然や他者を支配する利己的・技術的な人間中心主義を退け、他の被造物や共通の家との関係の網の目の中に置かれた被造物として人間を理解する姿勢を指します。</p>
+<h3>栄光と脆さとの契約（covenant between glory and fragility）（段落239）</h3>
+<p>速度と断片化が進むデジタル文化の中で、食卓・共同体・孤独な人や貧しい人への奉仕といった「身体的な現存」の場を守ることの意義を象徴する表現です。人間の身体を「聖霊の神殿」として尊ぶこの視点こそ、現代の人間学的モデルを測る基準とされます。</p>
+<h3>下からの視点――マニフィカトの変革的ビジョン（段落243〜245）</h3>
+<p>マリアの賛歌『マニフィカト』を、単なる静かな祈りではなく、強者ではなく「苦しむ人々・小さな者・やもめ・孤児・難民」という<strong>低い立場から歴史を読み解く預言的視点</strong>として提示します。そしてすべての読者を「<strong>希望を織りなす者（weavers of hope）</strong>」へと招き、回勅全体を結びます。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<h3>1. AI時代を歩む「キリスト教的生活の4本柱」一覧（段落229〜245）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">柱</th>
+<th style="text-align: left;">対応する徳・小節</th>
+<th style="text-align: left;">該当段落</th>
+<th style="text-align: left;">核となる霊性・実践</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>第1の柱</strong></td>
+<td style="text-align: left;">信仰（言は肉となった）</td>
+<td style="text-align: left;">段落230〜233</td>
+<td style="text-align: left;">受肉の神秘と総括の希望を観想し、人間の顔を中心に据える</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>第2の柱</strong></td>
+<td style="text-align: left;">愛（キリストにおける一つの体）</td>
+<td style="text-align: left;">段落234〜235</td>
+<td style="text-align: left;">聖体の霊性（<em>In Illo uno unum</em>）により、排除に抗う連帯のパラダイムを示す</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>第3の柱</strong></td>
+<td style="text-align: left;">希望（現代の建設現場）</td>
+<td style="text-align: left;">段落236〜242</td>
+<td style="text-align: left;">賢明な建築家・ネヘミヤに倣い、真理・教育・関係性・正義と平和を実践する</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>第4の柱</strong></td>
+<td style="text-align: left;">祈り（希望の賛歌マニフィカト）</td>
+<td style="text-align: left;">段落243〜245</td>
+<td style="text-align: left;">低い立場から歴史を見つめるマリアとともに「希望を織りなす者」となる</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 第3の柱「現代の建設現場」の4つの呼びかけと全体構造</h3>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;第1の柱：信仰（受肉と総括の観想）&quot;] --&gt; E[&quot;キリスト教的生活のプログラム&quot;]
+    B[&quot;第2の柱：愛（聖体と一致）&quot;] --&gt; E
+    C[&quot;第3の柱：希望（現代の建設現場）&quot;] --&gt; E
+    D[&quot;第4の柱：祈り（マニフィカト）&quot;] --&gt; E
+    C --&gt; C1[&quot;1.真理に忠実である（位置づけられた人間中心主義）&quot;]
+    C --&gt; C2[&quot;2.教育に投資する（デジタル大陸への宣教・教育の職人）&quot;]
+    C --&gt; C3[&quot;3.人間関係を育む（身体的現存・栄光と脆さの契約）&quot;]
+    C --&gt; C4[&quot;4.正義と平和を愛する（サプライチェーン検証・平和の手仕事）&quot;]
+    E --&gt; F[&quot;希望を織りなす者として人間の偉大さを証しする&quot;]
+</div></div>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>回勅のタイトル『<em>Magnifica Humanitas</em>』の二重の響き</strong>: 最終段落（段落245）で、マリアの賛歌「<strong>マニフィカト（<em>Magnificat</em>）</strong>」と、神が住まいを定められた「<strong>人間の偉大さ（<em>Magnifica Humanitas</em>）</strong>」が並べられて結びを迎えます。ラテン語の動詞 <em>magnificare</em>（あがめる・偉大にする）の響きを通じて、人間の尊厳は人間の自己神化ではなく、神をあがめ神に愛されることのうちに輝くという回勅全体の主題が結晶化しています。</li>
+<li><strong>ピエール・ド・ベリュル枢機卿の引用（段落232・注210・211）</strong>: 17世紀フランス霊性学派の創始者ベリュル（1575〜1629）の『イエスの状態と偉大さに関する講話』が引用されています。神の御子が人間のあらゆる状態（誕生・旅・十字架・墓）を通り抜けて聖化されたという神秘神学が、肉体を軽視するトランスヒューマニズムへの最も深い神学的応答として置かれています。</li>
+<li><strong>『レールム・ノヴァールム』135周年の日付（2026年5月15日）</strong>: 結語の署名日付「2026年5月15日」は、1891年5月15日に教皇レオ13世が近代社会教説の幕を開いた回勅『レールム・ノヴァールム』を発布してからちょうど135年目の記念日にあたります。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_012.html" class="pager-btn">← SEC_012</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="#" class="pager-btn disabled">最終 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

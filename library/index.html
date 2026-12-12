@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="古典文学・名著の並列リーダーおよびナレッジ収蔵庫「図書館（収蔵書目録）」。">
+  <title>図書館 // 収蔵書目録 | 来火</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Shared Story System Common Stylesheet -->
+  <link rel="stylesheet" href="../story/story-common.css">
+
+  <style>
+    .catalog-container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 5.5rem 1.5rem 4rem;
+      position: relative;
+      z-index: 1;
+      flex: 1;
+    }
+
+    .hero-section {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.32rem 0.85rem;
+      border-radius: var(--radius-full);
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent-primary);
+      letter-spacing: 0.04em;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel', var(--font-serif);
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--text-title);
+      letter-spacing: 0.04em;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      max-width: 680px;
+    }
+
+    .book-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .book-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .book-card:hover {
+      border-color: var(--accent-primary);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .card-tag {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-sm);
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .book-title {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-title);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+
+    .book-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 1.25rem;
+      flex-grow: 1;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    .card-footer svg {
+      width: 14px;
+      height: 14px;
+      transition: transform 0.2s ease;
+    }
+
+    .book-card:hover .card-footer svg {
+      transform: translateX(3px);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="app-header-fixed" role="banner">
+    <div class="header-inner">
+      <a href="../index.html" class="nav-back-link" title="総合ポータルへ戻る">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+        <span>PAGES // 総合目録</span>
+      </a>
+
+      <div class="nav-meta-badge" title="書架">
+        <span class="badge-text">LIBRARY ARCHIVE</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="catalog-container">
+    <section class="hero-section">
+      <div class="hero-badge">
+        <span>COLLECTION // 収蔵書目録</span>
+      </div>
+      <h1 class="hero-title">LIBRARY</h1>
+      <p class="hero-subtitle">
+        古典文学・名著の翻訳詩本文と、構造解説・ナレッジを左右並列で読み解くデジタル収蔵庫です。
+      </p>
+    </section>
+
+    <!-- Books Grid -->
+    <section class="book-grid" aria-label="収蔵書一覧">
+      <!-- 教皇レオ14世『Magnifica Humanitas』 -->
+      <a href="magnifica_humanitas/index.html" class="book-card" id="card-magnifica-humanitas">
+        <div>
+          <div class="card-meta-top">
+            <span class="card-tag">RELIGION / AI</span>
+            <span>全14セクション構成</span>
+          </div>
+          <h2 class="book-title">教皇レオ14世『Magnifica Humanitas』</h2>
+          <p class="book-desc">教皇レオ14世が2026年5月15日に発布した回勅『Magnifica
+            Humanitas（偉大なる人間性）』の目録および翻訳スタイル指針。全245項・224脚注を14セクションに分割し、原文・日本語翻訳・ガイドを体系的に収録する。</p>
+        </div>
+        <div class="card-footer">
+          <span>目録・各セクション一覧を見る</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </div>
+      </a>
+    </section>
+  </main>
+</body>
+
+</html>

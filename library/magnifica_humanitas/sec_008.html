@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第4章（1）（第131〜147項）の日本語全訳。共通善としての真理と民主主義、集合的想像力を形づくるメディア、教会自身の情報公開、AIを使わない判断を含む教育同盟、未成年者保護の年齢制限と学校が直面する三つの課題を訳出する。">
+  <title>【並列リーダー】第4章（1）— 共通善としての真理 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_008</span>
+            <h1 class="header-title">
+              <span class="title-full">第4章（1）— 共通善としての真理</span>
+              <span class="title-mobile">SEC_008 第4章（1）— 共通善としての真理</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_007.html" class="pager-btn" title="前のセクション">← SEC_007</a>
+            <a href="sec_009.html" class="pager-btn" title="次のセクション">SEC_009 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">共通善としての真理</option>
+              <option value="h-02">　真理と民主主義</option>
+              <option value="h-03">　コミュニケーションと集合的想像力</option>
+              <option value="h-04">　コミュニケーションのエコロジーに向けて</option>
+              <option value="h-05">　デジタル時代のための教育同盟</option>
+              <option value="h-06">　学校の中心的な役割</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">共通善としての真理</option>
+              <option value="h-02">　真理と民主主義</option>
+              <option value="h-03">　コミュニケーションと集合的想像力</option>
+              <option value="h-04">　コミュニケーションのエコロジーに向けて</option>
+              <option value="h-05">　デジタル時代のための教育同盟</option>
+              <option value="h-06">　学校の中心的な役割</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_008)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_008)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_008)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_008</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:35:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">9</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 偽情報, 民主主義, デジタル教育</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第4章（1）（第131〜147項）の日本語全訳。共通善としての真理と民主主義、集合的想像力を形づくるメディア、教会自身の情報公開、AIを使わない判断を含む教育同盟、未成年者保護の年齢制限と学校が直面する三つの課題を訳出する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_008</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:35:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">9</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 偽情報, 民主主義, デジタル教育</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第4章（1）（第131〜147項）の原文。AIによる偽情報増幅と民主主義の危機（ハンナ・アーレント引用）、「コミュニケーションのエコロジー」、プラトン『第七書簡』を引いたAI節制教育、未成年者の年齢制限法制化と学校の役割を論じる。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_008</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:30:18</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">9</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 偽情報, 民主主義, デジタル教育</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第4章（1）（第131〜147項）の読み解きガイド。アーレントの全体主義論と偽情報、プラトン『第七書簡』の学びの比喩、プラットフォーム事業者責任と年齢制限、学校教育の三課題（社会政治的・教育的・知的）を整理する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_008
+title: 【翻訳】第4章（1）— 共通善としての真理
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:35:00&quot;
+description: 回勅『Magnifica Humanitas』第4章（1）（第131〜147項）の日本語全訳。共通善としての真理と民主主義、集合的想像力を形づくるメディア、教会自身の情報公開、AIを使わない判断を含む教育同盟、未成年者保護の年齢制限と学校が直面する三つの課題を訳出する。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 偽情報
+- 民主主義
+- デジタル教育
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 9
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_008</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 4-1 — Truth as a common good</h1>
+<p class="para-block" data-section="p-131" id="orig-p-131"><span class="para-num">131.</span>Having outlined the context in which the challenge of technological transformation is situated, especially those linked to AI and to transhumanist and posthumanist currents, we cannot remain at the level of general analysis alone. When languages and tools change, so do everyday actions and social relationships. For this reason, we must focus on certain areas in which these transformations have particularly concrete, and at times tragic, consequences. In light of the principles of the Church’s Social Doctrine, the digital transformation invites us to rediscover truth as a common good, to protect the dignity of work and to safeguard freedom against all forms of dependence and commercialization.</p>
+<h2 data-section="h-01" id="orig-h-01">Truth as a common good</h2>
+<h3 data-section="h-02" id="orig-h-02">Truth and democracy</h3>
+<p class="para-block" data-section="p-132" id="orig-p-132"><span class="para-num">132.</span>The use of digital platforms and AI systems is driving profound changes in public and political communication. Tools that could foster dialogue and participation are often used to construct distorted narratives and blur the boundaries between truth and falsehood, mixing facts with opinions. Disinformation did not begin with AI, yet today it finds a powerful amplifier in AI. The ability to manipulate content, images and videos exposes people to biased or misleading perspectives. This problem has both cultural and moral dimensions, since the quality of public communication depends directly on social trust and, in turn, shapes it. At the same time, truthful information does not arise from centralized or automated control. In public discourse, the truth of facts has a rational dimension, as it requires verification, cross-checking of sources and responsible argumentation. Moreover, it is deeply relational, built through bonds of trust and shared practices, as well as an honest exchange with others and with the world. Only the shared pursuit of the veracity of facts, perceived as a common good, can provide a solid foundation for just communication.</p>
+<p class="para-block" data-section="p-133" id="orig-p-133"><span class="para-num">133.</span>Those who command powerful technological and economic resources, along with substantial human capital for intervention, possess significant capabilities for influencing cultural change. Ultimately, they can influence a significant number of people concerning the truth about humanity, the world, the meaning of existence, the family and even God. This is pure power detached from truth, which subtly or overtly imposes what it wishes others to accept as true. At its root lies a deeper and often unrecognized “sickness”: the fact that “modern man is wrongly convinced that he is the sole author of himself, his life and society. This is a presumption that follows from being selfishly closed in upon himself.” <a class="fn-ref" href="#orig-note-140">[140]</a> Consequently, people believe that they can construct reality, and that whatever best suits their claims corresponds to what is true. Saint John Paul II reflected on the consequences of this “crisis of truth,” going so far as to state that “once the idea of a universal truth about the good, knowable by human reason, is lost, inevitably the notion of conscience also changes.” <a class="fn-ref" href="#orig-note-141">[141]</a> In such a context, universally valid truths, which precede us and which conscience must accept, are no longer recognized. This led Pope Francis to ask with realism: “What is law without the conviction, born of age-old reflection and great wisdom, that each human being is sacred and inviolable?” To which he concluded: “If society is to have a future, it must respect the truth of our human dignity and submit to that truth. Murder is not wrong simply because it is socially unacceptable and punished by law, but because of a deeper conviction. This is a non-negotiable truth attained by the use of reason and accepted in conscience. A society is noble and decent, not least for its support of the pursuit of truth and its adherence to the most basic of truths.” <a class="fn-ref" href="#orig-note-142">[142]</a></p>
+<p class="para-block" data-section="p-134" id="orig-p-134"><span class="para-num">134.</span>The search for truth is an essential element of democracy, which is itself a means of contributing to the common good. When questions about what is true lose their appeal, and a pragmatism takes hold that is content with what appears useful or effective, then democratic life is weakened. After all, democracy does not consist of rules and procedures alone, but above all of a solid concordance with the facts and a genuine commitment to the good of individuals and society as a whole. Indifference to the truth leads, slowly but surely, to a descent into totalitarianism. As the philosopher Hannah Arendt wrote, the ideal subjects of such regimes are not so much those who are ideologically convinced, but rather “people for whom the distinction between fact and fiction (i.e., the reality of experience) and the distinction between true and false (i.e., the standards of thought) no longer exist.” <a class="fn-ref" href="#orig-note-143">[143]</a></p>
+<h3 data-section="h-03" id="orig-h-03">Communication and the collective imagination</h3>
+<p class="para-block" data-section="p-135" id="orig-p-135"><span class="para-num">135.</span>In view of this, it is important to recall that communication “is not only the transmission of information, but it is also the creation of a culture.” <a class="fn-ref" href="#orig-note-144">[144]</a> The content that circulates within digital environments shapes how people perceive the world and introduces into the collective consciousness images and narratives that direct our desires and influence our daily choices. This is “not a parallel or purely virtual world,” <a class="fn-ref" href="#orig-note-145">[145]</a> since what originates online now becomes a part of people’s lives, especially of the youngest.</p>
+<p class="para-block" data-section="p-136" id="orig-p-136"><span class="para-num">136.</span>For this reason, those who control digital platforms and means of communication have a considerable ability to affect the collective imagination and to present a particular vision of reality as desirable. Such power should be constantly guided by the pursuit of truth and respect for human dignity, so that the culture fostered on the internet does not become an instrument of excessive distraction, homogenization or dominance, but rather a setting in which inner freedom and critical thought can mature.</p>
+<h3 data-section="h-04" id="orig-h-04">Toward an ecology of communication</h3>
+<p class="para-block" data-section="p-137" id="orig-p-137"><span class="para-num">137.</span>Our first task is neither to demonize nor idolize technological tools, but to utilize them on the basis of a fundamental principle, namely that truth is a common good and not the property of those with power or influence. We must therefore promote an ecology of communication. On the level of public policy, this entails establishing norms so that the decision-making behind content selection and its development becomes more transparent and protects personal data. Regarding social and cultural aspects, this requires a strengthening of intermediary organizations, serious journalism and forums for debate, where reasoned argumentation and verification carry greater weight than immediate reaction. For families and schools, there is a growing need for new educational awareness and for formation concerning the proper and critical use of digital tools, AI and online commercial and financial platforms. In universities, the principal challenge lies in the integration of knowledge, cultivating both the capacity to connect and synthesize knowledge in order to grasp complexity, and the skills necessary to verify facts.</p>
+<p class="para-block" data-section="p-138" id="orig-p-138"><span class="para-num">138.</span>Christian communities, too, are called to commit themselves to transparency in communication and to the honest pursuit of facts. Sadly, this has not always been the case. We have witnessed with shame the emergence of painful truths concerning even members of the Church and ecclesial realities. In particular, some journalists, driven by a passion for truth, have played a crucial role in bringing injustices and abuses to light. To them, I wish to repeat the words that Pope Francis used in speaking to journalists: “I also thank you for what you tell us about what goes wrong in the Church, for helping us not to sweep it under the carpet, and for the voice you have given to the victims of abuse.” <a class="fn-ref" href="#orig-note-146">[146]</a> Yet vigilance and transparency remain first and foremost a grave responsibility for the Church herself, and we must not wait for others to compel us to confront uncomfortable truths about ourselves.</p>
+<h3 data-section="h-05" id="orig-h-05">An educational alliance for the digital age</h3>
+<p class="para-block" data-section="p-139" id="orig-p-139"><span class="para-num">139.</span>In an era when truth is often distorted in order to serve particular interests and communication strategies, the field of education assumes decisive importance. Yet rapid technological transformations reveal just how unprepared we are on the educational level. The pervasiveness of digital media fosters a culture of immediacy and hyper-stimulation, which gives rise to fatigue, boredom and apathy concerning the effort required for seeking the truth.</p>
+<p class="para-block" data-section="p-140" id="orig-p-140"><span class="para-num">140.</span>Education, by contrast, is a long journey requiring patience, and therefore needs time for development and for engagement with reality beyond appearances. This is a fundamental issue because every technology shapes those who use it. Educating people about the use of AI, then, involves teaching them to decide when and for what purpose it ought not to be used. The speed and ease with which answers or summaries can be obtained risk extinguishing the desire to ask questions, which is a process that bears fruit only over time. As Plato wrote, the deepest and most important things are learned only after much time and effort, by engaging in discussion with others, “striking upon” ideas and experiences together like flint until the spark of understanding is kindled within us. <a class="fn-ref" href="#orig-note-147">[147]</a> We must learn, then, how to exercise restraint in the use of AI and to protect our young people from the promise of the perfect machine, from that subtle temptation which renders human thought seemingly superfluous precisely when it is most needed.</p>
+<p class="para-block" data-section="p-141" id="orig-p-141"><span class="para-num">141.</span>In recent years, psychological and psychiatric literature has documented with growing insistence how early and unsupervised exposure to digital devices and social media can negatively impact sleep, attention span, control of emotions and relationships, especially during the most vulnerable stages of life, at times with tragic consequences. This is further aggravated by easy access to violent or degrading content that offends sensibility, to pornographic and hypersexualized material, to messages that trivialize the body and emotions, and to proposals that normalize risky behavior. Online phenomena such as grooming, blackmail and the sexual exploitation of minors are not uncommon, and are made more insidious by the use of fake profiles, algorithms that facilitate dangerous contact, and AI tools capable of manipulating images and videos. Having a personal mobile device at too early an age and using it without adult supervision can exacerbate young people’s vulnerabilities, foster addiction and expose them to isolation, bullying and cyberbullying, as well as to pressures to share intimate images or sensitive information.</p>
+<p class="para-block" data-section="p-142" id="orig-p-142"><span class="para-num">142.</span>It is difficult for parents by themselves to resist the influence of business models that monetize attention and time. Therefore, it is essential to form an alliance among policy-makers, educational institutions and families that is capable of concretely supporting adults in this task. Far-sighted public policies are needed to oppose the immediate interests of platforms, concentrated in a few hands, when they conflict with the wellbeing of minors. In this regard, interventions by legislators are appropriate for setting age limits, holding service providers accountable rather than shifting the whole burden of control onto families, and for providing specific protections against all forms of online sexual exploitation and violence. Thus can children and adolescents, who are entrusted to our care, be genuinely protected as a precious treasure. <a class="fn-ref" href="#orig-note-148">[148]</a> At the same time, it is also necessary to teach children, adolescents and young people how to recognize manipulation, defend their dignity and respect that of others in digital environments. <a class="fn-ref" href="#orig-note-149">[149]</a></p>
+<h3 data-section="h-06" id="orig-h-06">The central role of schools</h3>
+<p class="para-block" data-section="p-143" id="orig-p-143"><span class="para-num">143.</span>School is the place where new generations can learn to seek and love the truth, to reflect on the meaning of life and to recognize the dignity of every person. For this reason, many parents, who want their children to grow in the capacity to form relationships, develop critical thinking skills and embrace solid values, place great expectations on schools as valuable partners in their children’s education. Yet parents have the primary and inalienable right to choose the kind of education and formation for their children, in a manner consistent with their moral, cultural and religious convictions. Today, the world of education faces a number of urgent challenges.</p>
+<p class="para-block" data-section="p-144" id="orig-p-144"><span class="para-num">144.</span>The first challenge is socio-political. Both within individual nations and across different regions of the world, significant inequalities persist concerning access to basic education and higher studies. In many nations, Governments have not yet invested the necessary resources for guaranteeing a quality education for all, whether by adequately supporting the public school system or by assisting private institutions that offer this essential service. When a substantial portion of education, at various levels, is entrusted to private institutions, access to schooling may become overly dependent on families’ financial means, especially in the absence of adequate public support. In the face of this risk, it is nevertheless important to acknowledge and encourage the contribution of the many private Catholic educational institutions which ensure inclusive access for children and young people of every background, even when families’ economic circumstances would not otherwise allow it.</p>
+<p class="para-block" data-section="p-145" id="orig-p-145"><span class="para-num">145.</span>The second major challenge is pedagogical. Many educational systems struggle to keep pace with change and to support the integral development of students. The advance of information technologies and AI is rapidly rendering curricula obsolete that were designed for a different era. Meanwhile, the organization of schools, physical spaces, evaluation methods and the role of teachers themselves must be rethought in order to promote an authentically integral education that addresses every dimension of the person. It is necessary to support the ongoing formation of teachers throughout their professional lives, so that they can engage positively with new technologies, helping students to use them responsibly, critically and creatively, rather than passively succumbing to their influence.</p>
+<p class="para-block" data-section="p-146" id="orig-p-146"><span class="para-num">146.</span>The third major challenge is intellectual and concerns knowledge. Without careful attention, an educational system lacking in a love for truth may emerge, in which an incessant flow of information replaces the essential exercise of research, reflection and discernment. As knowledge becomes increasingly fragmented, it becomes difficult to grasp reality as a whole, to ask profound questions about meaning, or to develop authentic, critical and creative thought. Many educators already report signs of dehumanization, where people may “know many things” but struggle to find direction in their lives, partly due to an inability to connect information with deeper knowledge or maintain a sense of purpose. A genuinely healthy attitude is needed, requiring rhythms that incorporate silence, in-depth study, reading and judicious analysis, for without these elements inner freedom may be compromised.</p>
+<p class="para-block" data-section="p-147" id="orig-p-147"><span class="para-num">147.</span>The Church’s Social Doctrine invites families, schools, Christian communities and public institutions to form a renewed educational alliance. This takes shape when fundamental principles are translated into educational goals, including teaching students a sense of moderation and limits; recognition of the rights of others and of future generations to enjoy the goods that are either provided for us or made available by human ingenuity; freedom and responsibility; and a sense of transcendence and the common good. Schools are not called to follow the pace of the digital world, but to offer that which the digital sphere by itself cannot provide, namely a shared time for learning and developing trustworthy relationships.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-140"><strong>[140]</strong> Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 34: AAS 101 (2009), 668-669.</li>
+<li id="orig-note-141"><strong>[141]</strong> Saint John Paul II, Encyclical Letter <em>Veritatis Splendor</em> (6 August 1993), 32: AAS 85 (1993), 1159.</li>
+<li id="orig-note-142"><strong>[142]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 207: AAS 112 (2020), 1043.</li>
+<li id="orig-note-143"><strong>[143]</strong> H. Arendt, <em>The Origins of Totalitarianism</em>, III, New York 1962, 474.</li>
+<li id="orig-note-144"><strong>[144]</strong> Address to Representatives of the Media (12 May 2025): AAS 117 (2025), 681-682.</li>
+<li id="orig-note-145"><strong>[145]</strong> Benedict XVI, Message for the 47th World Day of Social Communications (24 January 2013): AAS 105 (2013), 183.</li>
+<li id="orig-note-146"><strong>[146]</strong> Francis, Address on the occasion of the Conferral of the rank of Knight and Dame of the Grand Cross of the Pian Order to Mr Philip Pullella and Ms Valentina Alazraki (13 November 2021): <em>L’Osservatore Romano</em>, 13 November 2021, 12.</li>
+<li id="orig-note-147"><strong>[147]</strong> Cf. Plato, <em>Letter VII</em>, 344b-c: ed. Souilhé, XIII/1, Paris 1931 (CUF, Série grecque 63), 54.</li>
+<li id="orig-note-148"><strong>[148]</strong> Cf. Address to the Participants in the Conference “The Dignity of Children and Adolescents in the Age of Artificial Intelligence” (13 November 2025): <em>L’Osservatore Romano</em>, 13 November 2025, 3.</li>
+<li id="orig-note-149"><strong>[149]</strong> Cf. Address to the members of the Advisory Board of the RCS Academy (7 November 2025): <em>L’Osservatore Romano</em>, 7 November 2025, 4.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_007.html" class="pager-btn">← SEC_007</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_009.html" class="pager-btn">SEC_009 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_008</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第4章（1）— 共通善としての真理</h1>
+<p class="para-block" data-section="p-131" id="trans-p-131"><span class="para-num">131.</span>技術変革、とりわけAIおよびトランスヒューマニズム・ポストヒューマニズムの潮流に結びついた課題が置かれている文脈を概観したうえで、わたしたちは一般的な分析のレベルにとどまっていることはできません。言語や道具が変われば、日々の行動や社会関係も変わるからです。それゆえ、これらの変革がとりわけ具体的で、ときには悲劇的な帰結をもたらしている幾つかの領域に焦点を当てなければなりません。教会の社会教説の諸原理に照らせば、デジタル変革は、<strong>共通善としての真理</strong>を再発見し、<strong>労働の尊厳</strong>を守り、あらゆる形態の依存と商業化から<strong>自由</strong>を守り抜くようわたしたちを招いているのです。</p>
+<h2 data-section="h-01" id="trans-h-01">共通善としての真理</h2>
+<h3 data-section="h-02" id="trans-h-02">真理と民主主義</h3>
+<p class="para-block" data-section="p-132" id="trans-p-132"><span class="para-num">132.</span>デジタル・プラットフォームとAIシステムの利用は、公共的および政治的コミュニケーションに深い変化をもたらしています。対話と参加を育みうるはずの道具が、しばしば歪んだ物語を構築し、事実と意見を混ぜ合わせることで真実と虚偽の境界を曖昧にするために使われています。偽情報（ディスインフォメーション）はAIとともに始まったわけではありませんが、今日それはAIのなかに強力な増幅装置を見いだしています。コンテンツ、画像、動画を操作する能力は、人々を偏った、あるいは誤解を招く視点にさらします。公共コミュニケーションの質は社会的信頼に直接依存し、また逆に社会的信頼を形づくるため、この問題は文化的次元と道徳的次元の双方をもっています。同時に、真実の情報は、中央集権的あるいは自動化された統制から生まれるものではありません。公の言説において、事実の真実性には、検証、情報源の突き合わせ、責任ある論証を必要とする理性的な次元があります。さらにそれは、信頼の絆と共有された実践、ならびに他者および世界との誠実なやり取りを通じて築かれる、深く関係的なものでもあります。共通善として認識された事実の真実性を共に追求することだけが、公正なコミュニケーションの確固たる土台となりうるのです。</p>
+<p class="para-block" data-section="p-133" id="trans-p-133"><span class="para-num">133.</span>強大な技術的・経済的資源と、介入のための潤沢な人的資本を自在に操る人々は、文化的変化に影響を及ぼす大きな力をもっています。究極的には彼らは、人間、世界、存在の意味、家族、さらには神に関する真理についてさえ、きわめて多くの人々に影響を与えることができます。これは真理から切り離された純粋な権力であり、自らが他者に真実として受け入れさせたいことを、巧みに、あるいは露骨に押しつけるものです。その根底には、しばしば気づかれないいっそう深い「病」があります。すなわち、「現代人は、自分こそが自分自身と自分の人生と社会の唯一の創作者であると誤って確信している。これは自己中心的に閉じこもることから生じる傲慢である」<a class="fn-ref" href="#trans-note-140">[140]</a> という事実です。その結果、人々は現実を自ら構築でき、自分の主張に最も都合のよいものが真実に対応すると信じてしまいます。聖ヨハネ・パウロ2世はこの「真理の危機」の帰結について省察し、「人間の理性によって認識しうる善についての普遍的真理という観念が失われるやいなや、必然的に良心の概念も変化する」<a class="fn-ref" href="#trans-note-141">[141]</a> とまで述べられました。そのような文脈では、わたしたちに先行し良心が受け入れるべき普遍的に妥当な真理はもはや認められなくなります。このことが教皇フランシスコに、現実的な眼差しでこう問いかけさせたのです。「長年の省察と偉大な知恵から生まれた、すべての人間は神聖かつ不可侵であるという確信を欠いた法とは何だろうか」。そして教皇はこう結論づけられました。「社会が未来をもとうとするならば、わたしたちの人間の尊厳の真理を尊重し、その真理に従わなければならない。殺人が悪であるのは、単に社会的に受け入れられず法によって罰せられるからではなく、より深い確信ゆえである。これは理性の働きによって到達され、良心のうちに受け入れられる、譲歩できない真理である。社会が高貴でまっとうであるのは、とりわけ真理の探求を支え、最も基本的な諸真理に忠実であることによってである」<a class="fn-ref" href="#trans-note-142">[142]</a>。</p>
+<p class="para-block" data-section="p-134" id="trans-p-134"><span class="para-num">134.</span>真理の探求は、それ自体が共通善に貢献する手段である民主主義の本質的要素です。何が真実であるかという問いが魅力を失い、有用あるいは効果的に見えるもので満足するプラグマティズムが幅を利かせるようになると、民主的生活は弱体化します。結局のところ、民主主義はルールや手続きだけで成り立っているのではなく、何よりも事実との確かな一致と、個人および社会全体の善に対する誠実な献身によって成り立っているのです。真理に対する無関心は、ゆっくりと、しかし確実に全体主義への転落を招きます。哲学者ハンナ・アーレントが記したように、全体主義体制にとって理想的な臣民とは、イデオロギー的確信をもつ人々ではなく、むしろ「<strong>事実と虚構の区別（すなわち経験の現実性）と、真と偽の区別（すなわち思考の基準）がもはや存在しなくなってしまった人々</strong>」<a class="fn-ref" href="#trans-note-143">[143]</a> なのです。</p>
+<h3 data-section="h-03" id="trans-h-03">コミュニケーションと集合的想像力</h3>
+<p class="para-block" data-section="p-135" id="trans-p-135"><span class="para-num">135.</span>このことを踏まえれば、コミュニケーションとは「単に情報の伝達であるだけでなく、文化の創造でもある」<a class="fn-ref" href="#trans-note-144">[144]</a> ことを思い起こすことが重要です。デジタル環境のうちを流通するコンテンツは、人々が世界をどのように認識するかを形づくり、わたしたちの欲望を方向づけ日々の選択に影響を与えるイメージや物語を集合的意識のなかに注ぎ込みます。これは「並行世界でも純粋な仮想世界でもない」<a class="fn-ref" href="#trans-note-145">[145]</a> のです。オンラインで生じたものは今や、とりわけ最も若い世代にとって、現実の人生の一部となっているからです。</p>
+<p class="para-block" data-section="p-136" id="trans-p-136"><span class="para-num">136.</span>それゆえ、デジタル・プラットフォームやコミュニケーション手段を支配する人々は、集合的想像力に影響を及ぼし、特定の現実観を望ましいものとして提示する大きな力をもっています。インターネット上で育まれる文化が、過度な気晴らし、画一化、支配の道具となるのではなく、内的な自由と批判的思考が成熟する場となるように、そのような権力は常に真理の探求と人間の尊厳の尊重によって導かれなければなりません。</p>
+<h3 data-section="h-04" id="trans-h-04">コミュニケーションのエコロジーに向けて</h3>
+<p class="para-block" data-section="p-137" id="trans-p-137"><span class="para-num">137.</span>わたしたちの第一の務めは、技術的道具を悪魔視することでも偶像化することでもなく、<strong>真理は共通善であり権力や影響力をもつ者の所有物ではない</strong>という根本原理に基づいてそれらを活用することです。したがってわたしたちは、「<strong>コミュニケーションのエコロジー</strong>」を促進しなければなりません。公共政策のレベルでは、コンテンツ選別とその開発の背後にある意思決定をより透明にし、個人データを保護する規範を確立することが求められます。社会的・文化的側面に関しては、即座の反応よりも理性的な論証と検証が重んじられる中間団体、真剣なジャーナリズム、そして議論の場を強化することが必要です。家庭と学校においては、デジタル・ツール、AI、オンラインの商業・金融プラットフォームの適切かつ批判的な利用に関する新たな教育的自覚と養成の必要が高まっています。大学における主要な課題は「知の統合」にあり、複雑さを把握するために知識を結びつけ総合する力と、事実を検証するために必要な技能の双方を培うことにあります。</p>
+<p class="para-block" data-section="p-138" id="trans-p-138"><span class="para-num">138.</span>キリスト教共同体もまた、コミュニケーションにおける透明性と事実の誠実な探求に身を捧げるよう招かれています。悲しいことに、常にそうであったわけではありません。わたしたちは、教会の構成員や教会内の現実に関してさえ、痛ましい真実が明らかになるのを恥とともに目の当たりにしてきました。とりわけ、真理への情熱に駆られた幾人かのジャーナリストたちは、不正義と虐待を白日の下にさらすうえで決定的な役割を果たしました。彼らに対して、わたしは教皇フランシスコがジャーナリストに向けて語られた言葉を繰り返したいと思います。「教会のなかで何が間違っているのかをわたしたちに伝え、それを絨毯の下に掃き隠さないよう助け、虐待の被害者に声を与えてくれたことにも感謝します」<a class="fn-ref" href="#trans-note-146">[146]</a>。しかし、警戒と透明性は何よりもまず教会自身の重大な責任であり、自分たち自身に関する不都合な真実に向き合うよう他者から迫られるのを待ってはならないのです。</p>
+<h3 data-section="h-05" id="trans-h-05">デジタル時代のための教育同盟</h3>
+<p class="para-block" data-section="p-139" id="trans-p-139"><span class="para-num">139.</span>特定の利害やコミュニケーション戦略に奉仕するために真理がしばしば歪められる時代において、教育の領域は決定的な重要性を帯びます。しかし急速な技術変革は、わたしたちが教育のレベルでいかに準備不足であるかを露呈しています。デジタル・メディアの浸透は即時性と過剰刺激の文化を助長し、真理を探求するために求められる労力に対する疲労感、退屈、無関心を生み出しています。</p>
+<p class="para-block" data-section="p-140" id="trans-p-140"><span class="para-num">140.</span>これに対して教育とは、忍耐を要する長い旅であり、それゆえ成長のための時間と、表面的な見かけを超えて現実と向き合う時間を必要とします。あらゆる技術はその利用者をつくり変えるため、これは根本的な問題です。したがって、AIの利用について人々を教育することには、<strong>いつ、どのような目的のためにはAIを使うべきではないかを判断する</strong>よう教えることも含まれます。答えや要約を素早く簡単に得られることは、時間をかけて初めて実を結ぶプロセスである「問いを立てる意欲」そのものを消し去ってしまう危険を孕んでいます。プラトンが記したように、最も深く最も重要な事柄は、長い時間と労力をかけ、他者との対話に取り組み、火打石のように考えと経験を共に「打ち合わせる」ことで初めて、わたしたちの内に理解の火花が灯るのです <a class="fn-ref" href="#trans-note-147">[147]</a>。それゆえわたしたちは、AIの利用において節度を保つすべを学び、人間の思考が最も必要とされるまさにそのときにそれを不要であるかのように思わせる巧妙な誘惑――「完璧な機械」という約束――から若者たちを守らなければなりません。</p>
+<p class="para-block" data-section="p-141" id="trans-p-141"><span class="para-num">141.</span>近年、心理学や精神医学の文献は、幼少期からの監督なしのデジタル機器およびソーシャル・メディアへの接触が、とりわけ人生の最も脆弱な発達段階において、睡眠、集中力、感情のコントロール、人間関係に悪影響を及ぼし、ときには悲劇的な結果をもたらすことをますます強く報告しています。この状況は、感性を傷つける暴力的あるいは品位を貶めるコンテンツ、ポルノグラフィーや過度に性的な表現、身体や感情を軽視するメッセージ、危険な行動を常態化する提案への容易なアクセスによってさらに悪化しています。グルーミング（性的手なずけ）、恐喝、未成年者の性的搾取といったオンライン上の現象は決して稀ではなく、偽プロフィール、危険な接触を容易にするアルゴリズム、画像や動画を操作できるAIツールの使用によって、いっそう陰湿なものとなっています。早すぎる年齢で個人用のモバイル端末をもち、大人の監督なしにそれを使用することは、若者の脆弱性を増大させ、依存症を助長し、孤立、いじめ、ネットいじめ、さらには親密な画像や機密情報を共有するよう迫る圧力に彼らをさらすおそれがあります。</p>
+<p class="para-block" data-section="p-142" id="trans-p-142"><span class="para-num">142.</span>注意と時間を収益化するビジネスモデルの影響力に、親だけで抗うことは困難です。それゆえ、政策立案者、教育機関、家庭のあいだに、この務めにおいて大人たちを具体的に支えることのできる<strong>同盟</strong>を結ぶことが不可欠です。少数の手に集中したプラットフォームの目先の利益が未成年者の福利と衝突するとき、それに立ち向かう先見の明ある公共政策が必要です。この点において、立法者が介入して<strong>年齢制限</strong>を設け、管理の負担すべてを家庭に押しつけるのではなくサービス提供者に説明責任を負わせ、オンライン上のあらゆる形態の性的搾取と暴力に対する具体的な保護措置を講じることは適切です。こうして、わたしたちのケアに委ねられた子どもたちや思春期の若者たちを、かけがえのない宝として真に守ることができるのです <a class="fn-ref" href="#trans-note-148">[148]</a>。同時に、子ども・思春期の若者・青年たち自身に、デジタル環境のなかで操作を見抜き、自らの尊厳を守り、他者の尊厳を尊重するすべを教えることも不可欠です <a class="fn-ref" href="#trans-note-149">[149]</a>。</p>
+<h3 data-section="h-06" id="trans-h-06">学校の中心的な役割</h3>
+<p class="para-block" data-section="p-143" id="trans-p-143"><span class="para-num">143.</span>学校は、新しい世代が真理を探求し愛すること、人生の意味について省察すること、そしてすべての人の尊厳を認めることを学べる場です。それゆえ、子どもたちが人間関係を築く力、批判的思考力、確固たる価値観を育むことを願う多くの親たちは、子どもの教育における貴重なパートナーとして学校に大きな期待を寄せています。しかし、道徳的・文化的・宗教的信念に沿った仕方で子どもたちのための教育と養成の種類を選ぶ第一の、かつ譲渡不可能な権利は、親にあります。今日、教育の世界は幾つかの喫緊の課題に直面しています。</p>
+<p class="para-block" data-section="p-144" id="trans-p-144"><span class="para-num">144.</span>第一の課題は<strong>社会政治的課題</strong>です。一国内においても世界の異なる地域間においても、基礎教育や高等教育へのアクセスをめぐる大きな不平等が根強く残っています。多くの国々で、政府は公教育制度を適切に支援することによってであれ、この不可欠な奉仕を提供する私立教育機関を助成することによってであれ、すべての人に質の高い教育を保障するために必要な資源をまだ投じていません。さまざまな段階で教育の相当部分が私立機関に委ねられる場合、とりわけ適切な公的支援が欠如していると、就学へのアクセスが家庭の経済力に過度に左右されかねません。このリスクに直面しつつも、家庭の経済事情だけでは本来通えない場合であっても、あらゆる背景をもつ子どもたちや若者に包摂的なアクセスを保障している数多くの私立カトリック教育機関の貢献を認め、励ますことが重要です。</p>
+<p class="para-block" data-section="p-145" id="trans-p-145"><span class="para-num">145.</span>第二の大きな課題は<strong>教育的（ペダゴジカルな）課題</strong>です。多くの教育制度は変化の速度についていくこと、そして生徒たちの総合的な成長を支えることに苦慮しています。情報技術とAIの進歩は、別の時代のために設計されたカリキュラムを急速に時代遅れにしています。同時に、人格のあらゆる次元に向き合う真正な総合教育を促進するために、学校の組織、物理的空間、評価方法、そして教師自身の役割が見直されなければなりません。教師たちが新技術に積極的に向き合い、生徒たちが技術の影響に受動的に屈するのではなく、責任をもって批判的かつ創造的に技術を使いこなせるよう助けるために、教師の職業人生全体を通じた継続的な養成を支えることが不可欠です。</p>
+<p class="para-block" data-section="p-146" id="trans-p-146"><span class="para-num">146.</span>第三の大きな課題は<strong>知的な課題</strong>であり、知識に関わるものです。細心の注意を払わなければ、絶え間ない情報の流れが、研究・省察・識別という不可欠な訓練に取って代わってしまう「真理への愛を欠いた教育制度」が生まれかねません。知識がますます断片化するにつれ、現実を全体として把握すること、意味に関する深い問いを立てること、あるいは真正な批判的・創造的思考を育むことが困難になります。多くの教育者はすでに、人々が「多くのことを知って」いながら、情報をより深い知へと結びつけたり目的意識を保ったりする力の欠如もあって人生の方向性を見いだせずにいるという、非人間化の兆候を報告しています。沈黙、深い学び、読書、思慮深い分析を組み込んだリズムを必要とする、真に健全な姿勢が求められています。これらの要素がなければ、内的な自由が損なわれかねないからです。</p>
+<p class="para-block" data-section="p-147" id="trans-p-147"><span class="para-num">147.</span>教会の社会教説は、家庭、学校、キリスト教共同体、公的諸機関に対し、刷新された<strong>教育同盟</strong>を結ぶよう招いています。それは、節度と限界の感覚、わたしたちに与えられた財や人間の創意によって生み出された財を享受する他者および将来世代の権利の承認、自由と責任、そして超越性と共通善の感覚を生徒たちに教えることなど、基本原理が教育目標へと具体化されるときに形を成します。学校はデジタル世界のペースに追随するよう招かれているのではなく、デジタル領域それ自体では提供できないもの――すなわち、<strong>学び、信頼に足る人間関係を育むための共有された時間</strong>――を差し出すよう招かれているのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-140"><strong>[140]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）34: AAS 101 (2009), 668-669.</li>
+<li id="trans-note-141"><strong>[141]</strong> 聖ヨハネ・パウロ2世、回勅『真理の輝き（<em>Veritatis Splendor</em>）』（1993年8月6日）32: AAS 85 (1993), 1159.</li>
+<li id="trans-note-142"><strong>[142]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）207: AAS 112 (2020), 1043.</li>
+<li id="trans-note-143"><strong>[143]</strong> H. アーレント（Hannah Arendt）『全体主義の起源（<em>The Origins of Totalitarianism</em>）』第3巻、ニューヨーク 1962年、474.</li>
+<li id="trans-note-144"><strong>[144]</strong> レオ14世、メディア代表者への講話（2025年5月12日）: AAS 117 (2025), 681-682.</li>
+<li id="trans-note-145"><strong>[145]</strong> ベネディクト16世、第47回「世界広報の日」メッセージ（2013年1月24日）: AAS 105 (2013), 183.</li>
+<li id="trans-note-146"><strong>[146]</strong> フランシスコ、フィリップ・プレラ氏およびヴァレンティーナ・アラズラキ氏へのピオ9世勲章大十字章授与式での講話（2021年11月13日）: <em>L’Osservatore Romano</em>, 2021年11月13日、12.</li>
+<li id="trans-note-147"><strong>[147]</strong> プラトン『第七書簡（<em>Letter VII</em>）』344b-c参照: ed. Souilhé, XIII/1, Paris 1931 (CUF, Série grecque 63), 54.</li>
+<li id="trans-note-148"><strong>[148]</strong> レオ14世、「人工知能時代における子どもと思春期の若者の尊厳」会議参加者への講話（2025年11月13日）参照: <em>L’Osservatore Romano</em>, 2025年11月13日、3.</li>
+<li id="trans-note-149"><strong>[149]</strong> レオ14世、RCSアカデミー諮問委員会メンバーへの講話（2025年11月7日）参照: <em>L’Osservatore Romano</em>, 2025年11月7日、4.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_007.html" class="pager-btn">← SEC_007</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_009.html" class="pager-btn">SEC_009 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_008</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第4章（1）— 共通善としての真理</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第131〜147項）は、第4章「変革の時代における人間性の擁護――真理・労働・自由」の第1部にあたり、「<strong>共通善としての真理</strong>」を軸に、AI時代の偽情報・民主主義・メディア・子どもと若者の保護・学校教育の課題を具体的に論じます。</p>
+<p>構成は以下の5パートです。</p>
+<ol>
+<li><strong>真理と民主主義（132〜134項）</strong>: AIによる偽情報増幅が社会的信頼と民主主義を蝕む構造を分析し、ハンナ・アーレントを引いて「事実と虚構の区別の喪失」が全体主義の温床になると警告する。</li>
+<li><strong>コミュニケーションと集合的想像力（135〜136項）</strong>: デジタル空間は「仮想世界」ではなく現実の一部であり、プラットフォームが欲望と文化を形づくる権力をもっていることを指摘する。</li>
+<li><strong>コミュニケーションのエコロジー（137〜138項）</strong>: 公共政策・ジャーナリズム・家庭/学校・大学の役割を整理し、さらに教会自身も虐待報道を行ったジャーナリストに感謝しつつ自発的な透明性を果たすべきだと述べる。</li>
+<li><strong>デジタル時代のための教育同盟（139〜142項）</strong>: プラトン『第七書簡』を引いて「AIを使わない判断」と忍耐ある学びの重要性を説き、未成年者をSNS・AI悪用から守るための<strong>年齢制限の法制化</strong>とプラットフォーム事業者責任を明確に支持する。</li>
+<li><strong>学校の中心的な役割（143〜147項）</strong>: 現代の教育が直面する3つの課題（社会政治的・教育的・知的）を整理し、学校の本分はデジタルの速度に追随することではなく「学びと信頼関係を育む共有された時間」を提供することだと結ぶ。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>真理の「理性的次元」と「関係的次元」（第132項）</h3>
+<p>レオ14世は、中央集権的・自動化された検閲によって真実が生まれるという発想を退け、公共言説における真理を二つの次元で捉えます。
+- <strong>理性的次元</strong>: 検証、情報源の突き合わせ、責任ある論証。
+- <strong>関係的次元</strong>: 信頼の絆、共有された実践、他者と世界との誠実なやり取り。</p>
+<h3>コミュニケーションのエコロジー（第137項）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>主体</th>
+<th>求められる役割</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>公共政策・立法者</strong></td>
+<td>コンテンツ選別アルゴリズムの透明化、個人データ保護、未成年者の<strong>年齢制限</strong>とプラットフォーム責任の法制化（142項）</td>
+</tr>
+<tr>
+<td><strong>市民社会・メディア</strong></td>
+<td>中間団体、真剣なジャーナリズム、即座の反応より論証と検証を重んじる議論の場の強化</td>
+</tr>
+<tr>
+<td><strong>家庭と学校</strong></td>
+<td>デジタル・AI・オンライン金融の批判的利用教育、AIを使わない判断（節制）の養成、沈黙と読書のリズム</td>
+</tr>
+<tr>
+<td><strong>大学</strong></td>
+<td>断片化した情報を結びつけ複雑さを把握する「<strong>知の統合</strong>」と、事実検証技能の涵養</td>
+</tr>
+<tr>
+<td><strong>キリスト教共同体</strong></td>
+<td>他者から迫られる前に自発的に不都合な真実と向き合う透明性の実践（138項）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>教育が直面する3つの緊急課題（第144〜146項）</h3>
+<ol>
+<li><strong>社会政治的課題</strong>: 基礎・高等教育へのアクセス格差と公的投資不足（包摂的アクセスを支える私立カトリック学校の役割にも言及）。</li>
+<li><strong>教育的（ペダゴジカルな）課題</strong>: AIによるカリキュラムの急速な陳腐化。物理空間・評価方法・教師の役割の再設計と、教師の生涯にわたる継続的養成。</li>
+<li><strong>知的課題</strong>: 情報の洪水による知識の断片化。「多くのことを知っているが人生の方向性を見失う」非人間化に抗うための、沈黙・熟読・省察の回復。</li>
+</ol>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;AIによる偽情報増幅・過剰刺激・注意の収益化&quot;] --&gt; B[&quot;事実と虚構の区別の喪失（アーレントの全体主義リスク）&quot;]
+    A --&gt; C[&quot;未成年者の依存・孤立・オンライン搾取・思考力の萎縮&quot;]
+    B --&gt; D[&quot;コミュニケーションのエコロジー: 透明性・ジャーナリズム・知の統合&quot;]
+    C --&gt; E[&quot;デジタル時代の教育同盟: 年齢制限法制化・事業者責任・AIの節制&quot;]
+    D --&gt; F[&quot;共通善としての真理と内的な自由の回復&quot;]
+    E --&gt; F
+</div></div>
+<ul>
+<li><strong>「いつAIを使わないかを教える」（第140項）</strong>: AIリテラシーを「プロンプト技術」に矮小化せず、「どの場面ではあえてAIを使わず自分で考え対話すべきか」という節制の教育として位置づけています。プラトン『第七書簡』の「火打石のように対話で打ち合わせる」比喩が、即席の要約生成と鮮やかな対比をなしています。</li>
+<li><strong>親への責任転嫁を退け、年齢制限の法制化を明確に支持（第142項）</strong>: 注意経済（アテンション・エコノミー）に親だけで立ち向かうのは不可能だと現実的に認め、立法者による年齢制限とサービス提供者の説明責任を正面から支持した点は、各国のSNS年齢規制論議に直結する実践的メッセージです。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>ハンナ・アーレント『全体主義の起源』（134項・脚注[143]）</strong>: ユダヤ系ドイツ人の政治哲学者ハンナ・アーレント（1906–1975）の古典的名著から、ポスト真実・ディープフェイク時代の民主主義の脆弱性を言い当てた有名な一節が引用されています。</li>
+<li><strong>バチカン番記者への感謝の再引用（138項・脚注[146]）</strong>: 教皇フランシスコが2021年11月にロイター通信のフィリップ・プレラ氏とメキシコのテレビ局テレビサのヴァレンティーナ・アラズラキ氏へ勲章を授与した際、「教会内の過ちを報じ、絨毯の下に隠さないよう助けてくれた」と感謝した言葉をレオ14世が改めて引き、教会自身の情報公開責任を強調しています。</li>
+<li><strong>教皇レオ14世の2025年講話群（脚注[144][148][149]）</strong>: 就任4日後のメディア代表者への講話（2025年5月12日）や、2025年11月の「AI時代における子どもと思春期の若者の尊厳」会議での講話など、就任初年から一貫してメディア倫理と未成年者保護に注力してきた足跡が反映されています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_007.html" class="pager-btn">← SEC_007</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_009.html" class="pager-btn">SEC_009 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

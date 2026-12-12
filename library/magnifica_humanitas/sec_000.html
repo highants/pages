@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世の回勅『Magnifica Humanitas』序論（第1〜16項）の日本語全訳。AIやデジタル技術がもたらす「新しい事態」を前に、バベルの塔ではなくネヘミヤの道を選び、神との関係・限界の受容・補完性・福音的言語によって共通善と人間らしさを守るよう呼びかける。">
+  <title>【並列リーダー】序論 — 現代の「新しい事態（res novae）」と二つの聖書的イメージ | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_000</span>
+            <h1 class="header-title">
+              <span class="title-full">序論 — 現代の「新しい事態（res novae）」と二つの聖書的イメージ</span>
+              <span class="title-mobile">SEC_000 序論 — 現代の「新しい事態（res novae）」と二つの聖書的イメージ</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="#" class="pager-btn disabled" title="前のセクション">← 先頭</a>
+            <a href="sec_001.html" class="pager-btn" title="次のセクション">SEC_001 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">現代の「新しい事態（*res novae*）」</option>
+              <option value="h-02">二つの聖書的イメージ</option>
+              <option value="h-03">共通善のために築く</option>
+              <option value="h-04">人間であり続けること</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">現代の「新しい事態（*res novae*）」</option>
+              <option value="h-02">二つの聖書的イメージ</option>
+              <option value="h-03">共通善のために築く</option>
+              <option value="h-04">人間であり続けること</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_000)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_000)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_000)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_000</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 07:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">1</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 社会教説, 共通善</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世の回勅『Magnifica Humanitas』序論（第1〜16項）の日本語全訳。AIやデジタル技術がもたらす「新しい事態」を前に、バベルの塔ではなくネヘミヤの道を選び、神との関係・限界の受容・補完性・福音的言語によって共通善と人間らしさを守るよう呼びかける。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_000</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 07:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">1</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 人間の尊厳, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世の回勅『Magnifica Humanitas』序論（第1〜16項）の原文。AI時代の「新しい事態（res novae）」に直面する人類の選択を、バベルの塔とネヘミヤによるエルサレム城壁再建という二つの聖書的イメージで提示し、共通善と人間の尊厳の擁護を呼びかける。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_000</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 07:45:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">1</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 社会教説, バベルの塔</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』序論（第1〜16項）の読み解きガイド。『レールム・ノヴァルム』135周年の歴史的位置づけ、「バベル症候群」と「ネヘミヤの道」の対比構造、共通善を築く四つの柱、アウグスティヌス引用や2025年通常聖年との関連を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_000
+title: 【翻訳】序論 — 現代の「新しい事態（res novae）」と二つの聖書的イメージ
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 07:45:00&quot;
+description: 教皇レオ14世の回勅『Magnifica Humanitas』序論（第1〜16項）の日本語全訳。AIやデジタル技術がもたらす「新しい事態」を前に、バベルの塔ではなくネヘミヤの道を選び、神との関係・限界の受容・補完性・福音的言語によって共通善と人間らしさを守るよう呼びかける。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人工知能
+- 社会教説
+- 共通善
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 1
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_000</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Introduction — The res novae of our time &amp; Two biblical images</h1>
+<p class="para-block" data-section="p-1" id="orig-p-1"><span class="para-num">1.</span>Humanity, created by God in all its grandeur, is today facing a pivotal choice: either to construct a new Tower of Babel or to build the city in which God and humanity dwell together. Each generation inherits the task of shaping its own era, of guiding history to become a place where the dignity of every person is safeguarded, justice is promoted and fraternity is made possible. Yet every era also runs the risk of creating an inhumane and more unjust world. Whenever humanity is in danger of marring its true identity, we Christians lift our eyes to the Incarnate God, knowing that it is “only in the mystery of the Word made flesh that the mystery of humanity truly becomes clear.” <a class="fn-ref" href="#orig-note-1">[1]</a> In Jesus Christ, this humanity in its grandeur becomes the Way, the Truth and the Life, opening the path for each of us to grow toward fullness.</p>
+<p class="para-block" data-section="p-2" id="orig-p-2"><span class="para-num">2.</span>Founded on Christ, the living stone, we experience the powerful and mysterious action of the Holy Spirit, and we believe that every authentic human effort to cooperate with him for the good will be blessed by our heavenly Father, in whom we place our hope. For this reason, we can diligently contribute to every initiative that builds a more just world, and we can call others to collaborate in promoting the integral development of every human being. We wish to engage in dialogue with all men and women of our time, with whom we share in the events, questions and aspirations of humanity. <a class="fn-ref" href="#orig-note-2">[2]</a> Together with them, we seek to identify new paths for the common good and for promoting a dignified life for all. Indeed, openness to dialogue is an integral part of the Church’s vocation because, constituted in Christ as “a sacrament… of communion with God and of the unity of the entire human race,” <a class="fn-ref" href="#orig-note-3">[3]</a> she recognizes history as the place where the Gospel challenges and directs human experience.</p>
+<p class="para-block" data-section="p-3" id="orig-p-3"><span class="para-num">3.</span>In this spirit, Pope Leo XIII published his Encyclical <em>Rerum Novarum</em> in 1891, the 135th anniversary of which we celebrate with deep gratitude this year. With that document, my beloved predecessor gave impetus to the reflection on society, the economy and politics, which is now known as the “Social Doctrine of the Church.” When some objected that the Church should not waste energy on worldly matters, but instead focus on communicating the message of eternal life, Leo XIII responded with realism and wisdom, saying that the proclamation of the Gospel cannot overlook the concrete lives of people. <a class="fn-ref" href="#orig-note-4">[4]</a> Many decades have passed since then, and the Magisterium, pastors, theologians and faithful have continued to reflect on social issues in the light of the Gospel. Today, the Social Doctrine of the Church is a legacy of wisdom, where we find principles for thought, criteria for discernment and judgment, and concrete guidelines for action. Founded on Sacred Scripture and Tradition, and in engagement with the sciences, it helps us clearly interpret the challenges of the present and identify appropriate ways for living out a clear Christian witness, with joy and in service to the world. It is not an inert set of concepts, but a living corpus of truth that safeguards and interprets humanity’s vocation to a full and just life. I therefore wish to add my own voice to this living tradition, invoking the help of the Spirit of wisdom, who has dwelt in the world since its beginning (cf. Prov 8:22-31).</p>
+<h2 data-section="h-01" id="orig-h-01">The res novae of our time</h2>
+<p class="para-block" data-section="p-4" id="orig-p-4"><span class="para-num">4.</span>While Leo XIII spoke in his time of “new things” (<em>rerum novarum</em>), today we cannot limit ourselves simply to repeating his insightful teachings. Instead, we must ask God for the wisdom to interpret the great trends of our time, particularly technological advances. In recent years, it has become increasingly evident how rapidly and profoundly digitalization, artificial intelligence (AI) and robotics are transforming our world. Technology should not be considered, in itself, as a force antagonistic to humanity. On the contrary, it has formed part of our history since the beginning as “a profoundly human reality, linked to the autonomy and freedom of man.” <a class="fn-ref" href="#orig-note-5">[5]</a> Over the centuries, technological development has significantly improved the living conditions of humanity. At the same time, each phase of progress has also revealed the ambiguity of tools that can cause harm when not oriented toward the good. Today, however, we find ourselves facing a new situation. The power and prevalence of emerging technologies are interwoven into the fabric of daily life, shaping decision-making processes and deeply affecting the collective imagination: “Never has humanity had such power over itself.” <a class="fn-ref" href="#orig-note-6">[6]</a> New technologies open up a horizon extending in directions that are imaginable but not yet fully predictable. This complicates the assessment of their potential impact and the long-term effects they may have on both the dignity of individuals and the common good.</p>
+<p class="para-block" data-section="p-5" id="orig-p-5"><span class="para-num">5.</span>It now falls to us to face the challenges of our time with clarity of thought and responsibility. It is necessary to establish adequate regulatory tools capable of upholding justice and curbing the distorting effects of technological power. Nevertheless, the issue is not limited to regulation. As Pope Francis warned, we must realistically ask ourselves who holds this power today and how they use it: “It must also be recognized that nuclear energy, biotechnology, information technology, knowledge of our own DNA, and many other abilities which we have acquired… have given those with the knowledge, and especially the economic resources to use them, an impressive dominance over the whole of humanity and the entire world.” <a class="fn-ref" href="#orig-note-7">[7]</a> In the past, it was largely up to the State to guide and direct innovation. Today, however, the main drivers of development are private, often transnational, parties that are endowed with resources and the capacity to intervene that surpass those of many Governments. Technological power thus takes on an unprecedented, predominantly “private” aspect, which makes it even more challenging to discern, govern and direct such power toward the common good.</p>
+<p class="para-block" data-section="p-6" id="orig-p-6"><span class="para-num">6.</span>For this reason it is necessary to begin a shared discernment process for identifying the spiritual and cultural roots of ongoing transformations. If we focus only on contingencies, we risk letting the succession of emergencies dictate the direction of our path. We are living through a rapid phase of transition, a “change of era,” in which — while some are vying for the future of new technologies and others dedicate themselves to reflecting on the matter — most people are watching and waiting, observing from afar and merely hoping for the best. For this very reason, crucial questions impose themselves on our conscience and can no longer be avoided: Where are we going? Toward what goal do we wish to orient ourselves? What direction should we choose as a people and as a human community?</p>
+<h2 data-section="h-02" id="orig-h-02">Two biblical images</h2>
+<p class="para-block" data-section="p-7" id="orig-p-7"><span class="para-num">7.</span>In order to answer these questions and discern how to navigate responsibly the era of AI, I would like to bring to mind two scenes from the Bible: the construction of the Tower of Babel (cf. Gen 11:1-9) and the rebuilding of the walls of Jerusalem (cf. Neh 2–6). The story of Babel appears in the Book of Genesis, at the origins of humanity, immediately after the genealogies of Noah’s sons. After settling in a plain in the land of Shinar, the people decided to build a city and a tower “with its top in the heavens” (Gen 11:4). Fearing being scattered across the earth, they sought to guarantee stability and power for themselves, and above all to “make a name” for themselves. It was an impressive feat: a single language, a single technology, a single direction. However, the project concealed a profound danger. It was a project conceived without reference to God, supported by a uniformity that eliminated diversity and that chose homogenization over communion. When a city is built on pride and the claim to self-sufficiency, communication breaks down, languages are confused and people no longer understand each other. The result is not unity, but dispersion. Babel thus reveals the limits of any effort that, however grandiose, arises from self-affirmation, sacrifices human dignity for efficiency and aspires to reach heaven without God’s blessing.</p>
+<p class="para-block" data-section="p-8" id="orig-p-8"><span class="para-num">8.</span>The Book of Nehemiah, in turn, opens at a time of great vulnerability in the history of ancient Israel. After the Babylonian exile, a portion of the people returned to Jerusalem, but the city was still in ruins, the walls collapsed and the gates burned (cf. Neh 1–2). Nehemiah, a Jew in the service of the Persian King Artaxerxes, received news of the disastrous state of his ancestral city. Before taking action, he fasted, prayed and interceded for the people. He then asked the king for permission to return to Jerusalem and, upon arriving, examined the destroyed areas in silence. He did not impose solutions from above. He convened the families, assigned each of them a section of the wall to rebuild, listened to their concerns, coordinated their efforts and addressed any opposition. The narrative shows how the city is reborn, not through the initiative of one man, but through the shared responsibility of all: men, women, priests, artisans, heads of households and young people all play a part. It is an undertaking with God at the center, which rebuilds relationships before rebuilding with stones. Thus, ancient Jerusalem rediscovers a common language — not one of uniformity, but one of communion, namely the harmony that arises when all persons assume their own role and recognize that their strength comes from the Lord.</p>
+<p class="para-block" data-section="p-9" id="orig-p-9"><span class="para-num">9.</span>In light of these two images, the Holy Spirit challenges us today regarding our relationship with technology and the ongoing digital revolution. Scientific discoveries are talents entrusted to humanity so that they may bear fruit (cf. Mt 25:14-30). Technology has the power to heal, connect, educate and protect our common home; but it can also divide, exclude and generate new forms of injustice. In the abstract, technology in and of itself is not a solution to humanity’s problems, just as it is not inherently evil. In practice, however, technology is never neutral, because it takes on the characteristics of those who devise, finance, regulate and use it. Therefore, the primary choice is not between a “yes” or “no” to technology, but rather between constructing Babel or rebuilding Jerusalem; between a power that claims to dominate the heavens and a people who work together in the presence of God to rebuild the walls of fraternal coexistence.</p>
+<p class="para-block" data-section="p-10" id="orig-p-10"><span class="para-num">10.</span>We must, then, avoid the “Babel syndrome,” namely the idolatry of profit that sacrifices the weak, a uniformity that neutralizes differences, and the pretense that a single language — even a digital one — can translate everything, including the mystery of the person, into data and performance. The risk of dehumanization — of building a future that excludes God and reduces the other to a means — is an ancient and ever-new temptation that today takes on a technical guise. Instead, let us choose the “way of Nehemiah,” which highlights the importance of working together to make the City of God a safe place for returning exiles. Rebuilding today means recognizing that, precisely from the plurality of voices and visions which, even though they sometimes remind us of the confusion caused by the diversity of spoken languages, a bright possibility emerges. Indeed, this is the possibility of building together, of transforming diversity into a resource and of making listening and dialogue the common ground upon which to cultivate justice and fraternity. Within this shared task, Christians discover their unique role of guiding actions toward God so that, in his light, pluralism does not dissipate into disorder, but instead, through the practice of synodality, it becomes the space in which humanity rediscovers its solid foundations and its final end. In the Book of Revelation, John sees the New Jerusalem “coming down out of heaven from God” (Rev 21:2) as a gift for all humanity. And this vision of grace is an invitation for us Christians to work together in order to foster a peaceful, just and dignified life in community within today’s “cities.”</p>
+<h2 data-section="h-03" id="orig-h-03">Building for the common good</h2>
+<p class="para-block" data-section="p-11" id="orig-p-11"><span class="para-num">11.</span>Building a city founded on the common good implies, first and foremost, building on a firm relationship with God. It means recognizing that the truth of his love calls us to life “in all its fullness” (Jn 10:10) and communion with him. Like Saint Augustine, we too can say, “You have made us for yourself, O Lord, and our heart is restless until it rests in you.” <a class="fn-ref" href="#orig-note-8">[8]</a> Indeed, God has inscribed in our hearts a desire for happiness that embraces all the dimensions of life. The Church, in dialogue with the men and women of our time, recognizes the urgent need to safeguard and guide this aspiration toward its deepest truth.</p>
+<p class="para-block" data-section="p-12" id="orig-p-12"><span class="para-num">12.</span>Secondly, building for the common good means accepting the limits and weakness of humanity without considering them an error to be corrected. Today, the human desire for fullness of life is at risk of being misled by deceitful goals, such as the prospect of a technology that promises to free us from all weakness, and models of wellbeing that leave behind entire populations. All too often, we place our hope in unlimited “upgrades,” in forms of progress that exacerbate inequalities, and in immediate solutions incapable of healing people’s wounds. As a result, while some pursue the illusion of unlimited self-assertion, many are deprived of basic necessities. The Church reminds us, with a firm yet humble voice, that true fulfilment is not achieved by eliminating weakness but through harmonious growth. It is found where freedom and responsibility are intertwined with mutual care and true solidarity, and where progress is measured by the dignity of each person and the good of all peoples.</p>
+<p class="para-block" data-section="p-13" id="orig-p-13"><span class="para-num">13.</span>Thirdly, building a world in which everyone can flourish requires shared responsibility and courage. No one can single-handedly bear the weight of the challenges the world is facing, just as no one is so weak that they cannot play their part, for “power is made perfect in weakness” (2 Cor 12:9). All are given their own section of the wall: scientists and researchers, entrepreneurs and workers, educators and legislators, civil society, popular movements and faith communities. This is the logic of subsidiarity, which values the cooperation between generations, peoples, disciplines and cultures as the best way for fostering stability, prosperity and peace. We should not be intimidated by tensions or differences because they can become creative forces when guided by shared responsibility.</p>
+<p class="para-block" data-section="p-14" id="orig-p-14"><span class="para-num">14.</span>Finally, building for the common good requires an evangelical language. We must avoid humiliating or antagonistic words, opting rather for a clarity that sheds light and a frankness that unlocks new possibilities. We cannot condone naïve enthusiasms, nor fuel unfounded fears. Instead, let us establish standards for discernment — the dignity of the human person, the universal destination of goods, the preferential option for the poor, care for our common home and peace — and let us translate these standards into practices such as responsible planning, the assessment of human and social impact, the inclusion of the most vulnerable, the promotion of digital literacy and guiding research and industry toward justice and peace.</p>
+<h2 data-section="h-04" id="orig-h-04">Remaining human</h2>
+<p class="para-block" data-section="p-15" id="orig-p-15"><span class="para-num">15.</span>In the recent Ordinary Jubilee Year of 2025, we walked as pilgrims of hope and were blessed with many graces. Strengthened by these gifts, we can move forward with confidence to face the arduous tasks and demanding challenges that lie ahead. In the era of artificial intelligence, when human dignity is threatened by new forms of dehumanization, ours is the pressing duty to remain profoundly human. We must lovingly safeguard the grandeur of humanity bestowed upon us and revealed in its fullness in Christ, the splendor of which no machine can ever replace. True progress always stems from a heart open to others, an intelligence willing to listen and a will that seeks what unites rather than what separates.</p>
+<p class="para-block" data-section="p-16" id="orig-p-16"><span class="para-num">16.</span>I address this heartfelt appeal to all the Catholic faithful, to all Christians and to all men and women of goodwill. Let us not be afraid to get our hands dirty on the “construction site” of our time. Like Nehemiah, let us pray, plan wisely and work perseveringly, placing God at the forefront of our actions and the human person at the center of our choices. Thus, the “rejected stones” — the poor, the sick, the migrants and the least among us — will become the cornerstone, and a solid, welcoming common home will emerge on the earth, where love and faithfulness will finally meet, and righteousness and peace will embrace (cf. Ps 85:10). This is the blessing we implore from God; and the task that stands before us is that of being builders of communion, rather than architects of Babel. We are to be servants of the coming Kingdom, instead of lords of towers destined for ruin. With the heart of a shepherd and a father, I ask everyone to abandon the construction of yet another Tower of Babel and to join forces in building up the common good, so that humanity will never lose its beauty, and the world once again will come to recognize the human heart as the place where God desires to dwell.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-1"><strong>[1]</strong> Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 22: AAS 58 (1966), 1042.</li>
+<li id="orig-note-2"><strong>[2]</strong> Cf. ibid., 11: AAS 58 (1966), 1033-1034.</li>
+<li id="orig-note-3"><strong>[3]</strong> Second Vatican Ecumenical Council, Dogmatic Constitution <em>Lumen Gentium</em>, 1: AAS 57 (1965), 5.</li>
+<li id="orig-note-4"><strong>[4]</strong> Cf. Leo XIII, Encyclical Letter <em>Rerum Novarum</em> (15 May 1891), 22: ASS 23 (1890-1891), 653.</li>
+<li id="orig-note-5"><strong>[5]</strong> Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 69: AAS 101 (2009), 702.</li>
+<li id="orig-note-6"><strong>[6]</strong> Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 104: AAS 107 (2015), 888.</li>
+<li id="orig-note-7"><strong>[7]</strong> Ibid.</li>
+<li id="orig-note-8"><strong>[8]</strong> Saint Augustine, <em>Confessions</em>, I, 1, 1: CCSL 27, Turnhout 1981, 1.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="#" class="pager-btn disabled">← 先頭</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_001.html" class="pager-btn">SEC_001 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_000</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】序論 — 現代の「新しい事態（<em>res novae</em>）」と二つの聖書的イメージ</h1>
+<p class="para-block" data-section="p-1" id="trans-p-1"><span class="para-num">1.</span>神によってそのあらゆる偉大さのうちに創造された人類は、今日、決定的な選択に直面しています。すなわち、新たなバベルの塔を築くのか、それとも神と人間とが共に住まう都を築くのか、という選択です。いつの世代も、自らの時代を形づくり、すべての人の尊厳が守られ、正義が促進され、友愛が可能となる場へと歴史を導く務めを受け継いでいます。しかし同時に、いつの時代も、非人間的でいっそう不正な世界を生み出してしまう危険を孕んでいます。人類がその真のアイデンティティを損なう危機にさらされるとき、わたしたちキリスト者は、人となられた神へと目を上げます。なぜなら、「肉となられたみことばの神秘においてのみ、人間の神秘が真に明らかになる」<a class="fn-ref" href="#trans-note-1">[1]</a> ことを知っているからです。イエス・キリストにおいて、この偉大な人間性は「道であり、真理であり、命」となり、わたしたち一人ひとりが充満へと成長していく道を開いてくださるのです。</p>
+<p class="para-block" data-section="p-2" id="trans-p-2"><span class="para-num">2.</span>生きた石であるキリストの上に築かれたわたしたちは、聖霊の力強く神秘的な働きを経験し、善のために聖霊と協力するすべての誠実な人間の営みが、わたしたちの希望の拠り所である天の父によって祝福されると信じています。だからこそ、わたしたちはより公正な世界を築くあらゆる取り組みに熱心に貢献することができ、またすべての人間の総合的な人間開発を促進するために協力するよう他の人々にも呼びかけることができるのです。わたしたちは、人類の出来事や問い、願いを分かち合う現代のすべての男女と対話することを望んでいます <a class="fn-ref" href="#trans-note-2">[2]</a>。彼らと共に、共通善のための新たな道と、すべての人に尊厳ある生活を保障する道を見いだそうと努めています。実際、対話への開かれた姿勢は教会の召命の本質的な一部です。というのも、教会はキリストにおいて「神との親密な交わりと全人類の一致のしるし、また道具（秘跡）」<a class="fn-ref" href="#trans-note-3">[3]</a> として立てられており、福音が人間の経験に問いかけ、それを導く場として歴史を認めているからです。</p>
+<p class="para-block" data-section="p-3" id="trans-p-3"><span class="para-num">3.</span>この精神において、教皇レオ13世は1891年に回勅『レールム・ノヴァルム』を発布されました。本年、わたしたちはその135周年を深い感謝のうちに記念しています。この文書によって、わたしの敬愛する先任者は、今日「<strong>教会の社会教説</strong>」として知られる、社会・経済・政治に関する省察に大きな推進力を与えました。教会は世俗の事柄に労力を費やすべきではなく、永遠のいのちのメッセージを伝えることに専念すべきだという異論が一部から上がったとき、レオ13世は現実的な眼差しと英知をもって、福音の告知は人々の具体的な生活を見過ごすことはできないと応じられました <a class="fn-ref" href="#trans-note-4">[4]</a>。それから幾十年もの歳月が流れ、教導権（マギステリウム）、司牧者、神学者、そして信徒たちは、福音の光のもとで社会問題について省察し続けてきました。今日、教会の社会教説は英知の遺産となっており、そこにわたしたちは思考の原理、識別と判断の基準、そして行動のための具体的な指針を見いだします。聖書と聖伝に根ざし、諸科学との対話のうちに培われたこの教説は、現代の課題を明確に読み解き、喜びと世界への奉仕のうちに確かなキリスト教的証しを生きるための適切な道を見いだす助けとなります。それは硬直した概念の寄せ集めではなく、充実した公正な生へと招かれた人類の召命を守り、解釈する「生きた真理の体系」なのです。それゆえわたしは、世の初めから世界のうちに住まわれる知恵の霊の助けを願いつつ（箴言8・22-31参照）、この生きた伝統にわたしの声を加えたいと思います。</p>
+<h2 data-section="h-01" id="trans-h-01">現代の「新しい事態（<em>res novae</em>）」</h2>
+<p class="para-block" data-section="p-4" id="trans-p-4"><span class="para-num">4.</span>レオ13世がその時代に「新しい事態（<em>rerum novarum</em>）」について語られたからといって、今日わたしたちは、その洞察に満ちた教えをただ繰り返すだけにとどまることはできません。むしろ、現代の大きな潮流、とりわけ技術の進歩を読み解くための知恵を神に願い求めなければなりません。近年、デジタル化、人工知能（AI）、ロボティクスがいかに急速かつ深くわたしたちの世界を変容させているかは、ますます明らかになっています。技術はそれ自体として、人間性に敵対する力と見なされるべきではありません。それどころか、技術は初めから「人間の自律と自由に結びついた、深く人間的な現実」<a class="fn-ref" href="#trans-note-5">[5]</a> として、わたしたちの歴史の一部をなしてきました。幾世紀にもわたり、技術の発展は人類の生活条件を著しく改善してきました。しかし同時に、進歩の各段階は、善へと方向づけられないときに害をもたらしうる道具のアンビバレンス（両義性）をも明らかにしてきました。ところが今日、わたしたちはかつてない新たな状況に直面しています。新興技術の力とその浸透は日常生活の織り目に深く組み込まれ、意思決定のプロセスを形づくり、集合的想像力に深い影響を及ぼしています。「人類が自らに対してこれほどの力を手にしたことは、かつてありませんでした」<a class="fn-ref" href="#trans-note-6">[6]</a>。新しい技術は、想像することはできてもまだ完全には予測できない方向へと地平を押し広げています。このことが、個人の尊厳と共通善の双方に及ぼす潜在的な影響や長期的帰結を見極めることを、いっそう困難にしているのです。</p>
+<p class="para-block" data-section="p-5" id="trans-p-5"><span class="para-num">5.</span>今や、思考の明晰さと責任をもって現代の課題に向き合うことが、わたしたちに求められています。正義を擁護し、技術権力の歪んだ影響を抑止しうる適切な規制手段を整備することが不可欠です。しかし、問題は規制だけにとどまりません。教皇フランシスコが警告されたように、今日この権力を誰が握り、どのように行使しているのかを、わたしたちは現実的に問い直さなければなりません。「原子力、バイオテクノロジー、情報技術、自らのDNAに関する知識、そしてわたしたちが獲得した他の多くの能力が……それらを用いる知識、とりわけ経済的資源をもつ人々に、全人類と全世界に対する圧倒的な支配力を与えてきたことも認めなければなりません」<a class="fn-ref" href="#trans-note-7">[7]</a>。かつては、イノベーションを導き方向づける役割は主として国家に委ねられていました。しかし今日、開発の主な担い手となっているのは、多くの政府を凌ぐ資源と介入能力を備えた民間の、しかも多くの場合、国境を越えた主体です。こうして技術権力は、前例のないほど優れて「私的（プライベート）」な性格を帯びるようになり、その力を識別し、統治し、共通善へと方向づけることを、なおさら困難にしているのです。</p>
+<p class="para-block" data-section="p-6" id="trans-p-6"><span class="para-num">6.</span>だからこそ、進行中の変革の霊的・文化的根源を見極めるための、共有された識別のプロセスを始める必要があります。目先の出来事ばかりに気を取られていては、次々と起こる緊急事態の連鎖に、わたしたちの歩む方向を委ねてしまう危険があります。わたしたちは急速な移行期、すなわち「時代の変化」を生きています。そこでは、一部の人々が新技術の未来をめぐって覇権を争い、また別の人々がこの問題の省察に専念している一方で、大多数の人々は遠くから眺め、ただ良い結果になることを願いながら待ち続けているにすぎません。だからこそ、もはや避けて通ることのできない決定的な問いが、わたしたちの良心に迫っています。わたしたちはどこへ向かっているのか。どのような目標に向かって自らを方向づけたいのか。一つの民として、また人類共同体として、どのような進路を選ぶべきなのか。</p>
+<h2 data-section="h-02" id="trans-h-02">二つの聖書的イメージ</h2>
+<p class="para-block" data-section="p-7" id="trans-p-7"><span class="para-num">7.</span>これらの問いに答え、AIの時代を責任をもって歩むすべを識別するために、わたしは聖書から二つの情景を思い起こしたいと思います。すなわち、<strong>バベルの塔の建設</strong>（創世記11・1-9参照）と、<strong>エルサレムの城壁の再建</strong>（ネヘミヤ記2-6参照）です。バベルの物語は創世記の人類の起源の部分、ノアの息子たちの系図の直後に現れます。シンアルの地の平野に定住した人々は、「頂が天に届く」町と塔を建てようと決意しました（創世記11・4）。全地に散らされることを恐れた彼らは、自らの安定と力を確保し、何よりも自分たちの「名を上げ」ようとしたのです。それは壮大な事業でした。一つの言語、一つの技術、一つの方向。しかしその計画には、深い危険が潜んでいました。それは神への参照を欠いたまま構想された計画であり、多様性を排除し、交わりよりも画一化を選んだ一様性によって支えられていたのです。傲慢と自己充足の主張の上に町が築かれるとき、コミュニケーションは破綻し、言語は混乱し、人々はもはや互いを理解できなくなります。その結果は一致ではなく、離散です。このようにバベルは、どれほど壮大に見えようとも、自己主張から生じ、効率のために人間の尊厳を犠牲にし、神の祝福なしに天へ達しようとするあらゆる企ての限界を明らかにしています。</p>
+<p class="para-block" data-section="p-8" id="trans-p-8"><span class="para-num">8.</span>一方、ネヘミヤ記は、古代イスラエルの歴史においてきわめて脆弱な時期に幕を開けます。バビロン捕囚の後、民の一部はエルサレムに帰還しましたが、都は依然として廃墟のままであり、城壁は崩れ、門は焼き払われていました（ネヘミヤ記1-2参照）。ペルシア王アルタクセルクセスに仕えていたユダヤ人ネヘミヤは、先祖の都の惨状を耳にしました。行動を起こす前に、彼は断食し、祈り、民のために執り成しました。その後、エルサレムへ戻る許可を王に願い出、到着すると、破壊された場所を沈黙のうちに視察しました。彼は上から解決策を押しつけることはしませんでした。彼は諸家族を集め、それぞれの家族に再建すべき城壁の持ち場を割り当て、彼らの懸念に耳を傾け、努力を調整し、あらゆる反対に対処したのです。この物語は、都がただ一人の指導力によってではなく、すべての人々の共同責任によって再生する姿を示しています。男も女も、祭司も職人も、家長も若者も、すべての人がそれぞれの役割を担うのです。それは神を中心においた事業であり、石を積み上げる前にまず人間関係を再建する営みです。こうして古代のエルサレムは、共通の言語を取り戻します。それは画一性の言語ではなく、<strong>交わりの言語</strong>、すなわちすべての人が自らの役割を引き受け、自分たちの力が主から来ることを認めるときに生まれる調和なのです。</p>
+<p class="para-block" data-section="p-9" id="trans-p-9"><span class="para-num">9.</span>これら二つのイメージに照らして、聖霊は今日、技術および進行中のデジタル革命とわたしたちとの関係について、わたしたちに問いかけています。科学的発見は、実を結ぶようにと人類に委ねられたタラントン（賜物）です（マタイ25・14-30参照）。技術には、癒やし、結びつけ、教育し、わたしたちの共通の家を守る力があります。しかし同時に、分断し、排除し、新たな形態の不正義を生み出す力もあります。抽象的に言えば、技術それ自体は人類の問題の解決策ではなく、かといって本質的に悪でもありません。しかし実際には、技術はけっして中立ではありません。なぜなら、それを考案し、資金を提供し、規制し、使用する人々の性格を帯びるからです。したがって、根本的な選択は技術に対する「イエス」か「ノー」かではなく、むしろ<strong>バベルを築くのか、それともエルサレムを再建するのか</strong>という選択であり、天を支配しようと主張する権力か、それとも神の御前で共に働き、友愛に満ちた共生の城壁を築き直す民か、という選択なのです。</p>
+<p class="para-block" data-section="p-10" id="trans-p-10"><span class="para-num">10.</span>ですからわたしたちは、「<strong>バベル症候群</strong>」を避けなければなりません。それは、弱者を犠牲にする利益至上主義の偶像崇拝であり、差異を無力化する画一性であり、デジタル言語を含む単一の言語が、人格の神秘に至るまですべてをデータとパフォーマンスへと翻訳できるという思い上がりです。神を排除し、他者を手段へと貶める未来を築くという非人間化の危険は、古くして常に新しい誘惑であり、今日それは技術という装いをまとって現れています。それに代えて、帰還する離散の民のために神の都を安全な場所とすべく、共に働くことの大切さを示す「<strong>ネヘミヤの道</strong>」を選びましょう。今日において再建するとは、ときに話し言葉の多様性がもたらす混乱を思い起こさせるような声とビジョンの複数性からこそ、明るい可能性が立ち現れると認めることです。それこそ、共に築く可能性、多様性を資源へと変える可能性、そして傾聴と対話を、正義と友愛を育む共通の土台とする可能性にほかなりません。この共有された務めのなかで、キリスト者は、すべての行動を神へと方向づけるという独自の役割を見いだします。神の光のうちにおいて、多元性が無秩序へと散逸することなく、むしろシノダリティ（共に歩む教会）の実践を通して、人類がその確かな土台と究極の目的を再発見する場となるためです。ヨハネの黙示録において、ヨハネは新しいエルサレムが「神のもとから天から下って来る」（黙示録21・2）のを、全人類への賜物として見ました。そしてこの恵みのビジョンは、今日の「都市」のなかで平和で公正かつ尊厳ある共同生活を育むために共に働くよう、わたしたちキリスト者へと向けられた招きなのです。</p>
+<h2 data-section="h-03" id="trans-h-03">共通善のために築く</h2>
+<p class="para-block" data-section="p-11" id="trans-p-11"><span class="para-num">11.</span>共通善の上に築かれた都を建設することは、何よりもまず、神との揺るぎない関係の上に築くことを意味します。それは、神の愛の真理が、わたしたちを「豊かに（その充満において）」生きるいのち（ヨハネ10・10）と神との交わりへと招いていると認めることです。聖アウグスティヌスのように、わたしたちもまたこう言うことができます。「主よ、あなたはわたしたちをあなたに向けてお造りになりました。ですから、わたしたちの心はあなたのうちに憩うまで安らぐことがないのです」<a class="fn-ref" href="#trans-note-8">[8]</a>。実際、神はわたしたちの心に、生のあらゆる次元を包み込む幸福への渇望を刻み込まれました。現代の男女と対話する教会は、この憧れを守り、その最も深い真理へと導く差し迫った必要性を認識しています。</p>
+<p class="para-block" data-section="p-12" id="trans-p-12"><span class="para-num">12.</span>第二に、共通善のために築くとは、人間の限界と弱さを、修正されるべき誤り（エラー）と見なすことなく受け入れることを意味します。今日、充実した生を求める人間の願いは、あらゆる弱さからわたしたちを解放すると約束する技術の展望や、人々の集団全体を置き去りにする幸福モデルといった、欺瞞的な目標によって誤った方向へ導かれる危険にさらされています。わたしたちはあまりにもしばしば、際限のない「アップグレード」や、不平等を拡大させる進歩のかたち、人々の傷を癒やすことのできない即席の解決策に希望を託してしまいます。その結果、一部の人々が際限のない自己主張という幻想を追い求める一方で、多くの人々が生活の基本的必需品さえ奪われているのです。教会は、確固たる、しかし謙虚な声をもってわたしたちに思い起こさせます。真の充実は、弱さを排除することによってではなく、調和のとれた成長によって達成されるのだ、と。それは、自由と責任とが相互のケアと真の連帯とに織り合わされ、進歩が一人ひとりの尊厳とすべての民の善によって測られるところに見いだされるのです。</p>
+<p class="para-block" data-section="p-13" id="trans-p-13"><span class="para-num">13.</span>第三に、すべての人が花開くことのできる世界を築くには、共同責任と勇気が必要です。世界が直面する課題の重荷を一人で担い切れる者は誰もおらず、同時に、自分の役割を果たせないほど弱い者も誰もいません。なぜなら、「力は弱さの中でこそ十分に発揮される」（二コリント12・9）からです。すべての人に、城壁のそれぞれの持ち場が委ねられています。科学者と研究者、起業家と労働者、教育者と立法者、市民社会、民衆運動、そして信仰共同体です。これこそ<strong>補完性（の原理）</strong>の論理であり、世代、民族、学問分野、文化のあいだの協力を、安定・繁栄・平和を育む最善の道として重んじるものです。わたしたちは緊張や差異に怯えるべきではありません。それらは共同責任によって導かれるとき、創造的な力へと変わりうるからです。</p>
+<p class="para-block" data-section="p-14" id="trans-p-14"><span class="para-num">14.</span>最後に、共通善のために築くには、福音的な言語が求められます。わたしたちは、他者を辱めたり敵対心を煽ったりする言葉を避け、むしろ光を投げかける明晰さと、新たな可能性を切り開く率直さを選ばなければなりません。無邪気な熱狂を容認することも、根拠のない恐怖を煽ることもできません。そうではなく、識別のための基準――すなわち、人間の尊厳、財の普遍的用途、貧しい人々への優先的選択、わたしたちの共通の家への配慮、そして平和――を確立し、それらを責任ある計画立案、人間的・社会的影響の評価、最も脆弱な人々の包摂、デジタル・リテラシーの推進、そして研究と産業を正義と平和へと導く実践へと具体化していきましょう。</p>
+<h2 data-section="h-04" id="trans-h-04">人間であり続けること</h2>
+<p class="para-block" data-section="p-15" id="trans-p-15"><span class="para-num">15.</span>先の2025年通常聖年において、わたしたちは「希望の巡礼者」として歩み、豊かな恵みによって祝福されました。これらの賜物に力づけられて、わたしたちは目の前に横たわる困難な務めと厳しい課題に、確信をもって立ち向かうことができます。人工知能の時代にあって、新たな形態の非人間化によって人間の尊厳が脅かされている今、わたしたちに課せられた喫緊の務めは、<strong>深く人間であり続けること</strong>です。わたしたちは、自らに授けられ、キリストにおいてその充満のうちに啓示された人間性の偉大さを愛をもって守り抜かなければなりません。その輝きは、いかなる機械もけっして代替することのできないものです。真の進歩は常に、他者に開かれた心、耳を傾けようとする知性、そして分断するものではなく一致させるものを求める意志から生まれるのです。</p>
+<p class="para-block" data-section="p-16" id="trans-p-16"><span class="para-num">16.</span>わたしは、すべてのカトリック信者、すべてのキリスト者、そしてすべての善意の男女に、この心からの訴えを届けます。わたしたちの時代の「建設現場」で手を汚すことを恐れないようにしましょう。ネヘミヤのように、祈り、賢明に計画し、忍耐強く働き、神をわたしたちの行動の先頭に、人間をわたしたちの選択の中心に据えましょう。そうすれば、「捨てられた石」――貧しい人々、病める人々、移住者、そしてわたしたちのなかで最も小さな人々――が隅の親石となり、地上に堅固で温かく人々を迎え入れる共通の家が立ち現れるでしょう。そこでは、愛と真実とがついに出会い、正義と平和とが口づけを交わすのです（詩編85・10参照）。これこそ、わたしたちが神に願い求める祝福です。そしてわたしたちの前に置かれた務めとは、バベルの設計者ではなく、交わりの建設者となることです。滅びゆく塔の支配者ではなく、来たるべき御国の僕となることです。牧者として、また父としての心をもって、わたしはすべての人に呼びかけます。また新たなバベルの塔を築くのをやめ、共通善を築き上げるために力を合わせましょう。人類が決してその美しさを失うことなく、世界が再び、人間の心こそ神が住まうことを望まれる場所であると認識できるようになるために。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-1"><strong>[1]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』22: AAS 58 (1966), 1042.</li>
+<li id="trans-note-2"><strong>[2]</strong> 同上、11参照: AAS 58 (1966), 1033-1034.</li>
+<li id="trans-note-3"><strong>[3]</strong> 第2バチカン公会議、教会憲章『ルーメン・ゲンティウム（<em>Lumen Gentium</em>）』1: AAS 57 (1965), 5.</li>
+<li id="trans-note-4"><strong>[4]</strong> レオ13世、回勅『レールム・ノヴァルム（<em>Rerum Novarum</em>）』（1891年5月15日）22参照: ASS 23 (1890-1891), 653.</li>
+<li id="trans-note-5"><strong>[5]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）69: AAS 101 (2009), 702.</li>
+<li id="trans-note-6"><strong>[6]</strong> フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）104: AAS 107 (2015), 888.</li>
+<li id="trans-note-7"><strong>[7]</strong> 同上。</li>
+<li id="trans-note-8"><strong>[8]</strong> 聖アウグスティヌス、『告白（<em>Confessions</em>）』I, 1, 1: CCSL 27, Turnhout 1981, 1.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="#" class="pager-btn disabled">← 先頭</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_001.html" class="pager-btn">SEC_001 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_000</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】序論 — 現代の「新しい事態（<em>res novae</em>）」と二つの聖書的イメージ</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第1〜16項）は、教皇レオ14世が2026年5月15日に発布した回勅『Magnifica Humanitas（偉大なる人間性）』の<strong>序論</strong>であり、全245項に及ぶ本文全体の問題意識・象徴的枠組み・実践的基準を凝縮して提示する導入部です。</p>
+<p>構成は以下の5つのパートから成り立っています。</p>
+<ol>
+<li><strong>冒頭の宣言と伝統への接続（1〜3項）</strong>: 人類の尊厳をキリストの受肉（『現代世界憲章』22）に基礎づけ、レオ13世『レールム・ノヴァルム』（1891年）135周年の節目に、教会の社会教説という「生きた真理の体系」へ自らの声を重ねることを宣言する。</li>
+<li><strong>現代の「新しい事態（<em>res novae</em>）」（4〜6項）</strong>: デジタル化・AI・ロボティクスの急速な進展を分析。技術そのものを否定せず、むしろ<strong>国家を凌ぐ私的・越境的な技術権力の集中</strong>という構造変化を指摘し、単なる規制を超えた「霊的・文化的根源の識別」を求める。</li>
+<li><strong>二つの聖書的イメージ（7〜10項）</strong>: 本回勅の中核メタファーとして「<strong>バベルの塔</strong>（創世記11章）」と「<strong>ネヘミヤによるエルサレム城壁再建</strong>（ネヘミヤ記2〜6章）」を対比し、技術への賛否ではなく「どちらの都市を築くか」という倫理的・霊的選択を迫る。</li>
+<li><strong>共通善のために築く四つの柱（11〜14項）</strong>: 共通善に根ざした社会建設の条件として、（1）神との関係、（2）人間の限界と弱さの受容、（3）共同責任と補完性、（4）福音的な言語と識別基準を列挙する。</li>
+<li><strong>人間であり続けること（15〜16項）</strong>: 2025年通常聖年（「希望の巡礼者」）の恵みを受け継ぎ、AI時代に「<strong>深く人間であり続けること</strong>」を全人類へ呼びかける結び。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>『レールム・ノヴァルム（<em>Rerum Novarum</em>）』と「新しい事態（<em>res novae</em>）」</h3>
+<p>1891年5月15日に教皇レオ13世が発布した『レールム・ノヴァルム』（ラテン語で「新しい事態」の意）は、産業革命がもたらした労働問題・資本主義・社会主義の対立に応答し、現代の「<strong>教会の社会教説</strong>」の礎を築いた歴史的回勅です。レオ14世は発布日からちょうど135年目の同日に本回勅を出し、19世紀の産業革命に相当する現代の「新しい事態」として<strong>AI・デジタル化・ロボティクス</strong>を位置づけています。</p>
+<h3>技術の非中立性と「私的（プライベート）」な技術権力</h3>
+<p>第4〜5項では、技術観についてきわめて繊細なバランスが示されます。
+- <strong>抽象的には</strong>: 技術はそれ自体で悪でも救済でもない（人間の自由と自律の表れ）。
+- <strong>現実には</strong>: 技術は<strong>けっして中立ではない</strong>。誰が設計し、資金を出し、規制し、使うかの性格を帯びる。
+- <strong>現代の特異性</strong>: かつてイノベーションを主導した国家に代わり、現在は政府を凌ぐ資源と介入能力をもつ<strong>民間・越境主体（巨大テック企業等）</strong>が技術権力を握っている点が、統治と共通善への方向づけを一段と難しくしていると診断します。</p>
+<h3>「バベル症候群」vs「ネヘミヤの道」</h3>
+<p>本回勅の象徴的な対比軸です。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>観点</th>
+<th>バベルの塔（バベル症候群）</th>
+<th>エルサレム城壁再建（ネヘミヤの道）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>聖書箇所</td>
+<td>創世記11・1-9</td>
+<td>ネヘミヤ記2〜6</td>
+</tr>
+<tr>
+<td>動機・中心</td>
+<td>自己充足・傲慢・神の排除（「名を上げる」）</td>
+<td>祈り・断食・神を中心においた奉仕</td>
+</tr>
+<tr>
+<td>社会原理</td>
+<td>画一性・効率至上・利益の偶像化</td>
+<td>多様性の受容・共同責任・補完性・シノダリティ</td>
+</tr>
+<tr>
+<td>技術・言語観</td>
+<td>単一のデジタル言語ですべてをデータと成果へ還元</td>
+<td>傾聴と対話から生まれる「交わりの言語」</td>
+</tr>
+<tr>
+<td>帰結</td>
+<td>言葉の混乱・分断・離散・非人間化</td>
+<td>関係の修復・弱者（捨てられた石）の包摂・共通の家</td>
+</tr>
+</tbody>
+</table></div>
+<h3>共通善を築く四つの柱（第11〜14項）</h3>
+<ol>
+<li><strong>神との揺るぎない関係</strong>: 人間の幸福への渇望は神への愛のうちに満たされる（聖アウグスティヌス『告白』の引用）。</li>
+<li><strong>人間の限界と弱さの受容</strong>: 弱さを「修正すべきバグ（エラー）」と見なし、際限のない「アップグレード」を追求するトランスヒューマニズム的発想への批判。</li>
+<li><strong>共同責任と補完性（サブシディアリティ）</strong>: 科学者・起業家・労働者・教育者・立法者・市民社会・信仰共同体それぞれが「城壁の持ち場」を担う。</li>
+<li><strong>福音的言語と識別基準</strong>: 煽動や無邪気な楽観・根拠なき恐怖を避け、人間の尊厳・財の普遍的用途・貧しい人々への優先的選択・共通の家への配慮・平和を基準として、影響評価やデジタル・リテラシーなどの具体策へ落とし込む。</li>
+</ol>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart LR
+    A[&quot;現代の新しい事態: AI・デジタル化・越境的私的権力&quot;] --&gt; B{&quot;人類の根本的選択&quot;}
+    B --&gt; C[&quot;バベル症候群: 傲慢・画一化・データ還元・弱者排除&quot;]
+    B --&gt; D[&quot;ネヘミヤの道: 祈り・多様性・補完性・シノダリティ&quot;]
+    C --&gt; E[&quot;コミュニケーション破綻と非人間化&quot;]
+    D --&gt; F[&quot;共通善の四本柱: 神との関係・弱さの受容・共同責任・福音的言語&quot;]
+    F --&gt; G[&quot;深く人間であり続ける社会（共通の家）&quot;]
+</div></div>
+<ul>
+<li><strong>「技術賛成 vs 技術反対」の二項対立を退けている点に注目</strong>: 第9項が明言する通り、教皇の立場は反テクノロジーではありません。問われているのは「誰のために、どの秩序のもとで技術を使うか」という目的論と権力構造です。</li>
+<li><strong>「弱さをエラーと見なさない」という人間観（第12項）</strong>: シリコンバレー的な「人間の最適化・無限のアップグレード」思想に対する最も鋭い神学的カウンターであり、後半（第3章・第4章）で展開されるトランスヒューマニズム批判や労働・教育論の伏線になっています。</li>
+<li><strong>AI検索・参照時のアンカー</strong>: 本セクションは回勅全体の目次的役割を果たしているため、後続章で登場する「補完性」「シノダリティ」「私的技術権力」「共通の家」などの概念を解釈する際の基準点として参照できます。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>教皇名「レオ14世」と発布日「5月15日」の象徴性</strong>: 教皇レオ14世（ロバート・フランシス・プレヴォスト枢機卿、2025年選出）が「レオ」の名を選んだこと自体、社会教説の父レオ13世の継承を強く意識した選択とされています。本回勅の発布日2026年5月15日は、1891年5月15日の『レールム・ノヴァルム』からちょうど135年目の記念日にあたります。</li>
+<li><strong>聖アウグスティヌス『告白』の引用（第11項・脚注[8]）</strong>: レオ14世は聖アウグスティヌス修道会（アウグスチノ会）出身であり、序論の要所で『告白』冒頭の有名な一節（「主よ、あなたはわたしたちをあなたに向けてお造りになりました…」）を引用しています。このアウグスティヌス的モチーフは、第3章（SEC_007）の「二つの都と二つの愛（『神の国』）」へとさらに展開していきます。</li>
+<li><strong>2025年通常聖年との接続（第15項）</strong>: 前年に開催された2025年通常聖年（テーマ「希望の巡礼者 <em>Pilgrims of Hope</em>」）の霊的成果を、AI時代の倫理的実践へと接続する構成になっています。</li>
+<li><strong>ネヘミヤ記の選択</strong>: 社会回勅でバベルの塔が引用される例は多いものの、対極のイメージとして『ネヘミヤ記』の「家族ごとに城壁の持ち場を割り当てて再建する」場面を据えた点は、カトリック社会教説の「補完性（subsidiarity）」と現代の「シノダリティ」を一つの聖書物語で可視化する巧みな修辞となっています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="#" class="pager-btn disabled">← 先頭</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_001.html" class="pager-btn">SEC_001 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世回勅『Magnifica Humanitas』第4章第3節の全訳。アテンション経済の依存と可視性の統制、AIの背後にある隠れた搾取とデータ植民地主義を告発し、教会の歴史的な奴隷制容認への謝罪とともに共有された責任を呼びかけます。">
+  <title>【並列リーダー】Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_010</span>
+            <h1 class="header-title">
+              <span class="title-full">Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任</span>
+              <span class="title-mobile">SEC_010 Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_009.html" class="pager-btn" title="前のセクション">← SEC_009</a>
+            <a href="sec_011.html" class="pager-btn" title="次のセクション">SEC_011 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">依存と社会的統制</option>
+              <option value="h-02">新たな形態の奴隷制の鎖を断ち切る</option>
+              <option value="h-03">共有された責任</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">依存と社会的統制</option>
+              <option value="h-02">新たな形態の奴隷制の鎖を断ち切る</option>
+              <option value="h-03">共有された責任</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_010)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_010)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_010)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_010</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:36:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">11</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 現代の奴隷制, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第3節の全訳。アテンション経済の依存と可視性の統制、AIの背後にある隠れた搾取とデータ植民地主義を告発し、教会の歴史的な奴隷制容認への謝罪とともに共有された責任を呼びかけます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_010</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:36:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">11</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 現代の奴隷制, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第3節の原文。デジタル・アテンション経済による依存と社会的統制、AI産業の背後にある現代の奴隷制とデータ植民地主義、教会の過去の奴隷制容認に対する謝罪、そして共有された責任を論じます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_010</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:36:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">11</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 現代の奴隷制, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第3節の読書ガイド。アテンション経済と可視性の統制、AIサプライチェーンの隠れた搾取とデータ植民地主義、教皇による過去の奴隷制容認への歴史的謝罪、そして第4章を総括する共有された責任を解説します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_010
+title: 【翻訳】Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 17:36:00&quot;
+description: 教皇レオ14世回勅『Magnifica Humanitas』第4章第3節の全訳。アテンション経済の依存と可視性の統制、AIの背後にある隠れた搾取とデータ植民地主義を告発し、教会の歴史的な奴隷制容認への謝罪とともに共有された責任を呼びかけます。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人工知能
+- 現代の奴隷制
+- 社会教説
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 11
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_010</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 4-3 — Protecting freedom against dependencies and commercialization &amp; A shared responsibility</h1>
+<h2 data-section="h-01" id="orig-h-01">Dependencies and societal control</h2>
+<p class="para-block" data-section="p-170" id="orig-p-170"><span class="para-num">170.</span>Having reflected on truth and education, work and families, we must now consider the impact of the digital revolution on human freedom, addressing risks to both the mental health of individuals and broader social challenges. The subtler forms of addiction linked to the “digital attention economy” should not be underestimated, since platforms and services are often designed to capture users’ time and attention, exploiting their vulnerabilities and weakening their inner freedom. When business models thrive on human weakness, the person is treated as a means rather than as an end; those who design or finance such systems bear a moral responsibility that cannot be ignored. There is an urgent need to promote technologies that strengthen interior freedom by fostering education in digital sobriety and the protection of minors, thus countering models that exploit vulnerability.</p>
+<p class="para-block" data-section="p-171" id="orig-p-171"><span class="para-num">171.</span>A further risk, less visible but no less serious, is that of social control made possible by the massive collection of data and use of algorithmic systems. When every action—movements, purchases, relationships and preferences—leaves a trace, a new form of power emerges, namely the power to profile, predict and influence behavior, often without individuals being fully aware of it. If such kinds of data are used to make decisions affecting concrete opportunities — such as access to credit, employment or essential services — there is a risk of undermining freedom and discriminating against the most vulnerable. Furthermore, control is exercised not only through explicit prohibitions, but also through the architecture of visibility: what is amplified or rendered invisible, what is rewarded or penalized, ultimately shapes opinions and choices, fostering conformity and self-censorship. For this reason, freedom in the digital age is not merely a matter of interiority but also a public concern. It calls for clear rules, transparency, the possibility of recourse and proportionate limits on the use of intrusive technologies, so that technology will remain at the service of the human person and not become a form of control over consciences.</p>
+<p class="para-block" data-section="p-172" id="orig-p-172"><span class="para-num">172.</span>At the root of these problems lies a technocratic and post-humanist mentality that tends to regard the human person as an object to be manipulated or a resource to be optimized, <a class="fn-ref" href="#orig-note-172">[172]</a> removing all safeguards against the unchecked pursuit of profit. What prevails is efficiency, rather than respect for freedom and human dignity. Some post-humanist currents even go so far as to envision “second-class” human beings, subordinate to the interests of elites who consider themselves superior. This troubling prospect becomes all the more serious when combined with technological tools that exponentially increase the capacity for control and selection. Even certain forms of structural indebtedness, which keep entire peoples in conditions of dependence, reflect the same mentality, in new forms, that tolerates relationships of subordination akin to slavery.</p>
+<h2 data-section="h-02" id="orig-h-02">Breaking the chains of new forms of slavery</h2>
+<p class="para-block" data-section="p-173" id="orig-p-173"><span class="para-num">173.</span>This distorted view of the human person is reflected today in various forms of servitude directly linked to the digital economy. Nothing in the world of AI is immaterial or magical. Every seemingly immediate and flawless response is the result of a long chain of mediation, involving vast networks of natural resources, energy infrastructure and, above all, people. A significant part of the digital economy’s functioning relies on the silent work of millions of people engaged in essential yet largely unseen activities, such as data labeling, model training and content moderation, often involving disturbing material. In many cases, these workers are young people, predominantly women, working under demanding conditions for minimal wages. Added to this invisible labor is the even harsher work of extracting the resources required for the production of the devices and microprocessors on which AI depends. In some regions of the world, children and adolescents work in dangerous conditions, crushing the materials from which rare earth elements are extracted. The bodies of these people are scarred, injured and worn down so that computational flow may continue uninterruptedly. Furthermore, criminal networks use online platforms, messaging systems, anonymous payment methods and profiling techniques in order to recruit, control and transport victims of trafficking — very often minors — reducing men and women to “data” to be tracked and “packages” to be moved around within the same digital circuits that support much of the global economy. This reality deeply challenges the moral conscience of our time. It is not enough to invoke efficiency, nor to celebrate the benefits of innovation, if they are built on a chain of exploitation that remains deliberately hidden. If technology promises emancipation, yet produces new forms of global subordination, it stands in contradiction to the fundamental principle of human dignity.</p>
+<p class="para-block" data-section="p-174" id="orig-p-174"><span class="para-num">174.</span>The fight against new forms of slavery is a decisive test for the ethical discernment of AI and digital transformation. In continuity with the tradition inaugurated by Leo XIII, the Church renews her firm condemnation of all forms of slavery, trafficking and the commodification of persons. She likewise highlights the urgent need for reflection and action that keep the inalienable dignity of every human being and the common good, as both the focus and goal of society, as well as the guiding criteria for every personal, social and political choice. Without this ethical and humanizing reflection, the growing power of digital systems could lead us toward new atrocities that are no less shameful than those of the past that we now deplore, while we continue to present ourselves as “advanced” and “civilized” societies.</p>
+<p class="para-block" data-section="p-175" id="orig-p-175"><span class="para-num">175.</span>Human trafficking must be recognized as a contemporary form of slavery and a grave violation of human dignity. Failing to respond firmly, or tolerating these practices in any way, is in some way to become complicit in today’s sins, which are akin to those of the past when slavery was being concealed and justified. <a class="fn-ref" href="#orig-note-173">[173]</a></p>
+<p class="para-block" data-section="p-176" id="orig-p-176"><span class="para-num">176.</span>In the development of her doctrine, the Church has gradually come to a deeper awareness of the gravity of these issues. It is true that past events cannot be judged anachronistically, as though the moral criteria that matured over time had always been available. Yet neither can we deny or diminish the delay with which both society and the Church came to denounce the scourge of slavery. In antiquity and the Middle Ages many individuals and even ecclesiastical institutions had slaves. Already in the early modern period, the Apostolic See of Rome, responding to requests from Sovereigns, intervened several times in order to regulate and legitimize forms of subjugation, and, in certain cases, the enslavement of “infidels.” <a class="fn-ref" href="#orig-note-174">[174]</a> It was only in the nineteenth century that a formal, absolute and universal condemnation of slavery was clearly articulated, notably under Pope Leo XIII. <a class="fn-ref" href="#orig-note-175">[175]</a> This development offers a clear example of the Church’s growth in understanding the perennial truths of Revelation that she safeguards. Although there was not always consistency in practice — given that slavery was long tolerated before being unequivocally condemned — there has been a continuous affirmation throughout history of the dignity of every human being, created in the image of God, even if it took eighteen centuries for its full incompatibility with slavery to be explicitly recognized. This constitutes a wound in Christian memory, one from which we cannot consider ourselves detached. <a class="fn-ref" href="#orig-note-176">[176]</a> It is impossible not to feel deep sorrow when contemplating the immense suffering and humiliation endured by so many in stark contrast to their immeasurable dignity as persons infinitely loved by the Lord. For this, in the name of the Church, I sincerely ask for pardon.</p>
+<p class="para-block" data-section="p-177" id="orig-p-177"><span class="para-num">177.</span>This is why the memory of past complicity and blindness in the face of the injustice of slavery becomes a call to vigilance. What we have learned must be translated into discernment and responsibility in the present. If we want to avoid the need to ask for pardon again in the future for having failed to respect the treasure of human dignity that is required by our faith, it falls to us today to denounce, clearly and firmly, trafficking in its many forms and, together with all who are committed to this cause, to support concrete efforts of prevention, protection, liberation and rehabilitation.</p>
+<p class="para-block" data-section="p-178" id="orig-p-178"><span class="para-num">178.</span>Even today, colonialism assumes new forms. It no longer dominates only bodies, but appropriates data, transforming personal lives into exploitable information. Entire regions, especially those marked by structural fragility and limited geopolitical relevance, are currently subjected to a new mindset of extraction: that of health data, epidemiological profiles, genetic maps and demographic information. These have become the new “rare earths” of power: vital data which, once aggregated and analyzed, can be used to train predictive models, guide investment strategies, anticipate crises and, above all, determine who and what is deemed to matter. Those who control the health data of entire peoples — often collected under the pretext of aid, research or innovation — possess a structural leverage over the future, for they can shape needs and markets. They can also decide, before others, to whom medicines, investments and protections will be allocated. Here lies one of the most urgent moral challenges of our time: to ensure that shared knowledge becomes a true common good rather than an instrument of dominance. This requires restoring to individuals not only the data that describes them, but also the ability to decide how it is used, by whom and for whose benefit. Otherwise, the digital age will not be post-colonial, but colonial in another form.</p>
+<p class="para-block" data-section="p-179" id="orig-p-179"><span class="para-num">179.</span>New forms of slavery are fueled by economic chains and digital infrastructures. Therefore, action is required on several fronts. First, the supply chains that underpin the technological industry and the digital economy need to become more transparent, so that no competitive advantage is built upon hidden exploitation. Second, companies and investors need to adopt clear criteria for preventive ethical verification (due diligence), placing among their priorities the protection of workers, the fight against forced labor and the assessment of the social impact of data-driven business models. Furthermore, digital platforms must cooperate responsibly with authorities and civil society to prevent communication, payment and profiling tools from becoming channels for the recruitment and control of victims. When such efforts converge, the digital environment can be transformed from a space of exploitation into one of protection, prevention and the promotion of human dignity.</p>
+<h2 data-section="h-03" id="orig-h-03">A shared responsibility</h2>
+<p class="para-block" data-section="p-180" id="orig-p-180"><span class="para-num">180.</span>The various areas just considered—the search for the truth in public life, education in the digital environment, the transformation of work, the fragility of families and new forms of slavery—are not isolated phenomena. Rather, they reflect a common underlying issue, namely that if technology becomes the ultimate criterion, the human person risks being reduced to data, a cog in a machine or a commodity. If, however, technology is integrated with a wise perspective, it can become an instrument of growth, justice and fraternity.</p>
+<p class="para-block" data-section="p-181" id="orig-p-181"><span class="para-num">181.</span>From this perspective, the Social Doctrine of the Church calls for a shared responsibility. It asks that these processes be guided with foresight: by institutions capable of regulating without stifling, and protecting without taking over; by businesses that recognize work and dignity as measures of success; by intermediary organizations and educational communities that rebuild trust and relationships; and by citizens who cultivate responsibility, moderation, discernment and a sense of truth. Only in this way can innovation genuinely serve integral human development, rather than becoming a source of exclusion and dominance. And only in this way can the promise of progress be recognized as authentic, because it is measured against the inviolable dignity of every man and woman.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-172"><strong>[172]</strong> Cf. Francis, Message for the Celebration of the 48th World Day of Youth for Peace (8 December 2014), 4: <em>AAS</em> 107 (2015), 70-71.</li>
+<li id="orig-note-173"><strong>[173]</strong> Cf. International Theological Commission, <em>Memory and Reconciliation: the Church and the Faults of the Past</em>, Vatican City 2000, 5.3.</li>
+<li id="orig-note-174"><strong>[174]</strong> As in the Papal Bulls <em>Sicut Dudum</em> (13 January 1435) and <em>Etsi Suscepti</em> (9 January 1442) of Eugenius IV, and in the Papal Bulls <em>Dum Diversas</em> (18 June 1452) and <em>Romanus Pontifex</em> (8 January 1455) of Nicholas V. Political and, at times, even economic needs overcame the demands of the Gospel. The need for evangelization was frequently compromised or at least misunderstood with regard to the needs of worldly powers, thus relativizing the problematic incompatibility of slavery with the Christian conscience.</li>
+<li id="orig-note-175"><strong>[175]</strong> Cf. Leo XIII, Encyclical Letter <em>In Plurimis</em> (5 May 1888), <em>Acta Leonis XIII</em>, VIII, Rome, 1889, 169-192. Consider that, as late as 1866, the Holy Office distinguished between the immoral and moral aspects of slavery, without fully condemning it: Instruction of the Holy Office on various doubts of Monsignor Massaia, Vicar Apostolic in the country of the Galla, April 1866, response to question no. 15.</li>
+<li id="orig-note-176"><strong>[176]</strong> Cf. Saint John Paul II, Bull <em>Incarnationis Mysterium</em> (29 November 1998), 11: <em>AAS</em> 91 (1999), 139-141.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_009.html" class="pager-btn">← SEC_009</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_011.html" class="pager-btn">SEC_011 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_010</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任</h1>
+<h2 data-section="h-01" id="trans-h-01">依存と社会的統制</h2>
+<p class="para-block" data-section="p-170" id="trans-p-170"><span class="para-num">170.</span>真理と教育、労働と家族について考察してきた今、わたしたちはデジタル革命が人間の自由に及ぼす影響を検討し、個人のメンタルヘルスに対するリスクとより広範な社会的課題の双方に向き合わなければなりません。「デジタル・アテンション経済（注意経済）」に結びついた、より巧妙な形態の依存を過小評価してはなりません。プラットフォームやサービスは往々にして利用者の時間と注意を奪い、その脆弱性につけ込み、内面の自由を弱めるように設計されているからです。ビジネスモデルが人間の弱さによって繁栄するとき、人間のペルソナは目的ではなく手段として扱われています。そのようなシステムを設計し、あるいは資金を提供する人々は、無視することのできない道徳的責任を負っています。デジタル上の節度（デジタル・ソブライエティ）に関する教育と未成年者の保護を育むことによって内面の自由を強化する技術を促進し、脆弱性を搾取するモデルに対抗することが急務となっています。</p>
+<p class="para-block" data-section="p-171" id="trans-p-171"><span class="para-num">171.</span>もう一つのリスクは、目に見えにくいものの決して軽視できないものであり、膨大なデータ収集とアルゴリズム・システムの利用によって可能となる社会的統制です。移動、購買、人間関係、嗜好といったあらゆる行動が痕跡を残すとき、新たな形態の権力、すなわち多くの場合、個人が十分に気づかないまま行動をプロファイリングし、予測し、影響を与える権力が出現します。もしそのようなデータが、信用供与、雇用、不可欠なサービスへのアクセスといった具体的な機会を左右する決定に用いられるならば、自由を損ない、最も弱い立場にある人々を差別する危険が生じます。さらに、統制は明示的な禁止を通じてだけでなく、「可視性の構造（アーキテクチャ）」を通じても行使されます。何が増幅され、何が見えなくされるか、何が報われ、何が罰せられるかが、最終的には意見や選択を形づくり、同調圧力と自己検閲を助長するのです。このため、デジタル時代における自由は単に内面性の問題にとどまらず、公的な関心事でもあります。技術が人間のペルソナに奉仕し続け、良心を統制する手段とならないようにするために、明確な規則、透明性、不服申し立ての可能性、そして侵入的な技術の使用に対する均衡のとれた制限が求められます。</p>
+<p class="para-block" data-section="p-172" id="trans-p-172"><span class="para-num">172.</span>これらの問題の根底には、人間のペルソナを操作すべき対象、あるいは最適化すべき資源と見なす傾向のある、テクノクラシー的かつポストヒューマニズム的な心性が横たわっており<a class="fn-ref" href="#trans-note-172">[172]</a>、野放図な利益追求に対するあらゆる歯止めを取り払ってしまいます。そこで優勢となるのは、自由と人間の尊厳の尊重ではなく、効率性です。一部のポストヒューマニズム的潮流は、自らを優越的と見なすエリートの利益に従属する「二級」の人間を想定するところまで踏み込んでいます。この憂慮すべき見通しは、統制と選別の能力を指数関数的に増大させる技術的道具と結びつくとき、いっそう深刻なものとなります。国民全体を従属状態に留め置くある種の構造的債務でさえ、奴隷制に類する従属関係を容認する同じ心性を、新たな形で映し出しているのです。</p>
+<h2 data-section="h-02" id="trans-h-02">新たな形態の奴隷制の鎖を断ち切る</h2>
+<p class="para-block" data-section="p-173" id="trans-p-173"><span class="para-num">173.</span>人間のペルソナに対するこの歪んだ見方は、今日、デジタル経済に直接結びついたさまざまな形態の隷属に反映されています。AIの世界において、非物質的なものや魔法のようなものは何一つありません。一見すると瞬時で完璧に見えるあらゆる応答も、広大な天然資源、エネルギー・インフラ、そして何よりも人々を含む長い媒介の連鎖の結果なのです。デジタル経済の機能の大部分は、データ・ラベリング、モデルの訓練、そしてしばしば心を傷つける素材を扱うコンテンツ・モデレーションといった、不可欠でありながらほとんど人目につかない業務に従事する何百万もの人々の静かな労働に支えられています。多くの場合、これらの労働者は若者、とりわけ女性であり、わずかな賃金で過酷な条件の下で働いています。この見えない労働に加えて、AIが依存する機器やマイクロプロセッサの生産に必要な資源を採掘する、さらに苛酷な労働があります。世界のいくつかの地域では、子どもや青少年が危険な環境の中で働き、レアアース元素を抽出するための鉱石を砕いています。計算の流れが途切れることなく続くために、これらの人々の身体は傷つき、損なわれ、すり減らされているのです。さらに、犯罪ネットワークはオンライン・プラットフォーム、メッセージング・システム、匿名決済手段、プロファイリング技術を利用して、人身取引の被害者――その多くは未成年者です――を勧誘し、支配し、移送しており、世界経済の多くを支えているのと同じデジタル回路の中で、男性や女性を追跡される「データ」や運ばれる「荷物」へと貶めています。この現実は、現代の道徳的良心に深く問いを突きつけています。もし効率性や技術革新の恩恵が、意図的に隠蔽された搾取の連鎖の上に築かれているのであれば、効率性を引き合いに出すことも、革新の利益を称賛することも十分とは言えません。技術が解放を約束しながら、グローバルな従属の新たな形態を生み出しているのだとすれば、それは人間の尊厳という根本原理に真っ向から矛盾するのです。</p>
+<p class="para-block" data-section="p-174" id="trans-p-174"><span class="para-num">174.</span>新たな形態の奴隷制との闘いは、AIとデジタル変革の倫理的識別における決定的な試金石です。レオ十三世が開いた伝統との連続性の中で、教会はあらゆる形態の奴隷制、人身取引、および人間の商品化に対する断固たる非難を新たにするものです。同様に教会は、すべての人間の譲り渡すことのできない尊厳と共通善を、社会の焦点および目標として、またあらゆる個人的・社会的・政治的選択の指針となる基準として保ち続けるための、省察と行動の緊急性を強調します。この倫理的かつ人間化する省察を欠けば、デジタル・システムの増大する力は、わたしたちが自らを「先進的」で「文明的」な社会と称し続ける一方で、今日わたしたちが嘆いている過去の惨禍に劣らず恥ずべき新たな残虐行為へと、わたしたちを導きかねません。</p>
+<p class="para-block" data-section="p-175" id="trans-p-175"><span class="para-num">175.</span>人身取引は、現代的形態の奴隷制であり、人間の尊厳に対する重大な侵害として認識されなければなりません。断固として対応しないこと、あるいはいかなる形であれこれらの慣行を容認することは、奴隷制が隠蔽され正当化されていた過去の罪に類する今日の罪に、ある意味で加担することになるのです。<a class="fn-ref" href="#trans-note-173">[173]</a></p>
+<p class="para-block" data-section="p-176" id="trans-p-176"><span class="para-num">176.</span>教義の発展の中で、教会はこれらの問題の重大さに対する認識を次第に深めてきました。たしかに、時を経て成熟した道徳的基準が当初から利用可能であったかのように、過去の出来事を時代錯誤的に裁くことはできません。しかし同時に、社会と教会の双方が奴隷制という災厄を糾弾するまでに至った遅れを否定することも、過小評価することもできません。古代および中世には、多くの個人や教会機関さえも奴隷を所有していました。すでに近世初期において、ローマ使徒座は諸君主の要請に応じ、従属の諸形態を規制し正当化するため、また特定の場合には「異教徒」の奴隷化を認めるために幾度か介入しました。<a class="fn-ref" href="#trans-note-174">[174]</a> 奴隷制に対する正式かつ絶対的で普遍的な非難が明確に打ち出されたのはようやく十九世紀になってからであり、とりわけ教皇レオ十三世の下でのことでした。<a class="fn-ref" href="#trans-note-175">[175]</a> この発展は、教会が自ら守り伝える啓示の永遠の真理についての理解を深めていく明確な一例を示しています。実践においてはつねに一貫していたわけではなく――奴隷制は明確に非難されるまで長らく容認されていたのですから――、それでも歴史を通じて、神のかたどりに造られたすべての人間の尊厳は絶えず肯定されてきました。たとえそれが奴隷制と完全に相容れないものであると明示的に認識されるまでに十八世紀を要したとしてもです。これはキリスト教の記憶における傷であり、わたしたちはそこから切り離されていると見なすことはできません。<a class="fn-ref" href="#trans-note-176">[176]</a> 主によって無限に愛されているペルソナとしての計り知れない尊厳とはあまりにもかけ離れた、かくも多くの人々が耐え忍んだ計り知れない苦しみと屈辱を思うとき、深い悲しみを覚えずにいることは不可能です。このことについて、教会の名において、わたしは心から赦しを請います。</p>
+<p class="para-block" data-section="p-177" id="trans-p-177"><span class="para-num">177.</span>だからこそ、奴隷制という不正義を前にした過去の加担と盲目の記憶は、覚醒への呼びかけとなります。わたしたちが学んだことは、現在における識別と責任へと具体化されなければなりません。信仰が求める人間の尊厳という宝を尊重し損ねたことで、将来再び赦しを請う必要を避けたいと願うならば、今日わたしたちに課されているのは、多様な形態をとる人身取引を明確かつ断固として糾弾し、この大義に献身するすべての人々とともに、予防、保護、解放、そして社会復帰に向けた具体的な取り組みを支援することなのです。</p>
+<p class="para-block" data-section="p-178" id="trans-p-178"><span class="para-num">178.</span>今日においてさえ、植民地主義は新たな形態をとっています。それはもはや身体だけを支配するのではなく、データを収奪し、個人の生を搾取可能な情報へと変換します。とりわけ構造的な脆弱性を抱え、地政学的な影響力が限られた地域全体が、現在、新たな収奪の心性にさらされています。それは健康データ、疫学的プロファイル、遺伝子マップ、人口統計情報の収奪です。これらは権力の新たな「レアアース」となっています。すなわち、集約・分析されることで予測モデルの訓練、投資戦略の指針、危機の予測、そして何よりも「誰が、何が重要と見なされるか」を決定するために用いられ得る、生命に関わるデータなのです。援助、研究、あるいは技術革新という口実の下でしばしば収集される、国民全体の健康データを支配する者は、ニーズや市場を形づくることができるため、未来に対する構造的な支配力（レバレッジ）を握ることになります。また彼らは、医薬品や投資、保護が誰に配分されるかを、他の誰よりも先に決定することができるのです。ここに現代の最も緊急な道徳的課題の一つがあります。すなわち、共有された知識が支配の道具ではなく、真の共通善となるように保障することです。そのためには、個人を記述するデータそのものだけでなく、それがどのように、誰によって、誰の利益のために用いられるかを決定する能力を、個人へと取り戻すことが求められます。そうでなければ、デジタル時代はポスト植民地時代ではなく、別のかたちの植民地時代となってしまうでしょう。</p>
+<p class="para-block" data-section="p-179" id="trans-p-179"><span class="para-num">179.</span>新たな形態の奴隷制は、経済の連鎖とデジタル・インフラによって支えられています。それゆえ、複数の側面での行動が求められます。第一に、テクノロジー産業とデジタル経済を支えるサプライチェーンをより透明化し、隠れた搾取の上にいかなる競争優位も築かれないようにする必要があります。第二に、企業と投資家は、労働者の保護、強制労働との闘い、およびデータ駆動型ビジネスモデルの社会的影響評価を優先事項に据えた、予防的倫理検証（デュー・ディリジェンス）のための明確な基準を採用しなければなりません。さらに、デジタル・プラットフォームは、通信・決済・プロファイリングの道具が被害者の勧誘と支配の経路とならないよう、当局および市民社会と責任をもって協力しなければなりません。これらの取り組みが結集するとき、デジタル環境は搾取の場から、保護と予防、そして人間の尊厳の促進の場へと変容させることができるのです。</p>
+<h2 data-section="h-03" id="trans-h-03">共有された責任</h2>
+<p class="para-block" data-section="p-180" id="trans-p-180"><span class="para-num">180.</span>これまで考察してきたさまざまな領域――公的生活における真理の探求、デジタル環境における教育、労働の変容、家族の脆弱性、そして新たな形態の奴隷制――は、孤立した現象ではありません。むしろそれらは、一つの共通した根本的な問題を映し出しています。すなわち、技術が究極の基準となるとき、人間のペルソナはデータや機械の歯車、あるいは商品へと還元される危険にさらされる、ということです。しかし反対に、技術が知恵ある視点と統合されるならば、それは成長、正義、そして友愛の道具となり得るのです。</p>
+<p class="para-block" data-section="p-181" id="trans-p-181"><span class="para-num">181.</span>この観点から、教会の社会教説は共有された責任を呼びかけます。それは、これらのプロセスが先見の明をもって導かれることを求めています。すなわち、窒息させることなく規制し、奪い取ることなく保護できる諸制度によって、労働と尊厳を成功の尺度として認める企業によって、信頼と人間関係を再構築する中間団体および教育共同体によって、そして責任感、節度、識別力、真理への感覚を育む市民によって導かれることを求めているのです。このようにしてのみ、技術革新は排除と支配の源となるのではなく、真に総合的な人間開発に奉仕することができます。そしてこのようにしてのみ、進歩の約束は、すべての男性と女性の侵すことのできない尊厳に照らして測られるがゆえに、真実のものとして認められるのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-172"><strong>[172]</strong> 参照：フランシスコ、第48回「世界平和の日」メッセージ（2014年12月8日）、4：<em>AAS</em> 107 (2015), 70-71。（原文表記：Message for the Celebration of the 48th World Day of Youth for Peace）</li>
+<li id="trans-note-173"><strong>[173]</strong> 参照：国際神学委員会、『記憶と和解――教会と過去の過ち（<em>Memory and Reconciliation: the Church and the Faults of the Past</em>）』、バチカン市国、2000年、5.3。</li>
+<li id="trans-note-174"><strong>[174]</strong> エウゲニウス四世の教皇大勅書『シクト・ドゥドゥム（<em>Sicut Dudum</em>）』（1435年1月13日）および『エツィ・ススケプティ（<em>Etsi Suscepti</em>）』（1442年1月9日）、ならびにニコラウス五世の教皇大勅書『ドゥム・ディヴェルサス（<em>Dum Diversas</em>）』（1452年6月18日）および『ロマヌス・ポンティフェクス（<em>Romanus Pontifex</em>）』（1455年1月8日）のように。政治的、そして時には経済的な必要性さえもが福音の要請に打ち勝った。宣教の必要性は世俗権力の要求との関係でしばしば妥協されるか、少なくとも誤解され、その結果、奴隷制とキリスト教的良心との問題ある非両立性が相対化されてしまった。</li>
+<li id="trans-note-175"><strong>[175]</strong> 参照：レオ十三世、回勅『イン・プルリミス（<em>In Plurimis</em>）』（1888年5月5日）、<em>Acta Leonis XIII</em>, VIII, Rome, 1889, 169-192。1866年に至ってもなお、検邪聖省が奴隷制の不道徳な側面と道徳的な側面を区別し、これを全面的に非難しなかったことを想起せよ（ガッラ地方使徒座代理マッサイア司教の種々の疑問に関する検邪聖省訓令、1866年4月、質問第15への回答）。</li>
+<li id="trans-note-176"><strong>[176]</strong> 参照：聖ヨハネ・パウロ二世、大勅書『受肉の神秘（<em>Incarnationis Mysterium</em>）』（1998年11月29日）、11：<em>AAS</em> 91 (1999), 139-141。</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_009.html" class="pager-btn">← SEC_009</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_011.html" class="pager-btn">SEC_011 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_010</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】Chapter 4-3 — 依存と商業化からの自由の保護・共有された責任</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>第4章の結びとなる本節（段落170〜181）は、真理・教育（<code>SEC_008</code>）と労働・経済・家族（<code>SEC_009</code>）の議論を受け、デジタル革命が突きつける最も深刻な倫理的試練――「<strong>人間の自由の侵食</strong>」と「<strong>新たな形態の奴隷制</strong>」――に切り込みます。</p>
+<p>とりわけ注目すべきは段落176です。教皇レオ14世は、15世紀の教皇大勅書や1866年の検邪聖省訓令まで実名・年号を挙げて教会の歴史的な遅れと加担を率直に認め、「<strong>教会の名において、わたしは心から赦しを請います（in the name of the Church, I sincerely ask for pardon）</strong>」と公式に謝罪しました。この「記憶の浄化」を土台に、AI時代の隠れた搾取（データ・ラベリング、レアアース採掘、デジタル人身取引、データ植民地主義）を今すぐ告発・是正する「<strong>共有された責任</strong>」をもって第4章全体を総括しています。</p>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>デジタル・アテンション経済と「可視性の構造」（段落170〜171）</h3>
+<p>利用者の時間と注意を奪い、人間の脆弱性から収益を得るビジネスモデルを「人を目的ではなく手段として扱うもの」と批判します。さらに、明示的な禁止だけでなく「何を増幅し、何を見えなくするか」というアルゴリズムの<strong>可視性の構造（architecture of visibility）</strong>が同調圧力と自己検閲を生むと指摘し、デジタル時代の自由を「公的関心事」として位置づけています。</p>
+<h3>「AIの世界に魔法はない」――見えない搾取の連鎖（段落173）</h3>
+<p>AIの瞬時で完璧な応答は非物質的な魔法ではなく、以下の三重の人的・物的コストに支えられていると暴きます。
+1. <strong>見えないデジタル労働</strong>: データ・ラベリング、モデル訓練、過酷なコンテンツ・モデレーションに従事する何百万もの若者・女性の低賃金労働。
+2. <strong>資源採掘の過酷労働</strong>: マイクロプロセッサに必要なレアアース鉱石を危険な環境で砕く子ども・青少年の身体の傷。
+3. <strong>デジタル人身取引</strong>: オンライン・プラットフォーム、匿名決済、プロファイリングを悪用し、被害者（多くは未成年者）を「データ」や「荷物」として扱う犯罪ネットワーク。</p>
+<h3>データ植民地主義――権力の新たな「レアアース」（段落178）</h3>
+<p>現代の植民地主義は身体だけでなく「データ」を収奪すると警告します。援助・研究・革新の名目で脆弱な地域から収集される健康データ、疫学的プロファイル、遺伝子マップ、人口統計情報は、未来の市場や医薬品配分を左右する「<strong>権力の新たなレアアース</strong>」となっており、データそのものだけでなく「使途の決定権」を個人と地域へ取り戻す必要があると説きます。</p>
+<h3>教会の歴史的謝罪と「覚醒への呼びかけ」（段落176〜177）</h3>
+<p>奴隷制に対する教会の明確な非難が19世紀のレオ13世まで遅れた事実を「キリスト教の記憶における傷」として直視し、公式に赦しを請います。その目的は過去の断罪ではなく、「将来ふたたび赦しを請わずに済むよう、現代の奴隷制に対する現在の識別と責任を呼び覚ますこと」にあります。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<h3>1. 「共有された責任」を担う4主体の役割（段落179・181）</h3>
+<p>第4章の総括（段落181）では、技術革新を「排除と支配」ではなく「総合的な人間開発」へ向けるために、4つの主体それぞれの役割が明快に定義されています。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">主体</th>
+<th style="text-align: left;">本節で求められる具体的役割・姿勢</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>公的諸制度（国家・規制当局）</strong></td>
+<td style="text-align: left;">窒息させることなく規制し、奪い取ることなく保護する（透明性・不服申し立て・侵入的技術の均衡ある制限）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>企業・投資家・プラットフォーム</strong></td>
+<td style="text-align: left;">労働と尊厳を成功の尺度とし、サプライチェーンの透明化、予防的倫理検証（デュー・ディリジェンス）、当局との協力を実践する</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>中間団体・教育共同体</strong></td>
+<td style="text-align: left;">信頼と人間関係を再構築し、デジタル上の節度（デジタル・ソブライエティ）と未成年者保護を育む</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>市民一人ひとり</strong></td>
+<td style="text-align: left;">責任感、節度、識別力、真理への感覚を涵養し、主体的な自由を守る</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 第4章全体の構造と「共有された責任」への収斂</h3>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;技術が究極の基準となる危機&quot;] --&gt; B[&quot;情報と教育の歪み（SEC_008）&quot;]
+    A --&gt; C[&quot;労働・経済・家族の侵食（SEC_009）&quot;]
+    A --&gt; D[&quot;依存・統制・新たな奴隷制（SEC_010）&quot;]
+    D --&gt; D1[&quot;アテンション経済と可視性の統制&quot;]
+    D --&gt; D2[&quot;AIの裏の搾取とデータ植民地主義&quot;]
+    B --&gt; E[&quot;共有された責任（4主体の協働）&quot;]
+    C --&gt; E
+    D1 --&gt; E
+    D2 --&gt; E
+    E --&gt; F[&quot;総合的な人間開発と侵すことのできない尊厳&quot;]
+</div></div>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>教皇文書における奴隷制と歴史的検証（注174・175）</strong>: 注174で挙げられたニコラウス五世の『ドゥム・ディヴェルサス（1452年）』と『ロマヌス・ポンティフェクス（1455年）』は、大航海時代初期にポルトガル王に対し非キリスト教徒の征服・隷属を認めた文書として、近年「発見の教義（Doctrine of Discovery）」批判の文脈でも議論されてきました。また注175で1866年の検邪聖省訓令（マッサイア司教への回答）にまで踏み込んで言及し、1888年のレオ13世回勅『イン・プルリミス（<em>In Plurimis</em>）』による奴隷制の全面非難へと至る18世紀の歩みを正直に記した点は、教皇回勅の歴史上きわめて画期的な自己省察です。</li>
+<li><strong>「記憶の浄化」の継承（注173・176）</strong>: 聖ヨハネ・パウロ二世が2000年の大聖年に向けて発布した大勅書『受肉の神秘（<em>Incarnationis Mysterium</em>）』と、国際神学委員会の文書『記憶と和解（2000年）』の精神を直接継承し、AI時代の倫理的覚醒へと接続しています。</li>
+<li><strong>第5章への架け橋</strong>: 段落180〜181で第4章（具体的な社会領域ごとの処方箋）を締めくくった後、次の第5章（<code>SEC_011</code>〜<code>SEC_012</code>）では、より根源的な文明論・霊性論である「<strong>権力の文化 vs. 愛の文明</strong>」へと議論が昇華していきます。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_009.html" class="pager-btn">← SEC_009</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_011.html" class="pager-btn">SEC_011 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

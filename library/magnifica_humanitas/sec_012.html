@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世回勅『Magnifica Humanitas』第5章第2節の全訳。トールキンの言葉を引用し、言葉の武装解除、正義による平和、被害者の視点、健全な現実主義、対話とサイバー外交・多国間主義の再興、そして祈りと希望の道を説きます。">
+  <title>【並列リーダー】Chapter 5-2 — 愛の文明を築く | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_012</span>
+            <h1 class="header-title">
+              <span class="title-full">Chapter 5-2 — 愛の文明を築く</span>
+              <span class="title-mobile">SEC_012 Chapter 5-2 — 愛の文明を築く</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_011.html" class="pager-btn" title="前のセクション">← SEC_011</a>
+            <a href="sec_013.html" class="pager-btn" title="次のセクション">SEC_013 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">わたしたちは皆、自らの役割を果たすことができる</option>
+              <option value="h-02">言葉の武装解除の必要性</option>
+              <option value="h-03">正義による平和の構築</option>
+              <option value="h-04">被害者の視点に立つこと</option>
+              <option value="h-05">健全な現実主義の涵養</option>
+              <option value="h-06">対話の再興</option>
+              <option value="h-07">外交と多国間主義の必要性</option>
+              <option value="h-08">祈りと希望</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">わたしたちは皆、自らの役割を果たすことができる</option>
+              <option value="h-02">言葉の武装解除の必要性</option>
+              <option value="h-03">正義による平和の構築</option>
+              <option value="h-04">被害者の視点に立つこと</option>
+              <option value="h-05">健全な現実主義の涵養</option>
+              <option value="h-06">対話の再興</option>
+              <option value="h-07">外交と多国間主義の必要性</option>
+              <option value="h-08">祈りと希望</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_012)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_012)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_012)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_012</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:42:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">13</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 愛の文明, 対話と外交, 平和構築</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第2節の全訳。トールキンの言葉を引用し、言葉の武装解除、正義による平和、被害者の視点、健全な現実主義、対話とサイバー外交・多国間主義の再興、そして祈りと希望の道を説きます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_012</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:42:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">13</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 愛の文明, 対話と外交, 平和構築</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第2節の原文。J・R・R・トールキンの言葉を引用しつつ、言葉の武装解除、正義による平和、被害者の視点、健全な現実主義、対話とサイバー外交・多国間主義の再興、そして祈りと希望の道を論じます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_012</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:43:46</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">13</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 愛の文明, 対話と外交, 平和構築</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第2節の読書ガイド。トールキンの引用から始まる「愛の文明を築く5つの道」、サイバー外交と国連改革、そして教皇選出当日の「武装しておらず、武装を解かせる平和」の祈りを構造的に解説します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_012
+title: 【翻訳】Chapter 5-2 — 愛の文明を築く
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 17:42:00&quot;
+description: 教皇レオ14世回勅『Magnifica Humanitas』第5章第2節の全訳。トールキンの言葉を引用し、言葉の武装解除、正義による平和、被害者の視点、健全な現実主義、対話とサイバー外交・多国間主義の再興、そして祈りと希望の道を説きます。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 愛の文明
+- 対話と外交
+- 平和構築
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 13
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_012</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 5-2 — Building the civilization of love</h1>
+<p class="para-block" data-section="p-210" id="orig-p-210"><span class="para-num">210.</span>The construction of a world in a state of perpetual conflict is an evil and must be named for what it is. This way of portraying our current situation may seem bleak or pessimistic, yet I consider it necessary to do so. The Christian perspective, however, is not limited to denouncing evil. We view history in the light of the crucified and risen Lord, to whom the Father has given “all authority in heaven and on earth” (Mt 28:18). We do not consider the present as a predetermined fate, but an opportunity for personal and collective conversion. Moreover, we believe in the power of the Kingdom, which grows from the tiny size of a mustard seed, which, once sown, sprouts and grows (cf. Mk 4:26-32). While the tumult of confusion is all around us, goodness grows silently from the earth. In the words of the prophet Isaiah: “Behold, I am doing a new thing; now it springs forth, do you not perceive it?” (Is 43:19).</p>
+<p class="para-block" data-section="p-211" id="orig-p-211"><span class="para-num">211.</span>A closer analysis of history confirms this. Even in the darkest nights, the Lord raises up men and women who refuse to give up, who persevere in doing good, who protect the vulnerable and open pathways to reconciliation. The memory of the saints, righteous people and the oft-forgotten peacemakers, show us that grace does not magically eliminate conflict, but instead it inspires active resistance to evil and an astonishing creativity in doing good. Christians see the darkness and acknowledge it for what it is, yet they do not merely gaze upon it passively, for they know the light and understand that the darkness has not overcome it and cannot defeat it (cf. Jn 1:5). For this reason, even when suffering seems to have the last word, Christians serve the good and are sustained by a theological hope that gives reality both meaning and direction.</p>
+<h2 data-section="h-01" id="orig-h-01">We can all do our part</h2>
+<p class="para-block" data-section="p-212" id="orig-p-212"><span class="para-num">212.</span>At this point, however, a subtle temptation may emerge, namely the thought that the problems are too big and we are too small, and that our choices, therefore, cannot make a difference. This is a polite form of resignation, often disguised as realism. Certainly, not everyone has the same power to make a difference. There are those who govern, make investment decisions, lead institutions, conduct research, educate, produce or provide information, and then there are those who only seem to live their daily lives. Yet, no one is without responsibility. We all have our own areas for action, and it is precisely there — and nowhere else — that we must choose whether to fuel the mentality of force (even if only through indifference, cynicism, lies or hatred), or to preserve the mindset of peace (with truth, moderation, closeness and care).</p>
+<p class="para-block" data-section="p-213" id="orig-p-213"><span class="para-num">213.</span>The twentieth-century Catholic author J.R.R. Tolkien, in the words of a protagonist in one of his novels, described our responsibility in this way: “It is not our part to master all the tides of the world, but to do what is in us for the succour of those years wherein we are set, uprooting the evil in the fields that we know, so that those who live after may have clean earth to till.” <a class="fn-ref" href="#orig-note-187">[187]</a> The civilization of love will not arise from a single or spectacular gesture, but from the sum total of small and steadfast acts of fidelity that serve as a bulwark against dehumanization. For this reason, it is worthwhile pausing to reflect on some aspects of how we, each in our own way, can cooperate in building the civilization of love. Without presuming to exhaust this theme, I would like to propose five paths toward daily and public responsibility: the need to disarm words, building peace through justice, adopting the perspective of victims, cultivating a healthy realism and reviving dialogue and multilateralism.</p>
+<h2 data-section="h-02" id="orig-h-02">The need to disarm words</h2>
+<p class="para-block" data-section="p-214" id="orig-p-214"><span class="para-num">214.</span>The first contribution we can make toward a more humane civilization is to be mindful of our words. “Let us disarm words and we will help to disarm the world.” <a class="fn-ref" href="#orig-note-188">[188]</a> Words have enormous power, something we experience in our daily interactions; for example, spoken words can change our mood for better or for worse. “Peace begins with each one of us: in the way we look at others, listen to others and speak about others. In this sense, the way we communicate is of fundamental importance: we must say ‘no’ to the war of words and images, we must reject the paradigm of war.” <a class="fn-ref" href="#orig-note-189">[189]</a> We must all, therefore, examine our conscience regarding the words we use, the prejudices we have and the explicit or implicit aggression that lies within them. We have a real opportunity to contribute to the common good each time we speak the truth, offer wise advice, support those in need of comfort, denounce injustice and give a voice to the voiceless.</p>
+<h2 data-section="h-03" id="orig-h-03">Building peace through justice</h2>
+<p class="para-block" data-section="p-215" id="orig-p-215"><span class="para-num">215.</span>All of us, at every level, can contribute to building the foundation of peace, which is justice. We do not merely seek any kind of peace — such as an absence of conflict at any cost — but instead, the true peace born of justice. “There exists a very close connection between the justice of the individual and the peace of everyone.” <a class="fn-ref" href="#orig-note-190">[190]</a> Commenting on the psalm verse “justice and peace have embraced” (Ps 84:11), Saint Augustine wrote: “There is no one who shuns the desire for peace, yet not everyone is willing to practice justice… But perform the works of justice, keeping in mind that justice and peace have embraced; they are not at odds with one another. Why do you set yourself against justice? Here, for example, is justice telling you not to steal, but you pay no heed; not to commit adultery, and you turn a deaf ear; not to do to others what you would not want done to yourself; not to say about your neighbor the things you would not want said about yourself… Do you therefore wish to attain peace? Then practice justice!” <a class="fn-ref" href="#orig-note-191">[191]</a> Let us never grow weary of seeking justice!</p>
+<h2 data-section="h-04" id="orig-h-04">Adopting the perspective of victims</h2>
+<p class="para-block" data-section="p-216" id="orig-p-216"><span class="para-num">216.</span>There are times when, in order to remain human, we must set aside our reservations and take a stand. In some conflicts, it is unjust to remain neutral, nor is it enough merely to claim that we are not complicit. <a class="fn-ref" href="#orig-note-192">[192]</a> When we witness the bombing of civilians, attacks on hospitals, schools or vital infrastructure, and violence that affects children, we are confronted with scandals that wound humanity itself. For this reason, we cannot limit ourselves to the level of abstract analysis. Pope Francis encouraged us to “touch the wounded flesh” <a class="fn-ref" href="#orig-note-193">[193]</a> of those who suffer, look at their faces, listen to their stories and acknowledge their wounds. Painful events require both history and memory, the former to recount the facts, the latter to bear witness to lived experiences.</p>
+<p class="para-block" data-section="p-217" id="orig-p-217"><span class="para-num">217.</span>Giving space to the perspectives and voices of victims through communication and education helps us to become aware of the abyss of evil inherent in war, and generally in all forms of violence. It helps us to reject the normalization of conflict; not to turn away when human dignity is violated; and to restore to victims the dignity of being recognized and heard. <a class="fn-ref" href="#orig-note-194">[194]</a> Paying attention to these voices strengthens the conviction that, apart from violent minorities, humanity does not desire war. In a particular way, the Church can be a place of living memory for victims. As Saint Paul VI recalled, the Church feels she must make her own both the voice of those who died in past wars and the voice of the living who still bear wounds today, so that their cries may become an appeal for peace and harmony and not a prelude to new conflicts. <a class="fn-ref" href="#orig-note-195">[195]</a></p>
+<h2 data-section="h-05" id="orig-h-05">Cultivating a healthy realism</h2>
+<p class="para-block" data-section="p-218" id="orig-p-218"><span class="para-num">218.</span>We are in need of a healthy realism that avoids both political idealism and cynicism. There is a kind of idealism that, in order to preserve its own worldview, tends to choose facts selectively, distorting and renaming them. Its proponents eventually inhabit a reality constructed to fit their own convictions. Conversely, there is also a debased form of realism that confuses observation with resignation, arguing that since force prevails, it will always prevail. Authentic realism does not give up on changing the world; indeed, it starts by clearly identifying interests, fears, constraints and power dynamics, precisely in order to determine what can be achieved, and the measures needed to achieve it. It does not reduce politics to morality; neither does it surrender to violence. Instead, it seeks viable paths for making peace more than a mere word, through credible institutions, verifiable guarantees, patient negotiations, conflict prevention and the protection of civilians.</p>
+<h2 data-section="h-06" id="orig-h-06">Reviving dialogue</h2>
+<p class="para-block" data-section="p-219" id="orig-p-219"><span class="para-num">219.</span>In order to build the civilization of love, we must engage in dialogue, for this is the primary means of coexistence between people and nations, and it is the alternative to open conflict. On the eve of the Second World War, Pius XII affirmed that nothing is lost with peace, whereas with war everything can be lost. He insisted that people must return to speaking with one another, because a sincere and persevering dialogue always opens up the possibility of an honorable solution. <a class="fn-ref" href="#orig-note-196">[196]</a></p>
+<p class="para-block" data-section="p-220" id="orig-p-220"><span class="para-num">220.</span>Indeed, dialogue is an ordinary part of human life and does not only concern relations between States. It involves acquiring an attitude that seeks to forge bonds of fraternity built on listening, an open demeanor, making time for each other and even wasting time together. For if we experience authentic encounters with others, with those who are different, strangers and migrants, it becomes much more difficult even to imagine war.</p>
+<p class="para-block" data-section="p-221" id="orig-p-221"><span class="para-num">221.</span>At the political level, there is an urgent need to shift from the “culture of power” to a genuine “culture of negotiation,” in which dialogue and diplomacy become the standard means of resolving conflicts. Giorgio La Pira expressed the hope that “the method of war be replaced by the method of peace: the method of negotiation, of encounter, of convergence, that is, the authentically human method!” <a class="fn-ref" href="#orig-note-197">[197]</a> The awareness that all peoples share a common future demands that the “culture of negotiation” become an increasingly shared political and cultural commitment, capable of gradually leading humanity away from the cycle of violence.</p>
+<p class="para-block" data-section="p-222" id="orig-p-222"><span class="para-num">222.</span>To those who have the honor and responsibility of governing, I would like to repeat the words that I spoke at the start of my Pontificate: “The peoples of our world desire peace, and to their leaders I appeal with all my heart: Let us meet, let us talk, let us negotiate! War is never inevitable. Weapons can and must be silenced, for they do not resolve problems but only increase them. Those who make history are the peacemakers, not those who sow seeds of suffering. Our neighbors are not first our enemies, but our fellow human beings; not criminals to be hated, but other men and women with whom we can speak. Let us reject the Manichean notions so typical of that mindset of violence that divides the world into those who are good and those who are evil.” <a class="fn-ref" href="#orig-note-198">[198]</a></p>
+<p class="para-block" data-section="p-223" id="orig-p-223"><span class="para-num">223.</span>In rejecting the mindset of violence, interreligious dialogue plays a decisive role, because at the heart of the great spiritual paths lies a message of peace. <a class="fn-ref" href="#orig-note-199">[199]</a> Whereas those who use the name of God to legitimize terrorism, violence or war betray his true nature, for to fight in the name of religion means attacking religion itself. <a class="fn-ref" href="#orig-note-200">[200]</a> The “spirit of Assisi,” evoked by Saint John Paul II and carried forward by Pope Francis — for example, through his dialogue with the Grand Imam of Al-Azhar — shows that believers can draw upon the most authentic sources of their particular spiritual traditions, where there is no room for “sanctified hatred.”</p>
+<h2 data-section="h-07" id="orig-h-07">The necessity of diplomacy and multilateralism</h2>
+<p class="para-block" data-section="p-224" id="orig-p-224"><span class="para-num">224.</span>In international relations, dialogue is an irreplaceable diplomatic tool for preventing conflicts and rebuilding bonds of trust. Faced with the impulsive broadcasts, aggressive rhetoric and power politics that characterize our time, “the vocation of diplomacy is to foster dialogue with all parties, including those interlocutors considered less ‘convenient’ or not considered legitimized to negotiate.” <a class="fn-ref" href="#orig-note-201">[201]</a> Therefore, every ounce of humility and patience should be employed in order to nurture even the faintest signs of goodwill among parties in conflict, so as to advance the process of peace.</p>
+<p class="para-block" data-section="p-225" id="orig-p-225"><span class="para-num">225.</span>Cyberspace too has become a battleground. Cyberattacks, data manipulation and campaigns of influence, orchestrated with the help of AI, can destabilize entire countries even before open armed conflict erupts. Moreover, in this area, the attribution of responsibility is often uncertain. When it is unclear who carried out an attack, the risk of disproportionate reaction, miscalculation and escalation increases. For this reason, diplomacy must be capable of operating effectively in this new environment, negotiating shared regulations on the use of digital technologies, in order to protect civilians and the most vulnerable from “invisible” yet real forms of violence.</p>
+<p class="para-block" data-section="p-226" id="orig-p-226"><span class="para-num">226.</span>International organizations, particularly the United Nations, are essential instruments for promoting a civilization of love, for they can foster dialogue among nations and promote the peaceful resolution of conflicts, the integral development of peoples, the protection of the most vulnerable, disarmament and the care of creation. Through such efforts, the international community can work to reduce inequalities, defend the rights of refugees and minorities, reallocate resources from military spending to human development and protect our common home. The Holy See supports and accompanies these endeavors, while also recognizing that the current weaknesses of the UN and the international political system reveal the need for profound reforms. This is not simply a question of technical adjustments, for the crisis of convictions and values that also concerns the ethical foundations of nations makes it more difficult to direct multilateralism toward the true common good. <a class="fn-ref" href="#orig-note-202">[202]</a></p>
+<p class="para-block" data-section="p-227" id="orig-p-227"><span class="para-num">227.</span>In the international context, the Holy See’s diplomacy adopts the Gospel’s principle of mercy as a concrete criterion for political action. This is one of the ways in which the Holy See places itself at the service of humanity, thereby appealing to consciences in the name of charity and truth, defending the dignity of every person and speaking up on behalf of the poor, migrants and victims of war. In this way, papal diplomacy expresses the catholicity of the Church and contributes to the building of a civilization of love, where even new technologies can be oriented toward the common good.</p>
+<h2 data-section="h-08" id="orig-h-08">Praying and hoping</h2>
+<p class="para-block" data-section="p-228" id="orig-p-228"><span class="para-num">228.</span>These avenues for exercising responsibility are sustained by prayer, and in turn nourish prayer. Indeed, for each of us, peace primarily comes “from God, God who loves us all, unconditionally.” <a class="fn-ref" href="#orig-note-203">[203]</a> It is a gift given by Jesus to his disciples on the day of Easter: “Peace be with you! It is the peace of the risen Christ. A peace that is unarmed and disarming, humble and persevering.” <a class="fn-ref" href="#orig-note-204">[204]</a> With these words, I greeted the Church and the world on the day of my election to the See of Peter. I wish to repeat them now, and to invite everyone to pray for this gift. Let us never tire of praying for peace and of committing ourselves to achieving it in our relationships and in society.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-187"><strong>[187]</strong> J.R.R. Tolkien, <em>The Lord of the Rings. The Return of the King</em>, Part III, Book Five, Chapter IX, New York 1965, 190.</li>
+<li id="orig-note-188"><strong>[188]</strong> Address to Representatives of the Media (12 May 2025): <em>AAS</em> 117 (2025), 682.</li>
+<li id="orig-note-189"><strong>[189]</strong> Ibid.</li>
+<li id="orig-note-190"><strong>[190]</strong> Saint John Paul II, Message for the 31st World Day of Peace (1 January 1998), 1: <em>AAS</em> 90 (1998), 147.</li>
+<li id="orig-note-191"><strong>[191]</strong> Saint Augustine, <em>Enarrationes in Psalmos</em>, 84, 12: <em>CCSL</em> 39, Turnhout 1956, 1172-1173.</li>
+<li id="orig-note-192"><strong>[192]</strong> Cf. Francis, Encyclical Letter <em>Dilexit Nos</em> (24 October 2024), 22: <em>AAS</em> 116 (2024), 1375-1376.</li>
+<li id="orig-note-193"><strong>[193]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 115: <em>AAS</em> 112 (2020), 1008-1009.</li>
+<li id="orig-note-194"><strong>[194]</strong> Cf. ibid., 261: <em>AAS</em> 112 (2020), 1062.</li>
+<li id="orig-note-195"><strong>[195]</strong> Cf. Saint Paul VI, Address to the 20th General Assembly of the United Nations (4 October 1965): <em>AAS</em> 57 (1965), 878-879.</li>
+<li id="orig-note-196"><strong>[196]</strong> Cf. Pius XII, Radio Message <em>A Grave Hour</em> (24 August 1939): <em>AAS</em> 31 (1939), 334.</li>
+<li id="orig-note-197"><strong>[197]</strong> Giorgio La Pira, <em>Riflessioni sul Concilio</em>. Address of Professor Giorgio La Pira, Mayor of Florence, to the “Guides de France” (Rome, 4 September 1962), Florence 1962, 6.</li>
+<li id="orig-note-198"><strong>[198]</strong> Address to Participants in the Jubilee of Oriental Churches (14 May 2025): <em>AAS</em> 117 (2025), 686.</li>
+<li id="orig-note-199"><strong>[199]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 271: <em>AAS</em> 112 (2020), 1066.</li>
+<li id="orig-note-200"><strong>[200]</strong> Cf. Francis, Appeal for Peace at Assisi for the World Day of Prayer for Peace “Thirst for Peace: Faiths and Cultures in Dialogue” (20 September 2016): <em>AAS</em> 108 (2016), 1124.</li>
+<li id="orig-note-201"><strong>[201]</strong> Francis, Address to Members of the Diplomatic Corps accredited to the Holy See (9 January 2025): <em>AAS</em> 117 (2025), 110.</li>
+<li id="orig-note-202"><strong>[202]</strong> Cf. Francis, Address to the Participants in the 38th Conference of the FAO (20 June 2013): <em>AAS</em> 105 (2013), 616-617.</li>
+<li id="orig-note-203"><strong>[203]</strong> First “Urbi et Orbi” Blessing (8 May 2025): <em>AAS</em> 117 (2025), 660.</li>
+<li id="orig-note-204"><strong>[204]</strong> Ibid.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_011.html" class="pager-btn">← SEC_011</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_013.html" class="pager-btn">SEC_013 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_012</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】Chapter 5-2 — 愛の文明を築く</h1>
+<p class="para-block" data-section="p-210" id="trans-p-210"><span class="para-num">210.</span>絶え間ない紛争状態にある世界を築くことは悪であり、その実態の通りに名指されなければなりません。現状をこのように描き出すことは暗鬱あるいは悲観的に映るかもしれませんが、わたしはそうすることが必要であると考えます。しかし、キリスト教の視点は悪を告発することだけにとどまりません。わたしたちは、父から「天と地の一切の権能」（マタイ28・18）を授けられた、十字架につけられ復活した主の光のうちに歴史を見つめます。わたしたちは現在をあらかじめ定められた宿命とは見なさず、個人的および共同的な回心の機会と見なすのです。さらにわたしたちは、一粒のからし種ほどの小ささから芽を出し、蒔かれれば育ち大きくなる神の国の力を信じています（マルコ4・26‐32参照）。混乱の喧騒がわたしたちを取り囲んでいるあいだも、善は大地から静かに芽生えています。預言者イザヤの言葉にある通りです。「見よ、わたしは新しいことを行う。今や、それが芽生えている。あなたがたはそれを悟らないのか」（イザヤ43・19）。</p>
+<p class="para-block" data-section="p-211" id="trans-p-211"><span class="para-num">211.</span>歴史をより詳しく紐解けば、このことが裏づけられます。どれほど暗い夜にあっても、主は諦めることを拒み、善を行うことに耐え忍び、弱い立場にある人々を守り、和解への道を開く男女を起こしてくださいます。聖人たち、義人たち、そしてしばしば忘れ去られた平和を実現する人々の記憶は、恵みが魔法のように紛争を消し去るのではなく、むしろ悪への能動的な抵抗と、善を行う驚くべき創造性とを吹き込むことをわたしたちに教えています。キリスト者は闇を見つめ、それをありのままに認めつつも、ただ受動的に見つめるだけではありません。なぜなら、キリスト者は光を知っており、闇が光に打ち勝ったことはなく、決して打ち勝つことはできないと理解しているからです（ヨハネ1・5参照）。それゆえ、苦しみが最後の言葉を語っているように見えるときでさえ、キリスト者は善に奉仕し、現実に意味と方向性の双方を与える対神徳としての希望によって支えられるのです。</p>
+<h2 data-section="h-01" id="trans-h-01">わたしたちは皆、自らの役割を果たすことができる</h2>
+<p class="para-block" data-section="p-212" id="trans-p-212"><span class="para-num">212.</span>しかしこの時点で、一つの巧妙な誘惑が頭をもたげるかもしれません。すなわち、問題はあまりにも大きく、わたしたちはあまりにも小さいのだから、自分たちの選択は何の違いも生み出せないという考えです。これは、しばしば現実主義の装いをまとった、体裁のよい諦念にすぎません。たしかに、変化を生み出す力をすべての人が同じだけ持っているわけではありません。統治する者、投資の意思決定を行う者、諸機関を率いる者、研究を行う者、教育する者、情報を生産・提供する者がいる一方で、ただ日々の暮らしを営んでいるだけのように見える人々もいます。しかし、責任から免れている人は一人もいません。わたしたちは皆、それぞれの行動領域を持っており、まさにそこ――ほかのどこでもないその場――において、力の心性を煽るのか（たとえ無関心、冷笑、嘘、あるいは憎しみによってであっても）、それとも平和の心性を守るのか（真理、節度、寄り添い、そしてケアによって）を選択しなければならないのです。</p>
+<p class="para-block" data-section="p-213" id="trans-p-213"><span class="para-num">213.</span>二十世紀のカトリック作家J・R・R・トールキンは、自らの小説の一人の登場人物の言葉を借りて、わたしたちの責任を次のように描きました。「世界のあらゆる潮流を支配するのはわたしたちの役割ではない。わたしたちの役割は、自らが置かれた時代を救うために力の限りを尽くし、自らの知る畑から悪を根こそぎにして、後に生きる人々が耕すための清らかな大地を残すことにある」<a class="fn-ref" href="#trans-note-187">[187]</a>。愛の文明は、ただ一度の華々しい振る舞いから生まれるのではなく、非人間化に対する防波堤となる、小さくとも揺るぎない誠実な行いの総和から生まれるのです。それゆえ、わたしたち一人ひとりがそれぞれの仕方で愛の文明の構築にどのように協力できるのか、いくつかの側面について立ち止まって省察する価値があります。この主題を語り尽くすつもりはありませんが、日常的かつ公的な責任に向けた五つの道を提案したいと思います。すなわち、言葉の武装解除の必要性、正義による平和の構築、被害者の視点に立つこと、健全な現実主義の涵養、そして対話と多国間主義の再興です。</p>
+<h2 data-section="h-02" id="trans-h-02">言葉の武装解除の必要性</h2>
+<p class="para-block" data-section="p-214" id="trans-p-214"><span class="para-num">214.</span>より人間的な文明に向けてわたしたちがなし得る第一の貢献は、自らの言葉に心を配ることです。「言葉を武装解除しよう。そうすれば世界の武装解除を助けることになる」<a class="fn-ref" href="#trans-note-188">[188]</a>。言葉には巨大な力があり、それはわたしたちが日々のやり取りの中で経験している通りです。たとえば、語られた言葉はわたしたちの気分を良くも悪くも変えることができます。「平和はわたしたち一人ひとりから始まります。他者を見る眼差し、他者に耳を傾ける姿勢、他者について語る言葉のうちに始まるのです。この意味で、わたしたちのコミュニケーションのあり方は根本的に重要です。わたしたちは言葉とイメージの戦争に対して『ノー』と言わなければならず、戦争のパラダイムを拒絶しなければなりません」<a class="fn-ref" href="#trans-note-189">[189]</a>。したがってわたしたちは皆、自分が用いる言葉、抱いている偏見、そしてそこに潜む明示的あるいは暗黙の攻撃性について、自らの良心を省みなければなりません。真理を語り、賢明な助言を与え、慰めを必要とする人々を支え、不正義を告発し、声なき人々に声を与えるたびごとに、わたしたちは共通善に貢献する現実の機会を得ているのです。</p>
+<h2 data-section="h-03" id="trans-h-03">正義による平和の構築</h2>
+<p class="para-block" data-section="p-215" id="trans-p-215"><span class="para-num">215.</span>わたしたちは皆、あらゆるレベルにおいて、平和の土台である正義を築くことに貢献できます。わたしたちが求めているのは、いかなる代償を払ってでも紛争がない状態といった単なる見せかけの平和ではなく、正義から生まれる真の平和です。「個人の正義と万人の平和のあいだには、きわめて密接な結びつきが存在する」<a class="fn-ref" href="#trans-note-190">[190]</a>。聖アウグスティヌスは、「正義と平和は抱き合った」（詩編84・11）という詩編の句を注解して次のように記しています。「平和への望みを避ける者は誰もいないが、誰もが正義を実践しようと望むわけではない……しかし、正義と平和は抱き合っており、互いに反目し合ってはいないことを心に留めつつ、正義のわざを行いなさい。なぜあなたは正義に逆らうのか。たとえば、正義はあなたに盗むなと命じているのに、あなたは聞き入れない。姦淫するなと言っているのに、耳を貸さない。自分がしてほしくないことを他者にするな、隣人について自分が言われたくないことを語るなと言っているのに……それゆえ、あなたは平和に到達したいと望むのか。ならば正義を実践しなさい！」<a class="fn-ref" href="#trans-note-191">[191]</a>。正義を求めることに決して倦み疲れないようにしましょう。</p>
+<h2 data-section="h-04" id="trans-h-04">被害者の視点に立つこと</h2>
+<p class="para-block" data-section="p-216" id="trans-p-216"><span class="para-num">216.</span>人間であり続けるために、留保を捨てて立場を明確にしなければならない時があります。ある種の紛争においては、中立にとどまることは不正義であり、単に加担していないと主張するだけでも不十分です。<a class="fn-ref" href="#trans-note-192">[192]</a> 民間人への爆撃、病院や学校、不可欠なインフラへの攻撃、そして子どもたちに及ぶ暴力を目の当たりにするとき、わたしたちは人間性そのものを傷つける醜聞に直面しているのです。それゆえ、抽象的な分析のレベルにとどまることはできません。教皇フランシスコは、苦しむ人々の「傷ついた肉体に触れ」<a class="fn-ref" href="#trans-note-193">[193]</a>、その顔を見つめ、その物語に耳を傾け、その傷を認めるようわたしたちを励ましました。痛ましい出来事には歴史と記憶の双方が必要です。前者は事実を語るために、後者は生きられた経験を証言するためです。</p>
+<p class="para-block" data-section="p-217" id="trans-p-217"><span class="para-num">217.</span>コミュニケーションと教育を通じて被害者の視点と声に場を与えることは、戦争に、そして広くあらゆる形態の暴力に内在する悪の深淵をわたしたちが自覚する助けとなります。それは紛争の常態化を拒み、人間の尊厳が踏みにじられるときに目を背けず、認められ耳を傾けられるという尊厳を被害者に取り戻す助けとなるのです。<a class="fn-ref" href="#trans-note-194">[194]</a> これらの声に注意を払うことは、暴力的な少数派を除けば人類は戦争を望んでいないという確信を強めます。とりわけ教会は、被害者のための生きた記憶の場となることができます。聖パウロ六世が想起させたように、教会は過去の戦争で命を落とした人々の声と、今日もなお傷を負いながら生きている人々の声の双方を自らのものとし、彼らの叫びが新たな紛争の前触れではなく、平和と調和への訴えとなるようにしなければならないと感じているのです。<a class="fn-ref" href="#trans-note-195">[195]</a></p>
+<h2 data-section="h-05" id="trans-h-05">健全な現実主義の涵養</h2>
+<p class="para-block" data-section="p-218" id="trans-p-218"><span class="para-num">218.</span>わたしたちには、政治的理想主義と冷笑主義の双方を退ける健全な現実主義が必要です。自らの世界観を守るために、事実を恣意的に選び取り、歪曲し、言い換える傾向のある理想主義が存在します。その提唱者たちはやがて、自分たちの確信に合うように作り上げられた現実の中に住み着くことになります。反対に、観察を諦念と混同し、力が支配しているのだからこれからもつねに力が支配するだろうと主張する、堕落した形態の現実主義も存在します。真正な現実主義は世界を変えることを諦めません。実際それは、何が達成可能であり、それを達成するためにどのような措置が必要かを見極めるためにこそ、利害、恐怖、制約、そして権力の力学を明確に見据えることから出発します。それは政治を道徳へと還元することもしなければ、暴力に屈服することもしません。むしろ、信頼に足る諸制度、検証可能な保証、忍耐強い交渉、紛争予防、そして民間人の保護を通じて、平和を単なる言葉以上のものにする実行可能な道を模索するのです。</p>
+<h2 data-section="h-06" id="trans-h-06">対話の再興</h2>
+<p class="para-block" data-section="p-219" id="trans-p-219"><span class="para-num">219.</span>愛の文明を築くために、わたしたちは対話に取り組まなければなりません。なぜなら、対話こそ人々と諸国民の共存のための第一の手段であり、公然たる紛争に代わる道だからです。第二次世界大戦の前夜、ピオ十二世は、平和によって失われるものは何もないが、戦争によってはすべてが失われ得ると明言しました。そして、誠実で粘り強い対話はつねに名誉ある解決の可能性を開くがゆえに、人々は再び互いに語り合わなければならないと強く訴えたのです。<a class="fn-ref" href="#trans-note-196">[196]</a></p>
+<p class="para-block" data-section="p-220" id="trans-p-220"><span class="para-num">220.</span>実際、対話は人間生活の日常的な一部であり、国家間の関係だけに関わるものではありません。それは、傾聴、開かれた態度、互いのために時間をつくること、さらには共に時間を惜しまず過ごすことの上に友愛の絆を築こうとする姿勢を身につけることを伴います。なぜなら、他者、異なる人々、見知らぬ人々、そして移住者たちとの真の出会いを経験するならば、戦争を想像することさえはるかに困難になるからです。</p>
+<p class="para-block" data-section="p-221" id="trans-p-221"><span class="para-num">221.</span>政治のレベルでは、「権力の文化」から、対話と外交が紛争解決の標準的な手段となる真の「交渉の文化」へと移行することが急務です。ジョルジョ・ラ・ピーラは、「戦争の方法が平和の方法、すなわち交渉、出会い、収斂の方法、つまり真に人間的な方法によって置き換えられること」<a class="fn-ref" href="#trans-note-197">[197]</a>への希望を表明しました。すべての国民が共通の未来を分かち合っているという自覚は、「交渉の文化」がますます共有された政治的・文化的コミットメントとなり、人類を暴力の連鎖から次第に導き出す力となることを求めています。</p>
+<p class="para-block" data-section="p-222" id="trans-p-222"><span class="para-num">222.</span>統治の名誉と責任を担う人々に対し、わたしは自らの教皇職の始まりに語った言葉を繰り返したいと思います。「世界の諸国民は平和を望んでおり、その指導者たちにわたしは心の底から訴えます。会いましょう、語り合いましょう、交渉しましょう！戦争は決して避けられないものではありません。武器は沈黙させることができますし、沈黙させなければなりません。なぜなら、武器は問題を解決するのではなく、かえって増やすだけだからです。歴史を築くのは平和を実現する人々であって、苦しみの種を蒔く人々ではありません。わたしたちの隣人は第一に敵ではなく、同じ人間であり、憎むべき犯罪者ではなく、わたしたちが語り合うことのできるもう一人の男性であり女性なのです。世界を善人と悪人とに二分する、あの暴力の心性に典型的なマニ教的観念を拒絶しましょう」<a class="fn-ref" href="#trans-note-198">[198]</a>。</p>
+<p class="para-block" data-section="p-223" id="trans-p-223"><span class="para-num">223.</span>暴力の心性を拒絶するにあたり、諸宗教間の対話は決定的な役割を果たします。というのも、偉大な霊的伝統の核心には平和のメッセージが宿っているからです。<a class="fn-ref" href="#trans-note-199">[199]</a> これに対し、テロや暴力、戦争を正当化するために神の名を用いる人々は、神の真の本性を裏切っています。宗教の名において戦うことは、宗教そのものを攻撃することを意味するからです。<a class="fn-ref" href="#trans-note-200">[200]</a> 聖ヨハネ・パウロ二世によって呼び起こされ、教皇フランシスコによって――たとえばアル・アズハルの大イマームとの対話を通じて――受け継がれた「アッシジの精神」は、信者たちが「聖別された憎しみ」の余地などない自らの霊的伝統の最も真正な源泉から汲み出すことができるのを示しています。</p>
+<h2 data-section="h-07" id="trans-h-07">外交と多国間主義の必要性</h2>
+<p class="para-block" data-section="p-224" id="trans-p-224"><span class="para-num">224.</span>国際関係において、対話は紛争を予防し信頼の絆を再構築するための、かけがえのない外交的手段です。現代を特徴づける衝動的な発信、攻撃的なレトリック、権力政治に直面するなかで、「外交の召命は、あまり『都合が良くない』と見なされたり交渉の正当性がないと見なされたりする対話相手を含め、すべての当事者との対話を育むことにあります」<a class="fn-ref" href="#trans-note-201">[201]</a>。それゆえ、平和のプロセスを前進させるために、紛争当事者のあいだにあるどれほど微かな善意の兆しであっても育むよう、あらゆる謙遜と忍耐を傾けなければなりません。</p>
+<p class="para-block" data-section="p-225" id="trans-p-225"><span class="para-num">225.</span>サイバー空間もまた戦場となっています。AIの助けを借りて組織されるサイバー攻撃、データ操作、影響工作は、公然たる武力紛争が勃発する以前から国全体を不安定化させることができます。さらに、この領域では責任の帰属（アトリビューション）がしばしば不確実です。誰が攻撃を実行したかが不明確なとき、不均衡な報復、誤算、そしてエスカレーションのリスクが高まります。このため、外交はこの新しい環境においても実効的に機能できなければならず、「目に見えない」が現実のものである暴力から民間人と最も弱い立場にある人々を守るために、デジタル技術の使用に関する共通の規制を交渉しなければなりません。</p>
+<p class="para-block" data-section="p-226" id="trans-p-226"><span class="para-num">226.</span>国際機関、とりわけ国際連合は、諸国民間の対話を育み、紛争の平和的解決、諸国民の総合的な開発、最も弱い立場にある人々の保護、軍縮、そして被造物のケアを促進できるがゆえに、愛の文明を推進するための不可欠な手段です。こうした取り組みを通じて、国際社会は不平等の是正、難民や少数派の権利の擁護、軍事費から人間開発への資源の再配分、そしてわたしたちの共通の家の保護に向けて働くことができます。聖座はこれらの努力を支持し寄り添う一方で、国連および国際政治システムの現在の弱点が抜本的な改革の必要性を露呈していることも認識しています。これは単なる技術的調整の問題ではありません。諸国家の倫理的基盤にも関わる確信と価値観の危機こそが、多国間主義を真の共通善へと方向づけることをいっそう困難にしているからです。<a class="fn-ref" href="#trans-note-202">[202]</a></p>
+<p class="para-block" data-section="p-227" id="trans-p-227"><span class="para-num">227.</span>国際的な文脈において、聖座の外交は福音のいつくしみの原理を政治的行動の具体的な基準として採用しています。これは聖座が人類への奉仕に身を置く仕方の一つであり、それによって愛徳と真理の名において良心に訴えかけ、すべての人の尊厳を擁護し、貧しい人々、移住者、そして戦争の犠牲者のために声を上げています。このようにして教皇外交は教会の普遍性（カトリシティ）を表現し、新技術さえも共通善へと方向づけられる愛の文明の構築に貢献しているのです。</p>
+<h2 data-section="h-08" id="trans-h-08">祈りと希望</h2>
+<p class="para-block" data-section="p-228" id="trans-p-228"><span class="para-num">228.</span>責任を行使するためのこれらの道筋は祈りによって支えられ、また逆に祈りを養います。実際、わたしたち一人ひとりにとって、平和は何よりもまず「わたしたちすべてを無条件に愛してくださる神から」<a class="fn-ref" href="#trans-note-203">[203]</a>来るものです。それは復活の日にイエスが弟子たちに与えた賜物です。「あなたがたに平和があるように！それは復活されたキリストの平和です。武装しておらず、武装を解かせる平和、謙遜で忍耐強い平和です」<a class="fn-ref" href="#trans-note-204">[204]</a>。ペトロの座に選ばれた日、わたしはこの言葉をもって教会と世界にあいさつしました。今あらためてこの言葉を繰り返し、この賜物のために祈るようすべての人を招きたいと思います。平和のために祈ること、そしてわたしたちの人間関係と社会のうちに平和を実現するために献身することに、決して倦み疲れないようにしましょう。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-187"><strong>[187]</strong> J・R・R・トールキン、『指輪物語――王の帰還（<em>The Lord of the Rings. The Return of the King</em>）』、第3部第5巻第9章、ニューヨーク、1965年、190頁。</li>
+<li id="trans-note-188"><strong>[188]</strong> メディア関係者への演説（2025年5月12日）：<em>AAS</em> 117 (2025), 682。</li>
+<li id="trans-note-189"><strong>[189]</strong> 同上。</li>
+<li id="trans-note-190"><strong>[190]</strong> 聖ヨハネ・パウロ二世、第31回「世界平和の日」メッセージ（1998年1月1日）、1：<em>AAS</em> 90 (1998), 147。（原文の年号誤記「1988」を1998年として記す）</li>
+<li id="trans-note-191"><strong>[191]</strong> 聖アウグスティヌス、『詩編注解（<em>Enarrationes in Psalmos</em>）』、84, 12：<em>CCSL</em> 39、トゥルンハウト、1956年、1172-1173。</li>
+<li id="trans-note-192"><strong>[192]</strong> 参照：フランシスコ、回勅『主はわたしたちを愛された（<em>Dilexit Nos</em>）』（2024年10月24日）、22：<em>AAS</em> 116 (2024), 1375-1376。</li>
+<li id="trans-note-193"><strong>[193]</strong> フランシスコ、回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』（2020年10月3日）、115：<em>AAS</em> 112 (2020), 1008-1009。</li>
+<li id="trans-note-194"><strong>[194]</strong> 参照：同書、261：<em>AAS</em> 112 (2020), 1062。</li>
+<li id="trans-note-195"><strong>[195]</strong> 参照：聖パウロ六世、第20回国連総会での演説（1965年10月4日）：<em>AAS</em> 57 (1965), 878-879。</li>
+<li id="trans-note-196"><strong>[196]</strong> 参照：ピオ十二世、ラジオメッセージ『重大な時（<em>A Grave Hour</em>）』（1939年8月24日）：<em>AAS</em> 31 (1939), 334。</li>
+<li id="trans-note-197"><strong>[197]</strong> ジョルジョ・ラ・ピーラ、『公会議についての省察（<em>Riflessioni sul Concilio</em>）』。フィレンツェ市長ジョルジョ・ラ・ピーラ教授による「ギード・ド・フランス（Guides de France）」への講演（ローマ、1962年9月4日）、フィレンツェ、1962年、6頁。</li>
+<li id="trans-note-198"><strong>[198]</strong> 東方諸教会の聖年参加者への演説（2025年5月14日）：<em>AAS</em> 117 (2025), 686。</li>
+<li id="trans-note-199"><strong>[199]</strong> 参照：フランシスコ、回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』（2020年10月3日）、271：<em>AAS</em> 112 (2020), 1066。</li>
+<li id="trans-note-200"><strong>[200]</strong> 参照：フランシスコ、「平和への渇き――対話する諸宗教と諸文化」世界平和祈祷の日のためのアッシジにおける平和への訴え（2016年9月20日）：<em>AAS</em> 108 (2016), 1124。</li>
+<li id="trans-note-201"><strong>[201]</strong> フランシスコ、聖座駐在外交団への演説（2025年1月9日）：<em>AAS</em> 117 (2025), 110。</li>
+<li id="trans-note-202"><strong>[202]</strong> 参照：フランシスコ、第38回国連食糧農業機関（FAO）総会参加者への演説（2013年6月20日）：<em>AAS</em> 105 (2013), 616-617。</li>
+<li id="trans-note-203"><strong>[203]</strong> 初の「ウルビ・エト・オルビ（ローマと全世界へ）」祝福（2025年5月8日）：<em>AAS</em> 117 (2025), 660。</li>
+<li id="trans-note-204"><strong>[204]</strong> 同上。</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_011.html" class="pager-btn">← SEC_011</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_013.html" class="pager-btn">SEC_013 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_012</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】Chapter 5-2 — 愛の文明を築く</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>前節（<code>SEC_011</code>）で「権力の文化」とAI兵器の暗部を厳しく解剖したのを受け、第5章の後半となる本節（段落210〜228）は、絶望や諦念を乗り越えて<strong>「愛の文明」を具体的に築き上げる実践の処方箋</strong>を提示します。</p>
+<p>「問題は大きすぎ、自分は小さすぎる」という「体裁のよい諦念」を退け、J・R・R・トールキン『指輪物語』の言葉を掲げながら、市民一人ひとりから国際外交・サイバー空間の規制に至る「<strong>日常的かつ公的な責任に向けた5つの道</strong>」を体系化し、最後はレオ14世自身の教皇選出当日の言葉「武装しておらず、武装を解かせる平和」の祈りで第5章を締めくくっています。</p>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>体裁のよい諦念（polite form of resignation）とトールキンの責任論（段落212〜213）</h3>
+<p>「世界の問題は大きすぎて自分には何もできない」という無力感は、現実主義の仮面をかぶった諦念にすぎないと指摘します。そして『指輪物語――王の帰還』におけるガンダルフの言葉（注187）を引き、歴史の潮流すべてを支配することではなく、「<strong>自らの知る畑から悪を根こそぎにして、次世代に清らかな大地を残すこと</strong>」こそが愛の文明を築く誠実な歩みであると励まします。</p>
+<h3>言葉の武装解除（disarm words）（段落214）</h3>
+<p>2025年5月12日のメディア関係者への演説から「<strong>言葉を武装解除しよう。そうすれば世界の武装解除を助けることになる</strong>」を再引用しています。言葉とイメージの戦争に「ノー」を突きつけ、偏見や暗黙の攻撃性を良心に照らして省みることが、平和の第一歩とされます。</p>
+<h3>健全な現実主義（healthy realism）（段落218）</h3>
+<p>現実を歪める「政治的理想主義」と、力の支配に屈する「冷笑主義（堕落した現実主義）」の双方を退ける第三の道です。利害・恐怖・権力力学を冷静に見据えたうえで、信頼できる制度・検証可能な保証・粘り強い交渉を通じて「平和を単なる言葉以上のものにする」実践的態度を指します。</p>
+<h3>サイバー外交とアトリビューション（責任の帰属）（段落225）</h3>
+<p>AIを活用したサイバー攻撃・データ操作・影響工作が、開戦前から国家を不安定化させる現実を直視します。攻撃元の特定（アトリビューション）が不確実なため、誤算や不均衡な報復によるエスカレーションの危険が高まっているとし、<strong>「目に見えない暴力」から民間人を守るデジタル規制の外交交渉</strong>を急務として掲げています。</p>
+<h3>武装しておらず、武装を解かせる平和（unarmed and disarming peace）（段落228）</h3>
+<p>2025年5月8日、教皇レオ14世が選出当日の初祝福（ウルビ・エト・オルビ）で世界に贈った象徴的な言葉です。人間の努力を支え、同時に努力によって養われる「祈りと希望」のうちに、復活したキリストの平和を根づかせることで第5章を結んでいます。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<h3>1. 愛の文明を築く「5つの道」一覧（段落213〜227）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">道筋</th>
+<th style="text-align: left;">該当段落</th>
+<th style="text-align: left;">核となる思想・具体的行動</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. 言葉の武装解除</strong></td>
+<td style="text-align: left;">段落214</td>
+<td style="text-align: left;">言葉とイメージの戦争を拒み、真理を語り、声なき人々に声を与える</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. 正義による平和</strong></td>
+<td style="text-align: left;">段落215</td>
+<td style="text-align: left;">聖アウグスティヌスに倣い、「正義と平和は抱き合う」原則を日常から実践する</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. 被害者の視点に立つ</strong></td>
+<td style="text-align: left;">段落216〜217</td>
+<td style="text-align: left;">不正義への中立を捨て、傷ついた肉体に触れ、被害者の生きた記憶を語り継ぐ</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. 健全な現実主義</strong></td>
+<td style="text-align: left;">段落218</td>
+<td style="text-align: left;">理想主義と冷笑主義を排し、制度・検証・交渉で実行可能な平和を築く</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>5. 対話と多国間主義の再興</strong></td>
+<td style="text-align: left;">段落219〜227</td>
+<td style="text-align: left;">日常の出会い・交渉の文化・諸宗教対話・サイバー外交・国連改革・いつくしみの教皇外交</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 日常の責任から国際秩序・祈りへの展開構造</h3>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;復活の主への希望と回心の機会&quot;] --&gt; B[&quot;体裁のよい諦念の克服（トールキンの畑）&quot;]
+    B --&gt; C[&quot;1.言葉の武装解除&quot;]
+    B --&gt; D[&quot;2.正義による平和&quot;]
+    B --&gt; E[&quot;3.被害者の視点と記憶&quot;]
+    B --&gt; F[&quot;4.健全な現実主義&quot;]
+    B --&gt; G[&quot;5.対話・サイバー外交・多国間主義&quot;]
+    C --&gt; H[&quot;武装しておらず、武装を解かせる平和（祈りと希望）&quot;]
+    D --&gt; H
+    E --&gt; H
+    F --&gt; H
+    G --&gt; H
+</div></div>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>回勅におけるトールキン引用の意義（段落213・注187）</strong>: 教皇の公的回勅でJ・R・R・トールキン『指輪物語』が直接引用されるのは極めて印象的です。引用されたのは『王の帰還』第5巻第9章「最後の評議（The Last Debate）」でガンダルフが語る名台詞であり、AIや戦争という巨大な危機を前に無力感を覚えがちな現代の読者へ、文学的イメージを通じて深い共感を呼びかけています。</li>
+<li><strong>フィレンツェ市長ジョルジョ・ラ・ピーラ（段落221・注197）</strong>: 戦後イタリアの敬虔なカトリック政治家であり、冷戦下で東西対話や地中海平和会議を推進した「聖なる市長」ラ・ピーラ（尊者）の言葉「戦争の方法を交渉・出会い・収斂という真に人間的な方法へ」が引用されています。</li>
+<li><strong>教皇レオ14世の初年（2025年5月）の3つの重要メッセージが結集</strong>: 本節には、2025年5月8日の初祝福（注203・204）、5月12日のメディア関係者への演説（注188・189）、5月14日の東方諸教会聖年演説（注198）という、レオ14世の教皇職の原点を示す3つの発言がすべて織り込まれています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_011.html" class="pager-btn">← SEC_011</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_013.html" class="pager-btn">SEC_013 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

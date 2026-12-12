@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第2章（2）（第59〜81項）の日本語全訳。共通善・財の普遍的用途・補完性・連帯・社会正義の五原理を詳述し、巨大テック企業による事実上の権力、デジタル生態系の世代間正義、監視・差別的アルゴリズム、移住者の権利への適用を示す。">
+  <title>【並列リーダー】第2章（2）— 社会教説の諸原理 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_004</span>
+            <h1 class="header-title">
+              <span class="title-full">第2章（2）— 社会教説の諸原理</span>
+              <span class="title-mobile">SEC_004 第2章（2）— 社会教説の諸原理</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_003.html" class="pager-btn" title="前のセクション">← SEC_003</a>
+            <a href="sec_005.html" class="pager-btn" title="次のセクション">SEC_005 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">共通善の原理</option>
+              <option value="h-02">財の普遍的用途の原理</option>
+              <option value="h-03">補完性の原理</option>
+              <option value="h-04">連帯の原理</option>
+              <option value="h-05">社会正義の原理</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">共通善の原理</option>
+              <option value="h-02">財の普遍的用途の原理</option>
+              <option value="h-03">補完性の原理</option>
+              <option value="h-04">連帯の原理</option>
+              <option value="h-05">社会正義の原理</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_004)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_004)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_004)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_004</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:15:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">5</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 共通善, 補完性, 連帯</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（2）（第59〜81項）の日本語全訳。共通善・財の普遍的用途・補完性・連帯・社会正義の五原理を詳述し、巨大テック企業による事実上の権力、デジタル生態系の世代間正義、監視・差別的アルゴリズム、移住者の権利への適用を示す。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_004</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:15:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">5</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 共通善, 補完性, 連帯</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（2）（第59〜81項）の原文。共通善、財の普遍的用途、補完性、連帯、社会正義という社会教説の五つの基本原理を体系的に示し、特許・アルゴリズム・データ・デジタル生態系や移住者保護へ具体的に適用する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_004</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:15:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">5</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 共通善, 補完性, 社会正義</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（2）（第59〜81項）の読み解きガイド。社会教説の五原理とデジタル・AI領域への対応表、補完性と連帯の相互補完関係、データやアルゴリズムを「普遍的用途の財」と位置づけた革新性、修復的正義と移住者問題を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_004
+title: 【翻訳】第2章（2）— 社会教説の諸原理
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:15:00&quot;
+description: 回勅『Magnifica Humanitas』第2章（2）（第59〜81項）の日本語全訳。共通善・財の普遍的用途・補完性・連帯・社会正義の五原理を詳述し、巨大テック企業による事実上の権力、デジタル生態系の世代間正義、監視・差別的アルゴリズム、移住者の権利への適用を示す。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 共通善
+- 補完性
+- 連帯
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 5
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_004</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 2-2 — The principles of Social Doctrine</h1>
+<h2 data-section="h-01" id="orig-h-01">The principle of the common good</h2>
+<p class="para-block" data-section="p-59" id="orig-p-59"><span class="para-num">59.</span>Recognizing that every man and woman possesses an inalienable dignity, together with rights that no human power can betray or nullify, requires us to shape the way we live together, including our economic and political choices, and the makeup of our cities. From this arises the first major principle of Social Doctrine that I wish to highlight: the common good. We can describe it as the social expression of the dignity recognized in every person. When Benedict XVI referred to the non-negotiable values that the Church must always defend, he included among them “the promotion of the common good.” <a class="fn-ref" href="#orig-note-75">[75]</a> For a Christian, going beyond the narrow confines of one’s own interests and committing oneself, within the limits of one’s ability, to the common good is a non-negotiable value, as is the promotion of life.</p>
+<p class="para-block" data-section="p-60" id="orig-p-60"><span class="para-num">60.</span>The Second Vatican Council affirmed that the common good consists in “the sum total of social conditions which allow people, either as groups or as individuals, to reach their fulfillment more fully and more easily.” <a class="fn-ref" href="#orig-note-76">[76]</a> This definition provides us with a valuable initial reference point, because the common good cannot be reduced to a mere list of conditions or institutions. It is not the sum total of individual benefits, nor the intersection of their particular interests; it is a greater good that belongs to everyone, and it can only be achieved, nurtured and protected by our collective efforts. We can say that social action reaches its fullness when it is directed toward this shared good, just as a person’s moral action finds its fulfillment in the choice of the true good. <a class="fn-ref" href="#orig-note-77">[77]</a></p>
+<p class="para-block" data-section="p-61" id="orig-p-61"><span class="para-num">61.</span>In this sense, we can say that the whole is “greater than the sum of its parts” <a class="fn-ref" href="#orig-note-78">[78]</a> and that, for this very reason, “the mere sum of individual interests is not capable of generating a better world for the whole human family.” <a class="fn-ref" href="#orig-note-79">[79]</a> Indeed, it is an illusion to think that simply pursuing one’s own progress without caring for others is sufficient for contributing to the good of all. This view ignores the inherent and specific value of the common good, which is the result of an “interdependence” <a class="fn-ref" href="#orig-note-80">[80]</a> that creates a network of social good that expands and has an impact on people. The common good is a “plus,” the result of interaction and mutual influence that connects various actions, initiatives, efforts and decisions. If we were to add up the individual goods, we could not explain the existence of this “plus” that transcends them and, at the same time, enriches them.</p>
+<p class="para-block" data-section="p-62" id="orig-p-62"><span class="para-num">62.</span>It is the pursuit of the common good that gives life to a people, understood not as a mere collection of individuals, but as a living reality in which people learn to recognize that they themselves are interconnected and jointly responsible for the <em>res publica</em>. In this sense, every person contributes to the building up of one’s people through “a slow and arduous effort calling for a desire for integration and a willingness to achieve this through the growth of a peaceful and multifaceted culture of encounter.” <a class="fn-ref" href="#orig-note-81">[81]</a> Working together for the common good means having a shared vision. It is clear that there are many ideological and practical differences among people, as well as differing interests and frequent disagreements, but that does not mean it is impossible to engage in dialogue to establish a set of basic agreements that enable the creation of a shared vision, upon which everyone can move forward together.</p>
+<p class="para-block" data-section="p-63" id="orig-p-63"><span class="para-num">63.</span>It is the State’s responsibility to ensure cohesion, unity and the proper organization of civil society, so that the common good can be pursued with everyone’s contribution. In practical terms, this means that public authorities have the delicate duty to “harmonize the different sectoral interests with the requirements of justice,” <a class="fn-ref" href="#orig-note-82">[82]</a> seeking a balance between individual interests and the common good, without leaving behind the most vulnerable. When politics abandons a long-term perspective and reduces itself to short-term calculations or sterile polarizations, then the language of the common good loses credibility, and, at the same time, social inequalities and divisions grow.</p>
+<p class="para-block" data-section="p-64" id="orig-p-64"><span class="para-num">64.</span>This also applies to international politics. As the divide between nations widens, a mentality of confrontation and aggression begins to take hold, and the difficult path toward a more united and fraternal world suffers new and painful setbacks. In this context, speaking of a shared journey toward a more just development for the entire human family “sounds like madness.” <a class="fn-ref" href="#orig-note-83">[83]</a> Yet we must not lose hope. I invite everyone to conceive of ways of cooperating and of more effective international institutions, capable of safeguarding the global common good without compromising the legitimate diversity of peoples and nations. Indeed, the promotion of the common good can never be separated from respect for the right of peoples to exist, to preserve their own identity and to contribute their unique qualities to the family of nations. <a class="fn-ref" href="#orig-note-84">[84]</a> Moreover, any attempt or plan to eliminate or subjugate a nation is gravely immoral and therefore unacceptable.</p>
+<h2 data-section="h-02" id="orig-h-02">The principle of the universal destination of goods</h2>
+<p class="para-block" data-section="p-65" id="orig-p-65"><span class="para-num">65.</span>“Among the numerous implications of the common good, immediate significance is taken on by the principle of the universal destination of goods.” <a class="fn-ref" href="#orig-note-85">[85]</a> First of all, this principle reminds us that the earth’s goods — soil, water, air and natural resources — are given by God to the entire human family to sustain the lives of all, and that every person has an inherent right to the use of such goods, both now and in the future. Saint John Paul II recalled that, “God gave the earth to the whole human race for the sustenance of all its members, without excluding or favoring anyone.” <a class="fn-ref" href="#orig-note-86">[86]</a> Consequently, “it is not in accordance with God’s plan to use this gift in such a way that its benefits accrue solely to a select few.” <a class="fn-ref" href="#orig-note-87">[87]</a> Today, we are called to recognize that this universal destination applies not only to material goods, but also to immaterial and cultural goods.</p>
+<p class="para-block" data-section="p-66" id="orig-p-66"><span class="para-num">66.</span>Certainly there is a right to private property, which has its own specific meaning and purpose, yet it is always subordinate to the universal destination of goods. According to John Paul II, this subordination is the golden rule of social conduct and the “first principle of the whole ethical and social order.” <a class="fn-ref" href="#orig-note-88">[88]</a> In the Church’s tradition, property has been viewed as a means of protecting and managing goods so that they may better serve the common good. Since “the Christian tradition has never recognized the right to private property as absolute or inviolable,” <a class="fn-ref" href="#orig-note-89">[89]</a> its social function must not be considered a mere theological opinion, but a doctrine of the Church, already present in Sacred Scripture and in the writings of the Church Fathers. For this reason, Pope Francis reminded us that solidarity, when lived out in its fullest sense, also means “to restore to the poor what belongs to them.” <a class="fn-ref" href="#orig-note-90">[90]</a></p>
+<p class="para-block" data-section="p-67" id="orig-p-67"><span class="para-num">67.</span>Today, among the goods that are universally intended for everyone, we must also include new forms of property, such as patents, algorithms, digital platforms, technological infrastructure and data. In a context where the wealth of nations depends increasingly on knowledge and technology, when these goods remain concentrated in the hands of a few, without adequate forms of sharing and access, a new imbalance is created that contradicts the universal destination of goods. In turn, it widens the gap between the included and the excluded, between those who can participate in the digital revolution and those who remain on the margins. Furthermore, care for our common home and our responsibility toward the poor and future generations require that the use of the goods of creation and the new possibilities offered by technology be regulated in such a way as to respect the environment, avoid waste and prevent new forms of exploitation.</p>
+<h2 data-section="h-03" id="orig-h-03">The principle of subsidiarity</h2>
+<p class="para-block" data-section="p-68" id="orig-p-68"><span class="para-num">68.</span>The principle of subsidiarity stems from the very same understanding of the human person that has guided our reflection on dignity and the common good. If every woman and man is called to take ownership of his or her own life and to contribute to the formation of society, then social institutions must also respect and support this responsibility. The Social Doctrine of the Church refers to subsidiarity as the principle according to which the role of individuals, families, local communities and intermediary organizations should not be supplanted by higher-level authorities. Moreover, higher-level institutions must recognize, protect and promote the freedom and creativity of lower-level entities, coordinating their contributions so that they can cooperate effectively for the common good. <a class="fn-ref" href="#orig-note-91">[91]</a></p>
+<p class="para-block" data-section="p-69" id="orig-p-69"><span class="para-num">69.</span>Starting with Leo XIII and the beginnings of modern social teaching, the Church has insisted that neither the individual nor the family should be subsumed by the State, but should be allowed to act freely, as far as possible, without harming the common good. <a class="fn-ref" href="#orig-note-92">[92]</a> Saint John Paul II took up and developed this perspective, noting that the political community is at the service of civil society and that the State must protect the common good, intervening when necessary, but without permanently supplanting the responsibilities of intermediary organizations and social institutions. <a class="fn-ref" href="#orig-note-93">[93]</a> Subsidiarity does not justify the State’s disengagement, but rather guides its actions. Indeed, public intervention is necessary precisely to enable all social actors to fulfill their mission without being stifled. It is the responsibility of the political community to create the conditions that allow individuals, families, associations and intermediary organizations to fulfil their mission in society, without being replaced or reduced to mere facilitators. <a class="fn-ref" href="#orig-note-94">[94]</a></p>
+<p class="para-block" data-section="p-70" id="orig-p-70"><span class="para-num">70.</span>This principle encourages us to move beyond any form of paternalistic or welfare-based management of societal life, but instead to promote a culture of shared responsibility in a State that values citizens’ initiative, and a civil society capable of forging bonds and mobilizing energies in the service of the common good. In accordance with the principle of subsidiarity, decisions are made at the closest level possible to the persons involved, thereby fostering community life and avoiding people being presented with decisions that have already been taken. In this way people can participate in the decision-making process. When families, associations, local communities, volunteer organizations and those in the so-called “third sector” are recognized and supported, social life becomes more accessible to people, services become more attuned to real needs, and solutions are more creative and respectful of the dignity of each person. <a class="fn-ref" href="#orig-note-95">[95]</a></p>
+<p class="para-block" data-section="p-71" id="orig-p-71"><span class="para-num">71.</span>The principle of subsidiarity applies especially in the context of the digital revolution. Here, the highest level is not the State, but rather major economic and technological actors that exercise de facto power over the conditions of everyday life. This level, which monopolizes expertise, data and decision-making authority, involves companies and platforms that define conditions for access, rules of visibility, forms of interaction, and even economic opportunities. The principle of subsidiarity requires that such processes not be imposed from above in an opaque and unilateral manner, but instead be directed toward the common good with transparency, accountability and meaningful forms of participation (including independent checks, transparency regarding algorithms, equitable access to data and avenues for recourse). <a class="fn-ref" href="#orig-note-96">[96]</a></p>
+<p class="para-block" data-section="p-72" id="orig-p-72"><span class="para-num">72.</span>In this context, States and transnational institutions are called to ensure fair rules and effective safeguards, so that local communities, intermediary organizations, schools, universities, religious institutions and associations have a voice and can contribute to the discernment of choices that affect people’s daily lives, such as employment, access to services, data management and digital environments. When it comes to decisions regarding economic flows and digital platforms, as well as the governance of data and algorithms, we cannot allow a handful of actors to dictate these processes on their own; instead, we must build forms of cooperation that respect the various levels of the global community and make them jointly responsible for the common good. <a class="fn-ref" href="#orig-note-97">[97]</a></p>
+<h2 data-section="h-04" id="orig-h-04">The principle of solidarity</h2>
+<p class="para-block" data-section="p-73" id="orig-p-73"><span class="para-num">73.</span>Having considered the common good and subsidiarity, I would like to reflect on the principle of solidarity. This emerges from a vision of the human person generated by faith, namely that every human being is created in the image of God and is part of a network of relationships that bind him or her to others, to specific populations and to creation. Saint Paul VI observed that the obligations of solidarity, justice and charity are rooted in the human and supernatural fraternal bonds that unite individuals and populations. <a class="fn-ref" href="#orig-note-98">[98]</a> Fraternity is not merely an aspiration of believers, but is a social and political reality to be embodied in communal choices and endeavors. Solidarity, then, is the concrete recognition that the future of each individual is connected to the future of all; indeed, “no one is saved alone.” <a class="fn-ref" href="#orig-note-99">[99]</a> The close link between subsidiarity and solidarity thereby becomes evident. It is thus clear that there is an intimate link between subsidiarity and solidarity. When subsidiarity is not linked to solidarity, it ends up becoming merely the protection of particular interests; when solidarity is not supported by subsidiarity, it degenerates into a form of welfare that does not foster responsibility. <a class="fn-ref" href="#orig-note-100">[100]</a> This interconnectedness also pertains to the responsibility of authentic participation. Solidarity is expressed when each person, both individually and collectively, takes part in the life of the community — by staying informed, engaging with others, making their voice heard and contributing to public decisions and choices — while also assuming real responsibility so that the common good is achieved through shared decision-making.</p>
+<p class="para-block" data-section="p-74" id="orig-p-74"><span class="para-num">74.</span>In many areas, we are already experiencing a kind of “<em>de facto</em> solidarity,” for our lives are intertwined; digital networks connect people and communities across the world in real time, and global economies and communications mean that events in one place have a far-reaching impact. This network of relationships, however, only constitutes solidarity in the fullest sense of the word when it becomes a conscious choice. Faith invites us to see this reality as a call: we are not merely neighbors to one another, but entrusted to each other, so that each of us may take responsibility, as best we can, for the lives and wounds of our brothers and sisters. Solidarity arises precisely when we decide not to remain indifferent to what happens to our neighbor but instead to transform unavoidable bonds — economic, cultural and technological — into paths of sharing, cooperation and mutual care, embracing the idea of “thinking and acting in terms of community.” <a class="fn-ref" href="#orig-note-101">[101]</a></p>
+<p class="para-block" data-section="p-75" id="orig-p-75"><span class="para-num">75.</span>The Church’s social teaching emphasizes that solidarity is both a principle and a virtue. As a principle, it expresses the objective order of relationships among individuals, groups and peoples, pointing to an awareness of interdependence whereby the good of each person depends on the good of others. As a virtue, it requires a “firm and persevering determination” <a class="fn-ref" href="#orig-note-102">[102]</a> to strive for the common good, with particular attention to those most in need. Pope Francis noted that solidarity is “a way of making history” <a class="fn-ref" href="#orig-note-103">[103]</a> that creates communities and not just masses of individuals. For this reason, it requires a modest and shared way of life, the ability to forego immediate benefits in order to create opportunities for others in the future, and a willingness to challenge habits and privileges — including those related to digital consumption and the use of technology — when they prevent others from living with dignity.</p>
+<p class="para-block" data-section="p-76" id="orig-p-76"><span class="para-num">76.</span>In a world marked by increasingly close connections between people, communities and nations, solidarity also takes on a global dimension. Benedict XVI strongly emphasized the link between development, justice and responsibility toward future generations, stating that authentic development requires solidarity and inter-generational justice, <a class="fn-ref" href="#orig-note-104">[104]</a> as well as an awareness of the bonds that unite us to the natural environment. Today, this responsibility also extends to digital and information infrastructure. Like the natural environment, the “digital ecosystem” can be preserved or exploited, shared or monopolized. Solidarity demands that decisions regarding data, algorithms, platforms and artificial intelligence take into account not only the immediate benefit for a few, but also the impact on all peoples and on future generations.</p>
+<h2 data-section="h-05" id="orig-h-05">The principle of social justice</h2>
+<p class="para-block" data-section="p-77" id="orig-p-77"><span class="para-num">77.</span>For the Christian community, social justice is a concrete way of following Jesus and remaining faithful to the Gospel. In the New Testament, Jesus proclaims the “good news to the poor” (Lk 4:18) and identifies himself with the lowly, the sick, the imprisoned and strangers (cf. Mt 25:31-46). He thus teaches us that justice is born from, and fulfilled in, fraternity, because the way we approach and relate to the least among us becomes, in concrete terms, the measure of our relationship with God and with our brothers and sisters. Justice, however, concerns not only the behavior of individuals, but also the way in which the structures of society are conceived and organized. In this regard, the Second Vatican Council reminds us that every institution is called to serve the human person and his or her dignity. <a class="fn-ref" href="#orig-note-105">[105]</a> Social justice is, therefore, characterized by the capacity of a social, economic and political order to allow everyone — particularly the weakest — to live a truly dignified life, without leaving anyone behind.</p>
+<p class="para-block" data-section="p-78" id="orig-p-78"><span class="para-num">78.</span>The recent Magisterium has insisted that social justice begins with the least among us. Saint John Paul II spoke of a preferential option for the poor <a class="fn-ref" href="#orig-note-106">[106]</a> that must guide both personal and societal choices, while Pope Francis denounced a “‘throw away’ culture” <a class="fn-ref" href="#orig-note-107">[107]</a> that generates ever new forms of exclusion. From this perspective, social justice requires us to look at individuals and communities, starting with the most vulnerable: the poor, migrants, refugees, internally displaced persons, victims of violence and people living in urban or existential peripheries.</p>
+<p class="para-block" data-section="p-79" id="orig-p-79"><span class="para-num">79.</span>The idea of “social justice” helps us recognize that injustices do not arise solely from the wrong choices of individuals, but also from structures, mechanisms and economic and cultural systems that produce inequality almost automatically. Saint John Paul II spoke in this vein of structures of sin <a class="fn-ref" href="#orig-note-108">[108]</a> that oppose God’s will and require a commitment to personal and social conversion. In this perspective, justice is not merely about the fairer distribution of resources or the correction of current injustices, but also assumes a restorative dimension. It aims to mend broken bonds and reintegrate those who have been excluded, taking into account the wounds caused by injustices, such as wars, colonialism, racial or gender discrimination, violence against entire peoples and exploitation. This may include restoring dignity and a voice to those who have been ignored, fostering processes of healing for collective memory, opposing discriminatory laws and practices, and providing concrete support to those who still bear the consequences of wrongs suffered in the past.</p>
+<p class="para-block" data-section="p-80" id="orig-p-80"><span class="para-num">80.</span>In this day and age, social justice must also grapple with the environment shaped by digital technologies. The spread of global networks, platforms and artificial intelligence systems is changing the way we obtain information, communicate and access services. Justice demands that we prevent the emergence of new forms of exclusion and deprivation of freedoms: individuals and peoples hindered or denied access to basic technologies, communities exposed to invasive surveillance and social groups penalized by opaque algorithms that perpetuate prejudice and discrimination. In the digital age, a just social order guarantees everyone equal access to opportunities, protects the youngest and weakest members of society, combats hate and misinformation and subjects the use of data and technology to public oversight, so that the guiding principle is not solely profit but the dignity of every person and the common good of all people.</p>
+<p class="para-block" data-section="p-81" id="orig-p-81"><span class="para-num">81.</span>A litmus test for social justice today is the treatment of migrants, refugees and those forced to move due to poverty, violence, climate change and environmental disasters. The way a society treats them reveals whether its sense of justice is driven by fear or by the spirit of fraternity. Pope Francis urged us to see migrants not simply as a problem to be managed, but as a living image of the People of God on the move. <a class="fn-ref" href="#orig-note-109">[109]</a> They are people with dignity, resources and dreams, who have the right to be treated with respect and to ask to become active members of the societies that welcome them. Social justice in this area entails at least two complementary commitments. On the one hand, this means protecting the rightful hopes of those forced to leave by ensuring safe and legal routes, dignified conditions for receiving them, and genuine pathways to integration. On the other hand, it means promoting the right to remain in one’s homeland in peace and security by addressing the root causes that force people to migrate, including those linked to economic injustices and the climate crisis. When these rights are respected, migration can become an opportunity for encounter and mutual enrichment among peoples.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-75"><strong>[75]</strong> Benedict XVI, Apostolic Exhortation <em>Sacramentum Caritatis</em> (22 February 2007), 83: AAS 99 (2007), 169.</li>
+<li id="orig-note-76"><strong>[76]</strong> Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 26: AAS 58 (1966), 1046-1047.</li>
+<li id="orig-note-77"><strong>[77]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 164.</li>
+<li id="orig-note-78"><strong>[78]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 235: AAS 105 (2013), 1115.</li>
+<li id="orig-note-79"><strong>[79]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 105: AAS 112 (2020), 1005.</li>
+<li id="orig-note-80"><strong>[80]</strong> Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 38: AAS 80 (1988), 564.</li>
+<li id="orig-note-81"><strong>[81]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 220: AAS 105 (2013), 1110.</li>
+<li id="orig-note-82"><strong>[82]</strong> Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 169.</li>
+<li id="orig-note-83"><strong>[83]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 16: AAS 112 (2020), 974.</li>
+<li id="orig-note-84"><strong>[84]</strong> Cf. Saint John Paul II, Address to the 50th General Assembly of the United Nations (5 October 1995), 8: <em>Insegnamenti di Giovanni Paolo II</em>, vol. XVIII/2, 735.</li>
+<li id="orig-note-85"><strong>[85]</strong> Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 171.</li>
+<li id="orig-note-86"><strong>[86]</strong> Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 31: AAS 83 (1991), 831.</li>
+<li id="orig-note-87"><strong>[87]</strong> Saint John Paul II, Homily during the Mass celebrated for farmers at Recife (7 July 1980), 4: AAS 72 (1980), 926.</li>
+<li id="orig-note-88"><strong>[88]</strong> Saint John Paul II, Encyclical Letter <em>Laborem Exercens</em> (14 September 1981), 19: AAS 73 (1981), 626.</li>
+<li id="orig-note-89"><strong>[89]</strong> Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 93: AAS 107 (2015), 884; cf. Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 120: AAS 112 (2020), 1010.</li>
+<li id="orig-note-90"><strong>[90]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 189: AAS 105 (2013), 1099.</li>
+<li id="orig-note-91"><strong>[91]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 187.</li>
+<li id="orig-note-92"><strong>[92]</strong> Cf. Leo XIII, Encyclical Letter <em>Rerum Novarum</em> (15 May 1891), 26: ASS 23 (1890-1891), 656.</li>
+<li id="orig-note-93"><strong>[93]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 11: AAS 83 (1991), 806-807.</li>
+<li id="orig-note-94"><strong>[94]</strong> Cf. ibid.</li>
+<li id="orig-note-95"><strong>[95]</strong> Cf. ibid., 48: AAS 83 (1991), 852-854.</li>
+<li id="orig-note-96"><strong>[96]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 169: AAS 112 (2020), 1028.</li>
+<li id="orig-note-97"><strong>[97]</strong> Cf. ibid., 168: AAS 112 (2020), 1027-1028.</li>
+<li id="orig-note-98"><strong>[98]</strong> Cf. Saint Paul VI, Encyclical Letter <em>Populorum Progressio</em> (26 March 1967), 17: AAS 59 (1967), 265-266.</li>
+<li id="orig-note-99"><strong>[99]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 32 and 54: AAS 112 (2020), 980 and 988.</li>
+<li id="orig-note-100"><strong>[100]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 58: AAS 101 (2009), 693-694.</li>
+<li id="orig-note-101"><strong>[101]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 116: AAS 112 (2020), 1009.</li>
+<li id="orig-note-102"><strong>[102]</strong> Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 38: AAS 80 (1988), 564.</li>
+<li id="orig-note-103"><strong>[103]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 116: AAS 112 (2020), 1009.</li>
+<li id="orig-note-104"><strong>[104]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 48: AAS 101 (2009), 685.</li>
+<li id="orig-note-105"><strong>[105]</strong> Cf. Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 25: AAS 58 (1966), 1045-1046.</li>
+<li id="orig-note-106"><strong>[106]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 42: AAS 80 (1988), 572-574.</li>
+<li id="orig-note-107"><strong>[107]</strong> Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 53: AAS 105 (2013), 1042.</li>
+<li id="orig-note-108"><strong>[108]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 36-37: AAS 80 (1988), 561-564.</li>
+<li id="orig-note-109"><strong>[109]</strong> Cf. Francis, Message for the 110th World Day of Migrants and Refugees (29 September 2024): AAS 116 (2024), 735.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_003.html" class="pager-btn">← SEC_003</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_005.html" class="pager-btn">SEC_005 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_004</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第2章（2）— 社会教説の諸原理</h1>
+<h2 data-section="h-01" id="trans-h-01">共通善の原理</h2>
+<p class="para-block" data-section="p-59" id="trans-p-59"><span class="para-num">59.</span>すべての男女が譲渡不可能な尊厳と、いかなる人間の権力も裏切ったり無効にしたりすることのできない権利とを有していると認めることは、経済的・政治的選択や都市のあり方を含め、わたしたちが共に生きるあり方を形づくることを要請します。ここから、わたしが強調したい社会教説の第一の主要原理、すなわち<strong>共通善</strong>が生まれます。共通善は、一人ひとりの人格に認められた尊厳の社会的表現と言うことができます。ベネディクト16世は、教会が常に擁護しなければならない「譲歩できない価値」に言及した際、そのなかに「共通善の促進」<a class="fn-ref" href="#trans-note-75">[75]</a> を含められました。キリスト者にとって、自らの狭い利害の枠を超え、自分の力の及ぶ範囲で共通善に献身することは、いのちの促進と同様に譲歩できない価値なのです。</p>
+<p class="para-block" data-section="p-60" id="trans-p-60"><span class="para-num">60.</span>第2バチカン公会議は、共通善とは「集団であれ個人であれ、人々がより十全かつより容易に自らの完成に達することを可能にする社会的諸条件の総体」<a class="fn-ref" href="#trans-note-76">[76]</a> であると述べました。この定義は貴重な出発点を与えてくれます。なぜなら、共通善は単なる条件や制度の寄せ集めに還元することはできないからです。それは個人の利益の総和でも、個別の利害の重なり合う部分でもありません。それはすべての人に属するより大いなる善であり、わたしたちの共同の努力によってのみ達成され、育まれ、守られるものなのです。個人の道徳的行為が真の善の選択において完成を見いだすように、社会的行為はこの共有された善へと向けられるときにその充満に達すると言えます <a class="fn-ref" href="#trans-note-77">[77]</a>。</p>
+<p class="para-block" data-section="p-61" id="trans-p-61"><span class="para-num">61.</span>この意味において、全体は「部分の総和よりも大きい」<a class="fn-ref" href="#trans-note-78">[78]</a> と言うことができ、まさにそれゆえに「個人の利害の単なる総和は、全人類家族にとってより良い世界を生み出すことができない」<a class="fn-ref" href="#trans-note-79">[79]</a> のです。実際、他者を顧みることなくただ自分の進歩だけを追求すればすべての人の善に貢献できると考えるのは幻想です。こうした見方は、広がりながら人々に影響を及ぼす社会的善のネットワークを生み出す「相互依存」<a class="fn-ref" href="#trans-note-80">[80]</a> の結果である共通善固有の特別な価値を見落としています。共通善とは一つの「プラス（付加価値）」であり、さまざまな行動、イニシアティブ、努力、決定を結びつける相互作用と相互影響の結実なのです。仮に個々人の善を足し合わせたとしても、それらを超越しつつ同時にそれらを豊かにするこの「プラス」の存在を説明することはできないでしょう。</p>
+<p class="para-block" data-section="p-62" id="trans-p-62"><span class="para-num">62.</span>共通善の追求こそが、単なる個人の寄せ集めとしてではなく、人々が互いに結びつき公共の事柄（<em>res publica</em>）に対して共同の責任を負っていると認識することを学ぶ生きた現実としての「民」に、いのちを吹き込むのです。この意味で、すべての人は「統合への願いと、平和で多面的な出会いの文化の成長を通じてそれを達成しようとする意志を求める、緩やかで骨の折れる努力」<a class="fn-ref" href="#trans-note-81">[81]</a> によって、自らの民を築き上げることに貢献します。共通善のために共に働くとは、共有されたビジョンをもつことを意味します。人々のあいだに多くのイデオロギー的・実践的な違いや、異なる利害、頻繁な意見の対立があることは明らかですが、だからといって、すべての人が共に前進していく土台となる共有されたビジョンを創り出すための一連の基本合意を、対話によって確立することが不可能になるわけではありません。</p>
+<p class="para-block" data-section="p-63" id="trans-p-63"><span class="para-num">63.</span>すべての人の貢献によって共通善が追求されるよう、市民社会の結束、一致、適切な組織化を保障することは国家の責任です。実践的に言えば、公的権威には、最も脆弱な人々を置き去りにすることなく個人の利益と共通善の均衡を図りつつ、「さまざまな分野の利害を正義の要請と調和させる」<a class="fn-ref" href="#trans-note-82">[82]</a> という繊細な務めがあります。政治が長期的な視野を放棄し、目先の計算や不毛な分極化に堕してしまうとき、共通善の言葉は信頼性を失い、同時に社会的不平等と分断が拡大していくのです。</p>
+<p class="para-block" data-section="p-64" id="trans-p-64"><span class="para-num">64.</span>これは国際政治にも当てはまります。国家間の隔たりが広がるにつれ、対立と攻撃のメンタリティが根を下ろし始め、より一致し友愛に満ちた世界へ向かう困難な歩みは、新たな痛ましい後退を強いられます。こうした状況のなかで、全人類家族のためのより公正な開発へ向けて共に歩むことを語るのは、「狂気のように聞こえる」<a class="fn-ref" href="#trans-note-83">[83]</a> かもしれません。それでもわたしたちは希望を失ってはなりません。わたしはすべての人に対し、諸民族と諸国家の正当な多様性を損なうことなく地球規模の共通善を守りうる協力のあり方と、より実効的な国際機関を構想するよう呼びかけます。実際、共通善の促進は、諸民族が存在し、自らのアイデンティティを守り、国際社会の家族に独自の資質をもって貢献する権利の尊重と、決して切り離すことはできません <a class="fn-ref" href="#trans-note-84">[84]</a>。さらに、ある民族を抹殺したり従属させたりしようとするいかなる試みや計画も、重大な不道徳であり、それゆえ決して受け入れられないのです。</p>
+<h2 data-section="h-02" id="trans-h-02">財の普遍的用途の原理</h2>
+<p class="para-block" data-section="p-65" id="trans-p-65"><span class="para-num">65.</span>「共通善の数多くの含意のなかでも、直ちに重要な意義を帯びるのが、<strong>財の普遍的用途の原理</strong>である」<a class="fn-ref" href="#trans-note-85">[85]</a>。この原理は何よりもまず、大地の財――土壌、水、空気、天然資源――はすべての人のいのちを支えるために神から全人類家族に与えられたものであり、すべての人は現在においても将来においても、それらの財を用いる固有の権利をもっていることを思い起こさせます。聖ヨハネ・パウロ2世は、「神は誰をも排除せず、誰をも偏愛することなく、そのすべての構成員を養うために全人類に大地を与えられた」<a class="fn-ref" href="#trans-note-86">[86]</a> と述べられました。したがって、「その恩恵が選ばれたごく少数の人々だけに帰するような仕方でこの賜物を用いることは、神の計画に沿うものではない」<a class="fn-ref" href="#trans-note-87">[87]</a> のです。今日、わたしたちは、この普遍的用途が物質的な財だけでなく、無形の財や文化的な財にも適用されることを認識するよう求められています。</p>
+<p class="para-block" data-section="p-66" id="trans-p-66"><span class="para-num">66.</span>確かに私有財産権には固有の意味と目的がありますが、それは常に財の普遍的用途に従属します。ヨハネ・パウロ2世によれば、この従属こそが社会行動の黄金律であり、「倫理的・社会的秩序全体の第一原理」<a class="fn-ref" href="#trans-note-88">[88]</a> なのです。教会の伝統において、財産は財が共通善によりよく奉仕できるように守り管理するための手段と見なされてきました。「キリスト教の伝統は、私有財産権を絶対的または不可侵なものとして認めたことは一度もない」<a class="fn-ref" href="#trans-note-89">[89]</a> ため、その社会的機能は単なる神学的見解ではなく、すでに聖書および教父たちの著作に現れている教会の教義と見なされなければなりません。それゆえ教皇フランシスコは、連帯を最も十全な意味で生きるとは、「貧しい人々に本来彼らのものであるものを返すこと」<a class="fn-ref" href="#trans-note-90">[90]</a> でもあると思い起こされました。</p>
+<p class="para-block" data-section="p-67" id="trans-p-67"><span class="para-num">67.</span>今日、すべての人に普遍的に向けられた財のなかに、わたしたちは特許、アルゴリズム、デジタル・プラットフォーム、技術インフラ、データといった新しい形態の財産も含めなければなりません。国家の富がますます知識と技術に依存する状況にあって、これらの財が適切な共有とアクセスのかたちを欠いたまま少数の手に集中し続けるならば、財の普遍的用途に反する新たな不均衡が生じます。そしてそれは、包摂される者と排除される者、デジタル革命に参加できる者と周縁に取り残される者との格差を広げてしまいます。さらに、わたしたちの共通の家への配慮と、貧しい人々および将来世代に対する責任は、被造界の財と技術がもたらす新たな可能性の利用を、環境を尊重し、浪費を避け、新たな形態の搾取を防ぐように規制することを要請しているのです。</p>
+<h2 data-section="h-03" id="trans-h-03">補完性の原理</h2>
+<p class="para-block" data-section="p-68" id="trans-p-68"><span class="para-num">68.</span><strong>補完性の原理</strong>は、尊厳と共通善に関するわたしたちの省察を導いてきたのとまさに同じ人間理解から生まれます。すべての男女が自らの人生の主体となり、社会の形成に貢献するよう招かれているのであれば、社会諸制度もまたこの責任を尊重し支えなければなりません。教会の社会教説は、個人、家族、地域共同体、中間団体の役割を上位の権威が奪って代替してはならないという原理を「補完性」と呼んでいます。さらに上位の諸制度は、下位の諸主体の自由と創造性を認め、保護し、促進し、彼らが共通善のために効果的に協力できるようその貢献を調整しなければなりません <a class="fn-ref" href="#trans-note-91">[91]</a>。</p>
+<p class="para-block" data-section="p-69" id="trans-p-69"><span class="para-num">69.</span>レオ13世および近代的社会教説の始まり以来、教会は、個人も家族も国家に吸収されてはならず、共通善を損なわない限り、できる限り自由に行動することが許されるべきであると主張してきました <a class="fn-ref" href="#trans-note-92">[92]</a>。聖ヨハネ・パウロ2世はこの視点を受け継ぎ発展させ、政治共同体は市民社会に奉仕するものであり、国家は共通善を守るために必要なときには介入しなければならないが、中間団体や社会諸制度の責任を恒久的に代替してはならないと述べられました <a class="fn-ref" href="#trans-note-93">[93]</a>。補完性は国家の無関与を正当化するものではなく、むしろ国家の行動を方向づけるものです。実際、公的介入が必要なのは、まさにすべての社会的行為者が抑圧されることなく自らの使命を果たせるようにするためなのです。個人、家族、諸団体、中間団体が、取って代わられたり単なる下請け的存在に貶められたりすることなく、社会のなかで自らの使命を果たせる条件を整えることこそ、政治共同体の責任です <a class="fn-ref" href="#trans-note-94">[94]</a>。</p>
+<p class="para-block" data-section="p-70" id="trans-p-70"><span class="para-num">70.</span>この原理は、社会生活におけるいかなる形態の温情主義的・恩恵的な管理をも乗り越え、市民のイニシアティブを重んじる国家と、絆を築き共通善への奉仕へと活力を結集できる市民社会とのあいだに、共同責任の文化を育むようわたしたちを促します。補完性の原理に従えば、決定は当事者にできる限り近いレベルで下され、それによって共同体生活が育まれ、すでに下された決定を人々に一方的に押しつける事態が避けられます。こうして人々は意思決定プロセスに参加することができるのです。家族、諸団体、地域共同体、ボランティア組織、そしていわゆる「サード・セクター（非営利・市民活動部門）」が認められ支えられるとき、社会生活は人々にとってより身近なものとなり、サービスは現実のニーズによりよく即したものとなり、解決策はより創造的で一人ひとりの尊厳を尊重するものとなります <a class="fn-ref" href="#trans-note-95">[95]</a>。</p>
+<p class="para-block" data-section="p-71" id="trans-p-71"><span class="para-num">71.</span>補完性の原理は、とりわけデジタル革命の文脈において重要な適用をみます。ここでは、最上位のレベルは国家ではなく、日常生活の諸条件に対して事実上の権力を行使する巨大な経済的・技術的主体です。専門知識、データ、意思決定権を独占するこのレベルには、アクセスの条件、可視性のルール、相互作用の形態、さらには経済的機会までも規定する企業やプラットフォームが含まれます。補完性の原理は、このようなプロセスが不透明かつ一方的に上から押しつけられるのではなく、透明性、説明責任、および有意義な参加のかたち（独立した監査、アルゴリズムの透明性、データへの公正なアクセス、救済手段を含む）を伴って共通善へと方向づけられることを要請します <a class="fn-ref" href="#trans-note-96">[96]</a>。</p>
+<p class="para-block" data-section="p-72" id="trans-p-72"><span class="para-num">72.</span>この文脈において、国家および超国家的諸機関は、公正なルールと実効的な安全策を保障するよう招かれています。それは、地域共同体、中間団体、学校、大学、宗教機関、諸団体が発言権をもち、雇用、サービスへのアクセス、データ管理、デジタル環境といった人々の日常生活に影響を及ぼす選択の識別に貢献できるようにするためです。経済の流れやデジタル・プラットフォーム、さらにはデータとアルゴリズムのガバナンスに関する決定について、ごく一握りの主体だけでそれらのプロセスを左右させることは許されません。むしろわたしたちは、国際社会のさまざまなレベルを尊重し、それらを共通善に対して共同で責任あるものとする協力のかたちを築かなければならないのです <a class="fn-ref" href="#trans-note-97">[97]</a>。</p>
+<h2 data-section="h-04" id="trans-h-04">連帯の原理</h2>
+<p class="para-block" data-section="p-73" id="trans-p-73"><span class="para-num">73.</span>共通善と補完性について考察したうえで、次に<strong>連帯の原理</strong>について省察したいと思います。この原理は信仰によって生み出される人間観、すなわちすべての人間は神のかたちに創造され、他者、特定の諸民族、そして被造界へと自らを結びつける関係性のネットワークの一部であるという人間観から生まれます。聖パウロ6世は、連帯・正義・愛の義務は、個人と諸民族を結びつける人間的かつ超自然的な友愛の絆に根ざしていると述べられました <a class="fn-ref" href="#trans-note-98">[98]</a>。友愛は単に信者の憧れにとどまるものではなく、共同の選択と営みのうちに体現されるべき社会的・政治的現実なのです。したがって連帯とは、一人ひとりの未来がすべての人の未来と結びついているという具体的な認識であり、実に「誰も一人では救われない」<a class="fn-ref" href="#trans-note-99">[99]</a> のです。ここに、補完性と連帯との密接な結びつきが明らかになります。補完性が連帯と結びつかないとき、それは結局、個別利害の擁護にすぎないものに終わってしまいます。逆に、連帯が補完性によって支えられないとき、それは責任を育まない単なる施し的福祉へと堕落してしまうのです <a class="fn-ref" href="#trans-note-100">[100]</a>。この相互連関は、真正な参加の責任にも関わります。連帯は、一人ひとりが個人的にも集団的にも――情報を得て、他者と関わり、自らの声を届け、公的な決定や選択に貢献することによって――共同体の生活に参加し、同時に共有された意思決定を通して共通善が達成されるよう現実の責任を引き受けるときに表現されるのです。</p>
+<p class="para-block" data-section="p-74" id="trans-p-74"><span class="para-num">74.</span>多くの領域において、わたしたちはすでに一種の「事実上の連帯（<em>de facto</em> solidarity）」を経験しています。なぜならわたしたちの生活は互いに織り合わされており、デジタル・ネットワークは世界中の人々と共同体をリアルタイムで結びつけ、グローバル経済と通信によってある場所での出来事が広範な影響を及ぼすからです。しかしながら、この関係性のネットワークが最も十全な意味での連帯となるのは、それが意識的な選択となるときだけです。信仰は、この現実を一つの呼びかけとして見るようわたしたちを招きます。わたしたちは互いに単なる隣人であるだけでなく、互いに委ねられた存在であり、一人ひとりが力の及ぶ限り、兄弟姉妹のいのちと傷に対して責任を引き受けるよう招かれているのです。連帯が生まれるのは、まさにわたしたちが隣人に起きていることに無関心でいることをやめ、経済的・文化的・技術的な避けがたい結びつきを、分かち合い・協力・相互ケアの道へと変え、「共同体の観点から考え行動する」<a class="fn-ref" href="#trans-note-101">[101]</a> という理念を受け入れるときなのです。</p>
+<p class="para-block" data-section="p-75" id="trans-p-75"><span class="para-num">75.</span>教会の社会教説は、連帯が<strong>原理</strong>であると同時に<strong>徳</strong>でもあることを強調しています。原理としては、それは個人・集団・諸民族のあいだの客観的な関係秩序を表し、一人ひとりの善が他者の善に依存しているという相互依存の自覚を指し示します。徳としては、それは最も必要を抱えた人々に特別な注意を払いながら共通善を追求する「確固たる、忍耐強い決意」<a class="fn-ref" href="#trans-note-102">[102]</a> を求めます。教皇フランシスコは、連帯とは単なる個人の群衆ではなく共同体を創り出す「歴史を築く方法」<a class="fn-ref" href="#trans-note-103">[103]</a> であると述べられました。それゆえ連帯は、節度ある分かち合いの生き方、将来の他者に機会を創り出すために目先の利益を手放す力、そしてデジタル消費や技術利用に関わるものを含め、他者が尊厳をもって生きることを妨げる習慣や特権に異議を唱える意志を求めるのです。</p>
+<p class="para-block" data-section="p-76" id="trans-p-76"><span class="para-num">76.</span>人々、共同体、国家の結びつきがますます緊密になる世界にあって、連帯は地球規模の次元をも帯びます。ベネディクト16世は、開発・正義・将来世代への責任の結びつきを強く強調し、真正な開発には連帯と世代間の正義 <a class="fn-ref" href="#trans-note-104">[104]</a>、そしてわたしたちを自然環境へと結びつける絆の自覚が必要であると述べられました。今日、この責任はデジタルおよび情報インフラにも及びます。自然環境と同じように、「<strong>デジタル生態系</strong>」も保全されることもあれば搾取されることもあり、共有されることもあれば独占されることもあります。連帯は、データ、アルゴリズム、プラットフォーム、人工知能に関する決定が、少数の人々の目先の利益だけでなく、すべての民と将来世代に及ぼす影響をも考慮に入れることを要請しているのです。</p>
+<h2 data-section="h-05" id="trans-h-05">社会正義の原理</h2>
+<p class="para-block" data-section="p-77" id="trans-p-77"><span class="para-num">77.</span>キリスト教共同体にとって、<strong>社会正義</strong>はイエスに従い福音に忠実であり続けるための具体的な道です。新約聖書において、イエスは「貧しい人に福音を告げ知らせ」（ルカ4・18）、小さな人々、病める人々、囚われた人々、旅人とご自身を同一視されます（マタイ25・31-46参照）。こうして主は、正義が友愛から生まれ友愛のうちに完成することをわたしたちに教えておられます。なぜなら、わたしたちのなかで最も小さな人々にどう近づきどう関わるかが、具体的に神および兄弟姉妹とのわたしたちの関係の尺度となるからです。しかし正義は、個人の行動だけでなく、社会の諸構造がいかに構想され組織されているかにも関わります。この点において第2バチカン公会議は、すべての制度は人間とその尊厳に奉仕するよう招かれていると思い起こさせています <a class="fn-ref" href="#trans-note-105">[105]</a>。したがって社会正義は、社会的・経済的・政治的秩序が、誰一人置き去りにすることなく、すべての人――とりわけ最も弱い人々――に真に尊厳ある生活を送ることを可能にする力によって特徴づけられるのです。</p>
+<p class="para-block" data-section="p-78" id="trans-p-78"><span class="para-num">78.</span>近年の教導権は、社会正義がわたしたちのなかで最も小さな人々から始まることを強調してきました。聖ヨハネ・パウロ2世は個人的・社会的選択の双方を導くべき「<strong>貧しい人々への優先的選択</strong>」<a class="fn-ref" href="#trans-note-106">[106]</a> を語り、教皇フランシスコは絶えず新たな形態の排除を生み出す「『使い捨て』文化」<a class="fn-ref" href="#trans-note-107">[107]</a> を告発されました。この視点から、社会正義は、貧しい人々、移住者、難民、国内避難民、暴力の犠牲者、そして都市的あるいは実存的な周縁に生きる人々という最も脆弱な人々から出発して、個人と共同体を見つめることをわたしたちに求めます。</p>
+<p class="para-block" data-section="p-79" id="trans-p-79"><span class="para-num">79.</span>「社会正義」という理念は、不正義が個人の誤った選択からだけでなく、不平等をほとんど自動的に生み出す構造・メカニズム・経済的および文化的システムからも生じることを認識する助けとなります。聖ヨハネ・パウロ2世はこの文脈で、神の御心に反し個人的・社会的回心への取り組みを求める「<strong>罪の構造</strong>」<a class="fn-ref" href="#trans-note-108">[108]</a> について語られました。この視点において、正義は単に資源のより公正な分配や現在の不正義の是正にとどまらず、<strong>修復的な次元（修復的正義）</strong>をも帯びます。それは、戦争、植民地主義、人種差別や性差別、民族全体に対する暴力、搾取といった不正義によって生じた傷を直視しながら、断ち切られた絆を修復し、排除された人々を再び統合することを目指します。これには、無視されてきた人々に尊厳と声を取り戻すこと、集合的記憶の癒やしのプロセスを育むこと、差別的な法や慣行に反対すること、そして過去に被った不正の結果を今も背負い続ける人々へ具体的な支援を提供することが含まれます。</p>
+<p class="para-block" data-section="p-80" id="trans-p-80"><span class="para-num">80.</span>現代において、社会正義はデジタル技術によって形づくられた環境とも向き合わなければなりません。グローバルなネットワーク、プラットフォーム、人工知能システムの普及は、わたしたちが情報を得、コミュニケーションをとり、サービスにアクセスする方法を変えています。正義は、新たな形態の排除と自由の剥奪――すなわち、基本的な技術へのアクセスを阻まれ奪われた個人や民族、侵害的な監視にさらされる共同体、偏見と差別を永続させる不透明なアルゴリズムによって不利益を被る社会集団――が生じるのを防ぐことを要請します。デジタル時代における公正な社会秩序は、すべての人に機会への平等なアクセスを保障し、社会の最も幼く弱い構成員を守り、ヘイトと誤情報に立ち向かい、データと技術の利用を公的監視のもとにおくことで、指導原理が利潤のみではなく一人ひとりの尊厳とすべての人々の共通善となるようにするのです。</p>
+<p class="para-block" data-section="p-81" id="trans-p-81"><span class="para-num">81.</span>今日の社会正義の試金石となるのは、貧困、暴力、気候変動、環境災害によって移動を余儀なくされた移住者、難民、避難民の扱いです。社会が彼らをどう扱うかは、その社会の正義感が恐怖に駆られているのか、それとも友愛の精神に導かれているのかを明らかにします。教皇フランシスコは、移住者を単に管理すべき問題としてではなく、歩み続ける神の民の生きた姿として見るようわたしたちに促されました <a class="fn-ref" href="#trans-note-109">[109]</a>。彼らは尊厳と資源と夢をもつ人々であり、敬意をもって扱われ、自らを受け入れる社会の積極的な一員となることを求める権利をもっています。この領域における社会正義は、少なくとも二つの相互補完的な取り組みを伴います。一方では、安全で合法的な移動経路、尊厳ある受け入れ条件、そして真の統合への道を確保することによって、故郷を離れざるをえない人々の正当な希望を守ることです。他方では、経済的不正義や気候危機に結びついたものを含め、人々を移住へと追いやる根本原因に対処することによって、平和と安全のうちに「故郷にとどまる権利」を促進することです。これらの権利が尊重されるとき、移住は諸民族の出会いと相互の豊かさのための機会となりうるのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-75"><strong>[75]</strong> ベネディクト16世、使徒的勧告『愛の秘跡（<em>Sacramentum Caritatis</em>）』（2007年2月22日）83: AAS 99 (2007), 169.</li>
+<li id="trans-note-76"><strong>[76]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』26: AAS 58 (1966), 1046-1047.</li>
+<li id="trans-note-77"><strong>[77]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』164参照。</li>
+<li id="trans-note-78"><strong>[78]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）235: AAS 105 (2013), 1115.</li>
+<li id="trans-note-79"><strong>[79]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）105: AAS 112 (2020), 1005.</li>
+<li id="trans-note-80"><strong>[80]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）38: AAS 80 (1988), 564.</li>
+<li id="trans-note-81"><strong>[81]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）220: AAS 105 (2013), 1110.</li>
+<li id="trans-note-82"><strong>[82]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要』169.</li>
+<li id="trans-note-83"><strong>[83]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）16: AAS 112 (2020), 974.</li>
+<li id="trans-note-84"><strong>[84]</strong> 聖ヨハネ・パウロ2世、第50回国連総会での演説（1995年10月5日）8参照: <em>Insegnamenti di Giovanni Paolo II</em>, vol. XVIII/2, 735.</li>
+<li id="trans-note-85"><strong>[85]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要』171.</li>
+<li id="trans-note-86"><strong>[86]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）31: AAS 83 (1991), 831.</li>
+<li id="trans-note-87"><strong>[87]</strong> 聖ヨハネ・パウロ2世、レシフェでの農民のためのミサ説教（1980年7月7日）4: AAS 72 (1980), 926.</li>
+<li id="trans-note-88"><strong>[88]</strong> 聖ヨハネ・パウロ2世、回勅『人間の労働（<em>Laborem Exercens</em>）』（1981年9月14日）19: AAS 73 (1981), 626.</li>
+<li id="trans-note-89"><strong>[89]</strong> フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）93: AAS 107 (2015), 884; 回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）120参照: AAS 112 (2020), 1010.</li>
+<li id="trans-note-90"><strong>[90]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）189: AAS 105 (2013), 1099.</li>
+<li id="trans-note-91"><strong>[91]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要』187参照。</li>
+<li id="trans-note-92"><strong>[92]</strong> レオ13世、回勅『レールム・ノヴァルム（<em>Rerum Novarum</em>）』（1891年5月15日）26参照: ASS 23 (1890-1891), 656.</li>
+<li id="trans-note-93"><strong>[93]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）11参照: AAS 83 (1991), 806-807.</li>
+<li id="trans-note-94"><strong>[94]</strong> 同上参照。</li>
+<li id="trans-note-95"><strong>[95]</strong> 同上、48参照: AAS 83 (1991), 852-854.</li>
+<li id="trans-note-96"><strong>[96]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）169参照: AAS 112 (2020), 1028.</li>
+<li id="trans-note-97"><strong>[97]</strong> 同上、168参照: AAS 112 (2020), 1027-1028.</li>
+<li id="trans-note-98"><strong>[98]</strong> 聖パウロ6世、回勅『ポプロルム・プログレシオ（<em>Populorum Progressio</em>）』（1967年3月26日）17参照: AAS 59 (1967), 265-266.</li>
+<li id="trans-note-99"><strong>[99]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）32および54: AAS 112 (2020), 980および988.</li>
+<li id="trans-note-100"><strong>[100]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）58参照: AAS 101 (2009), 693-694.</li>
+<li id="trans-note-101"><strong>[101]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）116: AAS 112 (2020), 1009.</li>
+<li id="trans-note-102"><strong>[102]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）38: AAS 80 (1988), 564.</li>
+<li id="trans-note-103"><strong>[103]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）116: AAS 112 (2020), 1009.</li>
+<li id="trans-note-104"><strong>[104]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）48参照: AAS 101 (2009), 685.</li>
+<li id="trans-note-105"><strong>[105]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』25参照: AAS 58 (1966), 1045-1046.</li>
+<li id="trans-note-106"><strong>[106]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）42参照: AAS 80 (1988), 572-574.</li>
+<li id="trans-note-107"><strong>[107]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）53: AAS 105 (2013), 1042.</li>
+<li id="trans-note-108"><strong>[108]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）36-37参照: AAS 80 (1988), 561-564.</li>
+<li id="trans-note-109"><strong>[109]</strong> フランシスコ、第110回「世界難民移住移動者の日」メッセージ（2024年9月29日）参照: AAS 116 (2024), 735.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_003.html" class="pager-btn">← SEC_003</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_005.html" class="pager-btn">SEC_005 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_004</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第2章（2）— 社会教説の諸原理</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第59〜81項）は、前節（<code>SEC_003</code>）で据えた「人間の存在論的尊厳」という土台の上に、カトリック社会教説の<strong>五つの基本原理</strong>を体系的に展開し、その一つひとつを<strong>AI・データ・プラットフォーム・デジタル生態系</strong>へと直接適用する、本回勅の理論的中核です。</p>
+<ol>
+<li><strong>共通善の原理（59〜64項）</strong>: 個人の利益の総和を超える「プラス」としての共通善と、国内・国際政治の責任。</li>
+<li><strong>財の普遍的用途の原理（65〜67項）</strong>: 私有財産に優位する第一原理として、特許・アルゴリズム・プラットフォーム・技術インフラ・データを普遍的用途の対象に明示的に組み込む。</li>
+<li><strong>補完性の原理（68〜72項）</strong>: 従来「国家 vs 市民社会」で語られてきた補完性を、<strong>「巨大テック主体（最上位の事実上の権力）vs 国家・地域・中間団体」</strong>へと再定義する。</li>
+<li><strong>連帯の原理（73〜76項）</strong>: 補完性との相互補完、「事実上の連帯」から意識的選択への転換、そして自然環境と同じく「<strong>デジタル生態系</strong>」にも世代間の正義が及ぶと宣言する。</li>
+<li><strong>社会正義の原理（77〜81項）</strong>: 貧しい人々への優先的選択、「罪の構造」と修復的正義、デジタル監視・不透明なアルゴリズムへの公的監視、そして現代の試金石としての移住者・難民の権利。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>社会教説の五原理とデジタル・AI時代への適用</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原理</th>
+<th>伝統的な核心定義</th>
+<th>デジタル・AI時代における革新的適用（本セクションの要点）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>共通善</strong>（59〜64項）</td>
+<td>個人の利益の総和を超える「プラス」。全構成員が完成に達するための社会的諸条件</td>
+<td>短期主義や分極化を超えた長期的ビジョン。諸民族の多様性と存在権を守る地球規模の協力機関</td>
+</tr>
+<tr>
+<td><strong>財の普遍的用途</strong>（65〜67項）</td>
+<td>私有財産権に優位する社会秩序の第一原理。大地の財は全人類のもの</td>
+<td><strong>特許・アルゴリズム・プラットフォーム・技術インフラ・データ</strong>を「普遍的用途の財」に含め、少数による独占とデジタル格差を批判</td>
+</tr>
+<tr>
+<td><strong>補完性</strong>（68〜72項）</td>
+<td>下位主体（個人・家族・地域・中間団体）の役割を上位権威が奪わず支援する</td>
+<td>デジタル革命の「最上位」は国家ではなく<strong>巨大テック企業</strong>。独立監査・アルゴリズム透明性・データへの公正アクセス・救済手段を要求</td>
+</tr>
+<tr>
+<td><strong>連帯</strong>（73〜76項）</td>
+<td>相互依存の原理であり、共通善を追求する確固たる徳。「誰も一人では救われない」</td>
+<td>自然環境と同様に「<strong>デジタル生態系</strong>」を保全・共有対象とし、AI・データの決定に将来世代への影響評価を求める</td>
+</tr>
+<tr>
+<td><strong>社会正義</strong>（77〜81項）</td>
+<td>最も弱い人々から出発し、構造的不正義（「罪の構造」）を是正・修復する</td>
+<td>技術排除・侵害的監視・差別的アルゴリズム・ヘイトと誤情報を防ぎ、データと技術を<strong>公的監視</strong>のもとにおく。移住者の移動権と定住権の双方を保障</td>
+</tr>
+</tbody>
+</table></div>
+<h3>補完性と連帯の「相互補完関係」（第73項・脚注[100]）</h3>
+<p>ベネディクト16世『真理における愛』58項を引いたきわめて明快な公式です。
+- <strong>連帯なき補完性</strong> → 既得権や個別利害の擁護（エゴイズム・分断）に陥る。
+- <strong>補完性なき連帯</strong> → 当事者の主体性と責任を奪う、上から目線の「施し的福祉（パターナリズム）」へ堕落する。</p>
+<p>この両輪が噛み合って初めて、市民・地域・中間団体が責任をもって意思決定に参加する「共通善の政治」が成立します。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;人間の存在論的尊厳（第2章-1）&quot;] --&gt; B[&quot;1.共通善: 部分の総和を超えるプラス&quot;]
+    B --&gt; C[&quot;2.財の普遍的用途: データ・アルゴリズム・特許の共有&quot;]
+    B --&gt; D[&quot;3.補完性: 巨大テックの事実上の権力への透明性・監査&quot;]
+    B --&gt; E[&quot;4.連帯: デジタル生態系と世代間の正義&quot;]
+    D &lt;--&gt;|相互補完| E
+    C --&gt; F[&quot;5.社会正義: 修復的正義・公的監視・移住者の尊厳&quot;]
+    D --&gt; F
+    E --&gt; F
+</div></div>
+<ul>
+<li><strong>本回勅最大の理論的アップデート（67項・71項・76項）</strong>: 従来の社会教説の解説（『教会の社会教説綱要』2004年）から大きく踏み込んだのが、(1) <strong>特許・アルゴリズム・データ・プラットフォームを「財の普遍的用途」の対象に明記</strong>したこと、(2) 補完性の原理における「上位権力」として<strong>国家ではなく巨大テック企業・プラットフォーム</strong>を名指ししたこと、(3) 環境倫理の概念を拡張して「<strong>デジタル生態系（digital ecosystem）</strong>」の保全と世代間正義を打ち出したこと、の3点です。</li>
+<li><strong>修復的正義（<em>restorative dimension</em>）の導入（79項）</strong>: 単なる再分配にとどまらず、戦争・植民地主義・人種/性差別による歴史的傷跡と「集合的記憶の癒やし」までを社会正義の射程に入れています。</li>
+<li><strong>移住者問題の「二つの権利」（81項）</strong>: 移住者保護を単なる受け入れ論に終わらせず、「安全で合法的な移動経路と統合への権利」と「経済的不正義や気候危機を解決して<strong>故郷にとどまる権利</strong>」を対にして提示している点が特徴です。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>「共通善」は「譲歩できない価値」（59項・脚注[75]）</strong>: ベネディクト16世の使徒的勧告『愛の秘跡（<em>Sacramentum Caritatis</em>）』83項で挙げられた「譲歩できない価値（non-negotiable values）」は、一般に生命・家族・教育の自由が注目されがちですが、レオ14世はそこに「共通善の促進」も含まれていたことを明示的に想起させ、生命擁護と社会正義を対立させないバランスをとっています。</li>
+<li><strong>「デジタル生態系（digital ecosystem）」のメタファー（76項）</strong>: フランシスコの『ラウダート・シ』が自然環境を「共通の家」と呼んだのに対し、レオ14世はデジタル・情報インフラもまた「保全か搾取か、共有か独占か」が問われる生態系であると位置づけ、環境倫理とAI倫理を同一の枠組みで接続しました。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_003.html" class="pager-btn">← SEC_003</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_005.html" class="pager-btn">SEC_005 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

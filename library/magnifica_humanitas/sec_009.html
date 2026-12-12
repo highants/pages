@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世回勅『Magnifica Humanitas』第4章第2節の全訳。AIと自動化がもたらす失業や格差の危機に対し、人間中心の労働設計、GDPを超える新指標、実体経済に奉仕する金融、そして家族と若者の希望を守る政策を説きます。">
+  <title>【並列リーダー】Chapter 4-2 — デジタル移行期における労働の尊厳 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_009</span>
+            <h1 class="header-title">
+              <span class="title-full">Chapter 4-2 — デジタル移行期における労働の尊厳</span>
+              <span class="title-mobile">SEC_009 Chapter 4-2 — デジタル移行期における労働の尊厳</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_008.html" class="pager-btn" title="前のセクション">← SEC_008</a>
+            <a href="sec_010.html" class="pager-btn" title="次のセクション">SEC_010 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">失業の問題</option>
+              <option value="h-02">尊厳を重んじる経済</option>
+              <option value="h-03">家族と若者――希望のための社会的条件</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">失業の問題</option>
+              <option value="h-02">尊厳を重んじる経済</option>
+              <option value="h-03">家族と若者――希望のための社会的条件</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_009)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_009)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_009)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_009</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:32:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">10</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 労働の尊厳, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第2節の全訳。AIと自動化がもたらす失業や格差の危機に対し、人間中心の労働設計、GDPを超える新指標、実体経済に奉仕する金融、そして家族と若者の希望を守る政策を説きます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_009</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:32:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">10</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 労働の尊厳, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第2節の原文。デジタル移行期における労働の尊厳、AIと自動化による失業と不平等の危機、GDPを超える経済指標と金融の倫理、家族と若者を支える社会的条件を論じます。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_009</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:32:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">10</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 労働の尊厳, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第4章第2節の読書ガイド。AIと自動化がもたらす労働・経済・家族への影響を整理し、GDPを超える開発指標や人間中心の経済・労働政策の3基準・4柱を分かりやすく解説します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_009
+title: 【翻訳】Chapter 4-2 — デジタル移行期における労働の尊厳
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 17:32:00&quot;
+description: 教皇レオ14世回勅『Magnifica Humanitas』第4章第2節の全訳。AIと自動化がもたらす失業や格差の危機に対し、人間中心の労働設計、GDPを超える新指標、実体経済に奉仕する金融、そして家族と若者の希望を守る政策を説きます。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人工知能
+- 労働の尊厳
+- 社会教説
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 10
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_009</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 4-2 — The dignity of work at a time of digital transition</h1>
+<p class="para-block" data-section="p-148" id="orig-p-148"><span class="para-num">148.</span>Since the emergence of her Social Doctrine, beginning with <em>Rerum Novarum</em>, the Church has emphasized the protection of workers and the need to combat all forms of exploitation. Above all, however, the Magisterium has recognized in work “the essential key” <a class="fn-ref" href="#orig-note-150">[150]</a> to understanding the entire social question, since it is through their work that individuals develop many dimensions of their existence. In view of this, we can understand the great intuition of Saint Benedict of Nursia, who united prayer and work, showing daily activity to be a part of the human response to God’s call. Created in the image of the Creator, our own work in some way continues his, for thereby we contribute to the progress of society and the common good, put to good use the capabilities we have received, improve and beautify the world, support our families, engage in cooperative relationships and, through listening and dialogue, learn to build together something that no one could achieve alone.</p>
+<p class="para-block" data-section="p-149" id="orig-p-149"><span class="para-num">149.</span>For these reasons, work is not simply an instrument; it expresses and enhances the dignity of our lives. It is a requirement of the human condition, a normal path toward maturity, development and personal fulfilment. In this regard, financial assistance to the poor may at times be necessary in emergencies, but it cannot become the sole response, since the goal is to enable each person to live with dignity through his or her own work. <a class="fn-ref" href="#orig-note-151">[151]</a></p>
+<p class="para-block" data-section="p-150" id="orig-p-150"><span class="para-num">150.</span>Today, the convergence of automation, robotics and AI is rapidly transforming the very structure of work. It is said that this will bring great improvements for everyone. In reality, however, the “new ways” of working are not necessarily better, for “while AI promises to boost productivity by taking over mundane tasks, it frequently forces workers to adapt to the speed and demands of machines, rather than machines being designed to support those who work. As a result, contrary to the advertised benefits of AI, current approaches to technology can paradoxically de-skill workers, subject them to automated surveillance and relegate them to rigid and repetitive tasks. The need to keep up with the pace of technology can erode workers’ sense of agency and stifle the innovative abilities they are expected to bring to their work.” <a class="fn-ref" href="#orig-note-152">[152]</a> Precisely in order to avoid this drift, it is necessary to design systems that are centered on the human person and not solely on performance.</p>
+<h2 data-section="h-01" id="orig-h-01">The problem of unemployment</h2>
+<p class="para-block" data-section="p-151" id="orig-p-151"><span class="para-num">151.</span>Saint John Paul II recognized that unemployment is a grave evil. Indeed, when it reaches massive proportions, it becomes a true social calamity that especially requires the State to exercise responsibility. <a class="fn-ref" href="#orig-note-153">[153]</a> Today, amid the “fourth industrial revolution,” this concern is even more acute, as innovation is often pursued solely for reducing costs and increasing profits. <a class="fn-ref" href="#orig-note-154">[154]</a> In some contexts, there is a legitimate fear of a significant and rapid contraction in available jobs that would create a chain reaction deeply impacting families, young people and local economies. In many sectors, this can already be seen in new forms of job insecurity and inequality, characterized by outsized remuneration for a highly specialized minority alongside declining wages for a large portion of the workforce.</p>
+<p class="para-block" data-section="p-152" id="orig-p-152"><span class="para-num">152.</span>It is certainly desirable for technology to relieve humans of arduous, repetitive or dangerous tasks and to provide intelligent support for human activity. Yet, the protection of employment opportunities and the irreplaceable role of the individual must remain the general rule. The pursuit of greater profits cannot justify choices that systematically sacrifice jobs, because the human person is an end, not a means, and the economic order must remain subordinate to human dignity and the common good.</p>
+<p class="para-block" data-section="p-153" id="orig-p-153"><span class="para-num">153.</span>At the same time, we must acknowledge that every real transition involves discontinuities, for it is uneven, fragmented and sometimes conflictual. Consequently, no single model of change or universal solution exists, since there are places and situations that require different responses. Given the inequality that characterizes our world, the spread of AI and computational systems produces varied effects in different places. Wealthy societies automate rapidly and chaotically, reducing the need for a workforce and creating room for unemployment and institutional friction. Vast regions of the world, by contrast, remain trapped in hybrid economies, where underpaid human labor and partial technologies coexist without achieving genuine transformation. These areas become places of precarious labor, and hotbeds of instability and forced migration. Therefore, solutions must be sought at national and local levels through the involvement of intermediary communities. We need adaptive tools, including well-structured models, local initiatives, progressive redistribution and new rights of access to essential goods. While not pursuing an abstract harmony, we must build concrete forms of human coexistence at this time of transformation.</p>
+<p class="para-block" data-section="p-154" id="orig-p-154"><span class="para-num">154.</span>Work remains a fundamental dimension of the human experience, for not only is it a means of sustenance, but it is also a context for expression, relationships and contributing to the community. Therefore, the problems related to work extend beyond the income necessary for family survival. A society that guarantees employment to only a small fraction of the population, despite having a high level of technical development, risks exposing many to forced inactivity, a lack of responsibility and the absence of daily tasks and stimuli, resulting in human and cultural impoverishment. This creates a paradox of material progress and anthropological regression that undermines the foundations of a just and stable social peace. For this reason, the Church’s Social Doctrine insists that access to work for all must be a high priority for public policies and economic processes, serving as a criterion for evaluating the human quality of any development model. <a class="fn-ref" href="#orig-note-155">[155]</a> Moreover, in those parts of the world where work tends to diminish or change radically due to technological and organizational processes outside of democratic control, we must rethink the nature of work and its connection to citizenship, ensuring that unemployment does not jeopardize social participation.</p>
+<p class="para-block" data-section="p-155" id="orig-p-155"><span class="para-num">155.</span>In light of this conviction, we can better appreciate the history of the Church’s Social Doctrine after <em>Rerum Novarum</em>. The initiatives which emerged from that tradition, including associations, trade unions, cooperatives and welfare organizations, have contributed decisively to improving labor legislation, protecting the most vulnerable and promoting more humane conditions. <a class="fn-ref" href="#orig-note-156">[156]</a> Today, however, these instruments are no longer sufficient by themselves in the face of the transformations driven by AI, the new organization of markets and the competitiveness that is rarely concerned with social sustainability. New collaborative efforts are needed among political leaders, labor organizations, the business world and the scientific community in order to develop rapidly adequate shared regulations and protections, including at the international level. <a class="fn-ref" href="#orig-note-157">[157]</a> Labor unions, which the Church has consistently supported, are called upon to be open to new types of employment and the corresponding needs of workers, in order to represent and defend them. In this context, without bold decisions, the prospect of greater poverty and inequality looms large, which would leave many individuals marginalized, stranded and surrounded by the machines and automated systems that have replaced them.</p>
+<p class="para-block" data-section="p-156" id="orig-p-156"><span class="para-num">156.</span>At this time of transition, it is not enough to react only when jobs disappear; we must oversee the transformation in advance. One viable path is, first of all, to establish social criteria for innovation. Here, every introduction of automation and AI should be accompanied by verifiable measures to protect the employment, retraining and participation of workers. In this way, technology will be oriented toward freeing up human time and capabilities, rather than producing exclusion. Second, we need proactive policies that make continuous training and professional transitions accessible to all, ensuring that the cost of adaptation does not fall solely on individuals. Finally, there needs to be a corporate commitment to include quality and dignity of work among its indicators of success. When these conditions are present, innovation can serve as an ally of safer, more creative and dignified work; without them, innovation tends to become an accelerator of injustice.</p>
+<h2 data-section="h-02" id="orig-h-02">An economy that values dignity</h2>
+<p class="para-block" data-section="p-157" id="orig-p-157"><span class="para-num">157.</span>The labor market is one area in which the risks associated with new technologies more clearly emerge. It is thus necessary to remember that economic freedom is not absolute; it must always be measured against the common good and the dignity of every person. Entrepreneurial initiative can indeed be a true vocation, generating wealth and improving lives, rather than a variable that is dependent only on profit. This is possible when it recognizes that the creation of dignified, valuable jobs are an essential part of its proper service to society. <a class="fn-ref" href="#orig-note-158">[158]</a></p>
+<p class="para-block" data-section="p-158" id="orig-p-158"><span class="para-num">158.</span>With prophetic spirit, Pope Francis warned against an economic freedom proclaimed in words alone, while actual conditions prevent many from benefiting from it. <a class="fn-ref" href="#orig-note-159">[159]</a> Economic models that exalt efficiency and individual success often view investment in disadvantaged people or in those with slower development paths as useless or inconvenient, as if their futures depended solely on their ability to keep pace with the “winners.” In reality, a just society requires a vigilant State and civil institutions that are capable of overcoming the singular mentality of efficiency, and of ensuring that resources, creative solutions and regulations favor the most vulnerable. <a class="fn-ref" href="#orig-note-160">[160]</a> Instead of waiting for the benefits of growth to reach the poor “eventually,” decisions need to be taken to ensure that growth becomes inclusive from the outset. The experience of recent decades shows that in economic and financial crises, it is always the poor who pay the highest price, while the theories that promise automatic general prosperity often prove to be illusory.</p>
+<p class="para-block" data-section="p-159" id="orig-p-159"><span class="para-num">159.</span>It is important to move beyond the current metrics of development — which for more than eighty years have been tied to the concept of Gross Domestic Product (GDP) — since these metrics almost systematically neglect aspects essential to the overall wellbeing of people and the environment. The development of parameters and metrics complementary to GDP is crucial for improving the databases used for conducting analyses, political and economic decision-making and establishing regional, national and international priorities. The introduction of new parameters will allow for a comprehensive and timely assessment of how legislative and regulatory decisions impact the dignity of work, shared prosperity, inequality reduction and environmental protection. It will also affect the concept of development, educational processes, mindsets and public opinion, as well as peace, which is only authentic when based on justice.</p>
+<p class="para-block" data-section="p-160" id="orig-p-160"><span class="para-num">160.</span>In recent years, finance has increased in importance and has undergone significant innovation, driven partly by the introduction of cryptocurrencies. The reflections and observations contained in the teaching of my predecessors, particularly in their Encyclicals, have highlighted how the financial intermediation sector, “when operating without the necessary anthropological and moral foundations, has not only produced manifest abuses and injustice, but also demonstrated a capacity to create systemic and worldwide economic crisis.” <a class="fn-ref" href="#orig-note-161">[161]</a> It is likewise the case that income from capital risks replacing income from labor, which is often confined to the margins of the economic system’s primary interests. Yet savings transformed into credit for the real economy, thereby creating both jobs and self-employed work, remain central for development and the investments that must accompany ongoing transitions. The social function of credit remains irreplaceable. Finance for its own sake is fundamentally different from finance aimed at the development, creation and evolution of work.</p>
+<p class="para-block" data-section="p-161" id="orig-p-161"><span class="para-num">161.</span>This perspective needs to become part of a broader view of global dynamics. While the world’s wealth has grown in absolute terms, it is increasingly concentrated in fewer hands, widening inequalities both within and between countries. “There are a few who have too much, and too many who have little, that is the logic of today.” <a class="fn-ref" href="#orig-note-162">[162]</a> Scientific and technological advances, even in the medical field, are not easily accessible to the vast majority of people, as was dramatically demonstrated during the recent pandemic. While some regions spend heavily on superfluous interventions or dreams of individual enhancement accessible only to a select few, other parts of the world lack the essential equipment needed to save millions of human lives. To think that new technologies will automatically benefit everyone is to ignore the evidence. Unless transformations at the design stage prioritize the prevention of new and further disparities, technological progress will inevitably produce structural inequalities. Today, justice requires access to the benefits of innovation, including care, knowledge, tools and opportunities.</p>
+<p class="para-block" data-section="p-162" id="orig-p-162"><span class="para-num">162.</span>Just laws and methods of redistribution are certainly necessary for correcting imbalances, including tax systems that lighten the burden on the weakest and ask for more from those with greater resources. However, the pursuit of social justice should not be considered a separate issue that follows only after the production of wealth, as if the economy existed solely to create wealth, with politicians only intervening afterwards in order to distribute it. Indeed, justice concerns every phase of economic activity, from resource acquisition to financing, and from production to consumption; every choice has moral consequences. <a class="fn-ref" href="#orig-note-163">[163]</a></p>
+<p class="para-block" data-section="p-163" id="orig-p-163"><span class="para-num">163.</span>More than ever, in the age of AI and robotics, it is no longer possible to rely solely on the “invisible hand” of the market. <a class="fn-ref" href="#orig-note-164">[164]</a> Politics has the task of orientating economies and technologies to the common good, promoting dignified work, social inclusion and an equitable distribution of the benefits of innovation. Since many economic decisions transcend national borders, there is also a need for international cooperation capable of defining common strategies, especially in favor of the most vulnerable countries and people, in order to promote development and overcome welfare dependency. The thinking behind these choices is the immeasurable dignity of every person, the common good and a world truly governed for everyone. The interdependence between peace and development, as Saint Paul VI prophetically wrote in 1967, <a class="fn-ref" href="#orig-note-165">[165]</a> remains applicable today, for prosperity contributes to building and reinforcing peace only if it is widespread, inclusive and sustainable.</p>
+<p class="para-block" data-section="p-164" id="orig-p-164"><span class="para-num">164.</span>In practical terms, in the age of AI and robotics, ensuring that the economy favors human dignity means adopting certain criteria for firm action. First, transparency and accountability: when data and algorithms influence credit distribution, personnel selection or access to services and opportunities, it is necessary that decisions be understandable, contestable and subject to oversight, so that individuals are not reduced to mere profiles. Second, inclusion and access: the benefits of innovation must be paired with investments in skills, infrastructure and essential services to ensure that technology does not widen the gap between those who have and those who have not. Finally, measures to ensure equity: taxation, social protection and industrial policies must correct the imbalances created by the concentration of wealth and power. Indeed, these criteria do not constitute a curb on innovation; instead they make it civilized and humane.</p>
+<h2 data-section="h-03" id="orig-h-03">Families and young people: the social conditions for hope</h2>
+<p class="para-block" data-section="p-165" id="orig-p-165"><span class="para-num">165.</span>The family is a primary social good. Founded on the enduring union between a man and a woman, it is the first environment in which all persons develop their potential, become aware of their dignity and learn the earliest forms of truth and goodness, internalizing the habits that prepare them for life in society. <a class="fn-ref" href="#orig-note-166">[166]</a> As the first natural society, endowed with foundational rights, the family is the fundamental and irreplaceable cell of every community organization. <a class="fn-ref" href="#orig-note-167">[167]</a> Consequently, when political projects and major economic decisions relegate the family to a marginal or secondary role, the authentic growth of the entire social body is compromised. <a class="fn-ref" href="#orig-note-168">[168]</a></p>
+<p class="para-block" data-section="p-166" id="orig-p-166"><span class="para-num">166.</span>The family, however, is a fragile social good immediately affected by the economic and technological transformations reshaping the nature of work. It thus requires cultural, juridical and economic support. The devastating impact of unemployment and job insecurity on family structures is well known. In the short term, it may seem advantageous to reduce labor costs or maximize financial efficiency, but in the long term this undermines the very foundations of social coexistence. While technological successes are celebrated, the social fabric is progressively eroded, as if by a silent virus.</p>
+<p class="para-block" data-section="p-167" id="orig-p-167"><span class="para-num">167.</span>For young people, job insecurity is particularly devastating. As the Bishops of the United States of America have recalled, work is not merely a source of income but a crucial sphere in which identity is formed, friendships and relationships are forged, practical responsibilities are learned and one’s vocation is discerned. <a class="fn-ref" href="#orig-note-169">[169]</a> When access to work is hindered by high levels of unemployment, inadequate systems of training or structural barriers, many young people find the path to their human and professional fulfilment blocked. The need to change jobs several times over the course of life requires that continuous updating and retraining be provided, so that new generations can competently and independently face the risks of an economic environment that is both changing and often unpredictable. <a class="fn-ref" href="#orig-note-170">[170]</a></p>
+<p class="para-block" data-section="p-168" id="orig-p-168"><span class="para-num">168.</span>This gives rise to a specific public responsibility. The State has the duty to support business activity by fostering conditions favorable to employment, promoting work where it is lacking and defending it in times of crisis, since it is a primary good for families and for society. <a class="fn-ref" href="#orig-note-171">[171]</a> Particularly in an age of continuous technological transformation, we need a political creativity that will promote “work” and place the family and coming generations at the center; otherwise our economic progress will translate into new forms of insecurity and exclusion.</p>
+<p class="para-block" data-section="p-169" id="orig-p-169"><span class="para-num">169.</span>Supporting families and young people in this transition requires choices that make stability feasible. As has been noted above, labor policies need to promote continuity and the quality of employment, countering insecurity as a normal condition of life and encouraging realistic paths for entry into the workforce and for professional growth. Second, measures are needed to ensure a healthy way of living, for without a proper balance between work, leisure and rest, families are weakened and young people struggle to develop a sense of responsibility. Furthermore, it is essential to invest in accessible education and retraining, so that the professional mobility demanded by the digital economy does not become a harsh selection between those who are able to update their skills and those who cannot. Finally, social ties must be supported, with networks and educational communities that accompany life choices and prevent uncertainty from giving rise to loneliness or addictions. If implemented, these technological transformations can be navigated without undermining the capacity to build the future, which is what makes a society prosperous.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-150"><strong>[150]</strong> Saint John Paul II, Encyclical Letter <em>Laborem Exercens</em> (14 September 1981), 3: <em>AAS</em> 73 (1981), 584.</li>
+<li id="orig-note-151"><strong>[151]</strong> Cf. Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 128: <em>AAS</em> 107 (2015), 898.</li>
+<li id="orig-note-152"><strong>[152]</strong> Dicastery for the Doctrine of the Faith — Dicastery for Culture and Education, Note <em>Antiqua et Nova</em> (14 January 2025), 67: <em>AAS</em> 117 (2025), 188-189.</li>
+<li id="orig-note-153"><strong>[153]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Laborem Exercens</em> (14 September 1981), 18: <em>AAS</em> 73 (1981), 622-625.</li>
+<li id="orig-note-154"><strong>[154]</strong> Cf. Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 109: <em>AAS</em> 107 (2015), 891.</li>
+<li id="orig-note-155"><strong>[155]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 32: <em>AAS</em> 101 (2009), 666.</li>
+<li id="orig-note-156"><strong>[156]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 268.</li>
+<li id="orig-note-157"><strong>[157]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 64: <em>AAS</em> 101 (2009), 698.</li>
+<li id="orig-note-158"><strong>[158]</strong> Cf. Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 129: <em>AAS</em> 107 (2015), 899.</li>
+<li id="orig-note-159"><strong>[159]</strong> Cf. ibid.</li>
+<li id="orig-note-160"><strong>[160]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 108: <em>AAS</em> 112 (2020), 1006.</li>
+<li id="orig-note-161"><strong>[161]</strong> Cf. Dicastery for the Doctrine of the Faith — Dicastery for the Promotion of Integral Human Development, <em>Oeconomicae et Pecuniariae Quaestiones</em>. Considerations for an Ethical Discernment Regarding some Aspects of the Present Economic-Financial System (6 January 2018), 6: <em>AAS</em> 110 (2018), 772.</li>
+<li id="orig-note-162"><strong>[162]</strong> Francis, Greeting to the staff of the International Fund for Agricultural Development (IFAD) (14 February 2019): <em>AAS</em> 111 (2019), 309. Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 22: <em>AAS</em> 101 (2009), 657.</li>
+<li id="orig-note-163"><strong>[163]</strong> Cf. ibid., 36: <em>AAS</em> 101 (2009), 671-672.</li>
+<li id="orig-note-164"><strong>[164]</strong> Cf. Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 204: <em>AAS</em> 105 (2013), 1105-1106.</li>
+<li id="orig-note-165"><strong>[165]</strong> Cf. Saint Paul VI, Encyclical Letter <em>Populorum Progressio</em> (26 March 1967), 87: <em>AAS</em> 59 (1967), 299.</li>
+<li id="orig-note-166"><strong>[166]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 39: <em>AAS</em> 83 (1991), 841.</li>
+<li id="orig-note-167"><strong>[167]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 211.</li>
+<li id="orig-note-168"><strong>[168]</strong> Cf. Saint John Paul II, Letter to Families <em>Gratissimam Sane</em> (2 February 1994), 17: <em>AAS</em> 86 (1994), 903-906.</li>
+<li id="orig-note-169"><strong>[169]</strong> Cf. United States Conference of Catholic Bishops, <em>Sons and Daughters of the Light: A Pastoral Plan for Ministry with Young Adults</em> (12 November 1996), Washington D.C., 1996, I, 3.</li>
+<li id="orig-note-170"><strong>[170]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 290.</li>
+<li id="orig-note-171"><strong>[171]</strong> Cf. ibid., 214.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_008.html" class="pager-btn">← SEC_008</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_010.html" class="pager-btn">SEC_010 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_009</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】Chapter 4-2 — デジタル移行期における労働の尊厳</h1>
+<p class="para-block" data-section="p-148" id="trans-p-148"><span class="para-num">148.</span>教会の社会教説が『レールム・ノヴァールム』をもって始まって以来、教会は労働者の保護と、あらゆる形態の搾取と闘う必要性を強調してきました。しかし何よりも、教導権（マギステリウム）は労働のうちに社会問題全体を理解するための「本質的な鍵」<a class="fn-ref" href="#trans-note-150">[150]</a>を見いだしてきました。なぜなら、個人が自らの存在の多くの側面を発展させるのは、ほかならぬ労働を通してだからです。この観点からすれば、祈りと労働を結びつけ、日々の営みが神の呼びかけに対する人間の応答の一部であることを示したヌルシアの聖ベネディクトの偉大な直観を理解することができます。創造主のかたどりに造られたわたしたち自身の労働は、ある意味で神のみわざを継続するものです。それによってわたしたちは社会の進歩と共通善に貢献し、授かった能力を善く用い、世界を改善し美しく整え、家族を支え、協力的な関係を築き、傾聴と対話を通じて、一人では誰も成し遂げられないものを共に築き上げることを学ぶのです。</p>
+<p class="para-block" data-section="p-149" id="trans-p-149"><span class="para-num">149.</span>こうした理由から、労働は単なる手段ではなく、わたしたちの生の尊厳を表現し、高めるものです。それは人間の条件の要請であり、成熟と発展、そして人格的充実へと向かう通常の道筋です。この点において、貧しい人々への金銭的支援は緊急時には必要となることがありますが、それだけが唯一の解決策となることはできません。目指すべき目標は、すべての人が自らの労働によって尊厳をもって生きられるようにすることだからです。<a class="fn-ref" href="#trans-note-151">[151]</a></p>
+<p class="para-block" data-section="p-150" id="trans-p-150"><span class="para-num">150.</span>今日、自動化、ロボティクス、そしてAIの融合は、労働の構造そのものを急速に変容させています。これはすべての人に大きな改善をもたらすと言われています。しかし現実には、「新しい働き方」が必ずしもより良いものとは限りません。なぜなら、「AIは単調な業務を肩代わりすることで生産性を高めると約束する一方で、働く人々を支えるように機械が設計されるのではなく、かえって労働者が機械の速度や要求に適応することを強いられる場合が多いからです。その結果、喧伝されているAIの恩恵とは裏腹に、技術への現行のアプローチは逆説的にも労働者の技能を低下させ（デスキリング）、自動化された監視の下に置き、硬直的で反復的な作業へと追いやる可能性があります。技術のペースに追いつく必要性は、労働者の主体性（エージェンシー）を侵食し、本来仕事にもたらすことが期待されている革新的な能力を抑圧しかねません」<a class="fn-ref" href="#trans-note-152">[152]</a>と指摘されている通りだからです。まさにこうした逸脱を避けるために、効率性や成果だけを中心とするのではなく、人間のペルソナを中心としたシステムを設計することが不可欠です。</p>
+<h2 data-section="h-01" id="trans-h-01">失業の問題</h2>
+<p class="para-block" data-section="p-151" id="trans-p-151"><span class="para-num">151.</span>聖ヨハネ・パウロ二世は、失業が深刻な悪であることを認識していました。実際、それが大規模な水準に達すると、とりわけ国家に責任の行使を求める真の社会的災厄となります。<a class="fn-ref" href="#trans-note-153">[153]</a> 「第四次産業革命」のただ中にある今日、技術革新がもっぱらコスト削減と利益拡大のためだけに追求されることが多いため、この懸念はいっそう切迫したものとなっています。<a class="fn-ref" href="#trans-note-154">[154]</a> 一部の状況においては、利用可能な雇用が急激かつ大幅に縮小し、家族、若者、地域経済に深刻な影響を及ぼす連鎖反応を引き起こすのではないかという正当な恐れが存在します。すでに多くの分野で、高度に専門化された少数の人々への法外な報酬と、労働力の大部分における賃金低下という特徴を帯びた、新たな形態の雇用不安定と不平等が顕在化しています。</p>
+<p class="para-block" data-section="p-152" id="trans-p-152"><span class="para-num">152.</span>技術が人間を過酷で反復的な、あるいは危険な作業から解放し、人間の活動に知的な支援を提供することは、たしかに望ましいことです。それでもなお、雇用機会の保護と個人のかけがえのない役割は、普遍的な原則であり続けなければなりません。より大きな利益の追求は、雇用を組織的に犠牲にする選択を正当化することはできません。なぜなら、人間のペルソナは手段ではなく目的であり、経済秩序は人間の尊厳と共通善に従属し続けなければならないからです。</p>
+<p class="para-block" data-section="p-153" id="trans-p-153"><span class="para-num">153.</span>同時に、あらゆる現実の移行には不連続性が伴うことを認めなければなりません。移行は不均一で、断片化されており、時に対立をはらむものだからです。したがって、変化の単一モデルや万能の解決策は存在せず、地域や状況ごとに異なる対応が求められます。わたしたちの世界を特徴づける不平等を踏まえれば、AIや計算システムの普及は、場所によって多様な影響を生み出します。富裕な社会では自動化が急速かつ無秩序に進行し、労働力の必要性を減らして失業や制度的摩擦の余地を生み出しています。対照的に、世界の広大な地域はハイブリッド経済に閉じ込められたままであり、そこでは低賃金の人間の労働と部分的な技術が共存しつつも、真の変革には至っていません。こうした地域は不安定労働の場となり、不安定と強制移住の温床となっています。それゆえ、解決策は中間共同体の関与を通じて、国および地域のレベルで探求されなければなりません。十分に構造化されたモデル、地域の取り組み、累進的な再分配、そして不可欠な財への新たなアクセス権を含む、適応的な手段が必要です。抽象的な調和を追い求めるのではなく、この変革の時代において、具体的な人間的共存の形態を築き上げなければなりません。</p>
+<p class="para-block" data-section="p-154" id="trans-p-154"><span class="para-num">154.</span>労働は、生活の糧を得る手段であるだけでなく、自己表現、人間関係、そして共同体への貢献の場でもあるため、人間経験の根本的な次元であり続けます。したがって、労働に関わる問題は、家族が生存するために必要な所得の問題にとどまりません。高度な技術発展を遂げているにもかかわらず、人口のほんの一部にしか雇用を保障しない社会は、多くの人々を強制的な無為、責任の欠如、日々の務めや刺激の不在へとさらし、人間的・文化的な貧困化を招く危険があります。これは物質的進歩と人間学的退行という逆説を生み出し、公正で安定した社会平和の基盤を揺るがします。このため、教会の社会教説は、すべての人に労働へのアクセスを保障することが公共政策と経済プロセスの最優先課題でなければならず、いかなる開発モデルであってもその人間的質を評価する基準となるべきだと主張しています。<a class="fn-ref" href="#trans-note-155">[155]</a> さらに、民主的統制の及ばない技術的・組織的プロセスによって労働が減少したり根本的に変化したりする傾向にある世界の地域においては、失業が社会参加を脅かすことのないよう、労働の本質と市民権との結びつきを再考しなければなりません。</p>
+<p class="para-block" data-section="p-155" id="trans-p-155"><span class="para-num">155.</span>この確信に照らすとき、『レールム・ノヴァールム』以降の教会の社会教説の歴史をより深く評価することができます。その伝統から生まれた諸団体、労働組合、協同組合、福祉組織などの取り組みは、労働法制の改善、最も弱い立場にある人々の保護、そしてより人間的な条件の促進に決定的に貢献してきました。<a class="fn-ref" href="#trans-note-156">[156]</a> しかし今日では、AIによって推進される変革、市場の新たな組織形態、そして社会的持続可能性をほとんど顧みない競争の激化を前にして、これらの手段だけではもはや十分ではありません。国際レベルを含め、適切な共通の規制と保護措置を迅速に整備するために、政治指導者、労働団体、経済界、そして科学界のあいだで新たな協働の取り組みが求められています。<a class="fn-ref" href="#trans-note-157">[157]</a> 教会が一貫して支持してきた労働組合は、新しい形態の雇用とそれに対応する労働者のニーズに心を開き、彼らを代表し擁護するよう招かれています。この文脈において、大胆な決断を下さなければ、さらなる貧困と不平等の見通しが大きく迫り、多くの人々が自らに取って代わった機械や自動化システムに囲まれながら、周縁化され取り残されることになりかねません。</p>
+<p class="para-block" data-section="p-156" id="trans-p-156"><span class="para-num">156.</span>この移行期にあっては、雇用が失われてから事後的に対応するだけでは不十分であり、あらかじめ変革を監督し導かなければなりません。実現可能な道の一つは、第一に、技術革新のための社会的基準を確立することです。そこでは、自動化やAIのあらゆる導入に際して、雇用保護、再訓練、および労働者の参加を保障する検証可能な措置が伴わなければなりません。このようにして、技術は排除を生み出すのではなく、人間の時間と能力を解放する方向へと導かれるのです。第二に、継続的な訓練と職業上の移行をすべての人が利用できるようにし、適応のコストが個人だけに押し付けられないようにする能動的な政策が必要です。最後に、労働の質と尊厳を自社の成功指標に含めるという企業側のコミットメントが求められます。これらの条件が整ってこそ、技術革新はより安全で、より創造的で、尊厳ある労働の味方となり得ます。これらを欠けば、技術革新は不正義を加速させる装置となりがちです。</p>
+<h2 data-section="h-02" id="trans-h-02">尊厳を重んじる経済</h2>
+<p class="para-block" data-section="p-157" id="trans-p-157"><span class="para-num">157.</span>労働市場は、新技術に伴うリスクが最も鮮明に現れる領域の一つです。したがって、経済的自由は絶対的なものではなく、つねに共通善とすべての人の尊厳に照らして測られなければならないことを思い起こす必要があります。起業家的イニシアティブは、利益のみに依存する変数ではなく、富を生み出し人々の暮らしを向上させる真の召命（天職）となり得ます。それが可能となるのは、尊厳と価値ある雇用の創出こそが社会に対する本来の奉仕の本質的な一部であると認識するときです。<a class="fn-ref" href="#trans-note-158">[158]</a></p>
+<p class="para-block" data-section="p-158" id="trans-p-158"><span class="para-num">158.</span>預言的な精神をもって、教皇フランシスコは、実際の状況が多くの人々をその恩恵から排除しているにもかかわらず、言葉の上だけで宣言される経済的自由に対して警鐘を鳴らしました。<a class="fn-ref" href="#trans-note-159">[159]</a> 効率性と個人の成功を称揚する経済モデルは、不利な立場にある人々や発展の歩みが緩やかな人々への投資を無用あるいは不都合なものと見なしがちであり、あたかも彼らの将来が「勝者」のペースに追いつく能力だけにかかっているかのように扱います。現実には、公正な社会は、効率性一辺倒の心性を乗り越え、資源や創造的な解決策、そして規制が最も弱い立場にある人々に有利に働くよう保障できる、目覚めた国家と市民的諸制度を必要とします。<a class="fn-ref" href="#trans-note-160">[160]</a> 成長の恩恵が「いずれ」貧しい人々に届くのを待つのではなく、成長が当初から包摂的なものとなるような決断を下さなければなりません。ここ数十年の経験が示しているように、経済・金融危機において最も高い代償を払うのはつねに貧しい人々であり、自動的に全般的な繁栄がもたらされると約束する理論は、往々にして幻想にすぎないことが証明されています。</p>
+<p class="para-block" data-section="p-159" id="trans-p-159"><span class="para-num">159.</span>80年以上にわたって国内総生産（GDP）の概念に結びつけられてきた現行の開発指標を乗り越えることが重要です。というのも、これらの指標は人々と環境の全体的な幸福（ウェルビーイング）に不可欠な側面を、ほぼ体系的に見落としているからです。GDPを補完するパラメーターや指標を開発することは、分析や政治的・経済的意思決定、さらには地域・国・国際レベルでの優先課題の設定に用いられるデータベースを改善するために極めて重要です。新たなパラメーターの導入により、立法や規制上の決定が労働の尊厳、共有された繁栄、不平等の是正、環境保護にどのような影響を及ぼすかを、包括的かつ適時に評価することが可能になります。それはまた、開発の概念、教育プロセス、人々の心性や世論、そして正義に基づいてこそ真実のものとなる平和にも影響を与えるでしょう。</p>
+<p class="para-block" data-section="p-160" id="trans-p-160"><span class="para-num">160.</span>近年、金融は重要性を増し、一部では暗号資産の導入にも後押しされて大きな革新を遂げてきました。わたしの先任者たちの教え、とりわけその回勅に含まれている省察と指摘は、金融仲介セクターが「必要な人間学的および道徳的基盤を欠いたまま機能するとき、明白な濫用と不正義を生み出してきただけでなく、世界的規模のシステミックな経済危機を引き起こす力をも示してきた」<a class="fn-ref" href="#trans-note-161">[161]</a>ことを浮き彫りにしてきました。同様に、資本からの所得が労働からの所得に取って代わる危険が生じており、労働はしばしば経済システムの主要な関心の周縁へと追いやられています。それでもなお、貯蓄を実体経済への信用供与へと転換し、それによって雇用と自営業の双方を創出することは、発展と現在進行中の移行に伴う投資にとって中心的な役割を担い続けています。信用の社会的機能はかけがえのないものです。自己目的化した金融と、労働の発展・創出・進化を目指す金融とは、根本的に異なるのです。</p>
+<p class="para-block" data-section="p-161" id="trans-p-161"><span class="para-num">161.</span>この視点は、グローバルな動態に関するより広い視野の一部とならなければなりません。世界の富は絶対量としては増加しているものの、ますます少数の手に集中し、国内および国家間の双方で不平等が拡大しています。「持ちすぎている少数の人々と、ほとんど持たないあまりにも多くの人々が存在する。それが今日の論理なのです」<a class="fn-ref" href="#trans-note-162">[162]</a>。科学技術の進歩は、医療分野においてさえ、大多数の人々にとって容易にアクセスできるものではなく、そのことは近年のパンデミックの際に劇的に示されました。ある地域が、ごく限られた層にしか手の届かない過剰な処置や個人的能力拡張の夢に巨額を投じている一方で、世界の別の地域では何百万もの人命を救うために不可欠な機材さえ欠いているのです。新技術が自動的にすべての人に恩恵をもたらすと考えるのは、明白な事実を無視することです。設計段階での変革において新たな格差やさらなる不平等の防止を優先しない限り、技術の進歩は不可避的に構造的不平等を生み出します。今日、正義は、ケア、知識、道具、機会を含む技術革新の恩恵へのアクセスを求めています。</p>
+<p class="para-block" data-section="p-162" id="trans-p-162"><span class="para-num">162.</span>不均衡を是正するためには、最も弱い人々の負担を軽減し、より多くの資源を持つ人々により多くを求める税制を含め、公正な法律と再分配の手法がたしかに必要です。しかし、社会正義の追求は、あたかも経済は富を生み出すためだけに存在し、政治は事後的にそれを分配するために介入するだけであるかのように、富の生産の後にのみ続く別個の問題と見なされてはなりません。実際、正義は資源の調達から資金調達、生産から消費に至る経済活動のあらゆる段階に関わっており、すべての選択には道徳的帰結が伴うのです。<a class="fn-ref" href="#trans-note-163">[163]</a></p>
+<p class="para-block" data-section="p-163" id="trans-p-163"><span class="para-num">163.</span>AIとロボティクスの時代にあっては、これまで以上に市場の「見えざる手」だけに頼ることはもはや不可能です。<a class="fn-ref" href="#trans-note-164">[164]</a> 政治には、経済と技術を共通善へと方向づけ、尊厳ある労働、社会的包摂、および技術革新の恩恵の公正な分配を促進する責務があります。多くの経済的決定は国境を越えるため、特に最も脆弱な国々や人々を優先し、発展を促進して福祉依存を乗り越えるための共通戦略を策定できる国際協力もまた不可欠です。これらの選択の根底にある思想は、すべての人の計り知れない尊厳、共通善、そして真にすべての人のために統治される世界です。聖パウロ六世が1967年に預言的に記したように、平和と開発の相互依存関係は今日なお妥当します。<a class="fn-ref" href="#trans-note-165">[165]</a> 繁栄が平和を築き強固にすることに寄与するのは、それが広く行き渡り、包摂的で、持続可能なものである場合に限られるからです。</p>
+<p class="para-block" data-section="p-164" id="trans-p-164"><span class="para-num">164.</span>実践的な観点に立てば、AIとロボティクスの時代において経済が人間の尊厳に資するようにすることは、断固たる行動のための一定の基準を採用することを意味します。第一に、透明性と説明責任です。データやアルゴリズムが信用供与の配分、人事選考、あるいはサービスや機会へのアクセスに影響を与える場合には、個人が単なるプロファイルへと還元されることのないよう、その決定は理解可能で、異議申し立てが可能であり、監督の対象とならなければなりません。第二に、包摂とアクセスです。技術が持つ者と持たざる者の格差を広げないよう、技術革新の恩恵は、技能、インフラ、および不可欠なサービスへの投資と結びつけられなければなりません。最後に、公正さを確保するための措置です。税制、社会保障、産業政策は、富と権力の集中によって生じる不均衡を是正しなければなりません。実際、これらの基準は技術革新に対する足かせではなく、むしろそれを文明的で人間的なものとするのです。</p>
+<h2 data-section="h-03" id="trans-h-03">家族と若者――希望のための社会的条件</h2>
+<p class="para-block" data-section="p-165" id="trans-p-165"><span class="para-num">165.</span>家族は第一義的な社会的善です。一人の男性と一人の女性の永続的な結びつきに基礎を置く家族は、すべての人が自らの潜在能力を伸ばし、自らの尊厳を自覚し、真理と善の最初の形を学び、社会生活に備える習慣を内面化する最初の環境です。<a class="fn-ref" href="#trans-note-166">[166]</a> 根源的な権利を備えた最初の自然社会として、家族はあらゆる共同体組織の根本的でかけがえのない細胞です。<a class="fn-ref" href="#trans-note-167">[167]</a> したがって、政治的プロジェクトや重大な経済的決定が家族を周縁的あるいは副次的な役割へと追いやるとき、社会全体の真正な成長が損なわれることになります。<a class="fn-ref" href="#trans-note-168">[168]</a></p>
+<p class="para-block" data-section="p-166" id="trans-p-166"><span class="para-num">166.</span>しかし家族は、労働の性質を作り変える経済的・技術的変革の影響を直ちに受ける、壊れやすい社会的善でもあります。それゆえ、文化的、法的、および経済的な支援を必要とします。失業や雇用の不安定さが家族構造に及ぼす破壊的な影響はよく知られています。短期的には人件費の削減や財務的効率の最大化が有利に見えるかもしれませんが、長期的にはそれは社会的共存の基盤そのものを掘り崩します。技術的成功が称賛されている裏側で、社会という織物はまるで静かなウイルスに侵されるかのように次第に蝕まれていくのです。</p>
+<p class="para-block" data-section="p-167" id="trans-p-167"><span class="para-num">167.</span>若者にとって、雇用の不安定さはとりわけ深刻な打撃となります。アメリカ合衆国の司教たちが想起させたように、労働は単なる収入源ではなく、アイデンティティが形成され、友情や人間関係が育まれ、実践的な責任を学び、自らの召命を見極めるための極めて重要な場です。<a class="fn-ref" href="#trans-note-169">[169]</a> 高い失業率、不十分な訓練制度、あるいは構造的な障壁によって労働へのアクセスが阻まれると、多くの若者が人間的・職業的な充実への道を閉ざされてしまいます。生涯のうちに何度か転職する必要がある以上、新しい世代が変化しやすく予測困難な経済環境のリスクに有能かつ自立的に向き合えるよう、継続的な知識の更新と再訓練が提供されなければなりません。<a class="fn-ref" href="#trans-note-170">[170]</a></p>
+<p class="para-block" data-section="p-168" id="trans-p-168"><span class="para-num">168.</span>ここから特定の公的責任が生じます。国家には、雇用に有利な条件を整えることで企業活動を支援し、仕事が不足している場では労働を促進し、危機の時にはそれを擁護する義務があります。なぜなら、労働は家族と社会にとって第一義的な善だからです。<a class="fn-ref" href="#trans-note-171">[171]</a> とりわけ絶え間ない技術変革の時代にあっては、「労働」を促進し、家族と次世代を中心に据える政治的創造力が求められます。そうでなければ、わたしたちの経済的進歩は新たな形態の不安定と排除へと転化してしまうでしょう。</p>
+<p class="para-block" data-section="p-169" id="trans-p-169"><span class="para-num">169.</span>この移行期において家族と若者を支えるためには、安定を実現可能にする選択が必要です。すでに述べたように、労働政策は雇用の継続性と質を促進し、不安定さを生活の常態とすることに抗い、労働市場への現実的な参入経路と職業的成長の道筋を後押ししなければなりません。第二に、健全な生活様式を保障する措置が必要です。労働、余暇、休息の適切なバランスがなければ、家族は弱体化し、若者は責任感を育むことに苦しむからです。さらに、デジタル経済が求める職業的流動性が、技能を更新できる者とできない者との苛酷な選別とならないよう、誰もがアクセス可能な教育と再訓練に投資することが不可欠です。最後に、人生の選択に寄り添い、不確実性が孤独や依存症を生むのを防ぐネットワークや教育共同体を通じて、社会的絆を支えなければなりません。これらが実行されるならば、社会を繁栄させる原動力である「未来を築く力」を損なうことなく、この技術変革を乗り越えていくことができるでしょう。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-150"><strong>[150]</strong> 聖ヨハネ・パウロ二世、回勅『労働について（<em>Laborem Exercens</em>）』（1981年9月14日）、3：<em>AAS</em> 73 (1981), 584。</li>
+<li id="trans-note-151"><strong>[151]</strong> 参照：フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）、128：<em>AAS</em> 107 (2015), 898。</li>
+<li id="trans-note-152"><strong>[152]</strong> 教理省・文化教育省、ノート『古くて新しいもの（<em>Antiqua et Nova</em>）』（2025年1月14日）、67：<em>AAS</em> 117 (2025), 188-189。</li>
+<li id="trans-note-153"><strong>[153]</strong> 参照：聖ヨハネ・パウロ二世、回勅『労働について（<em>Laborem Exercens</em>）』（1981年9月14日）、18：<em>AAS</em> 73 (1981), 622-625。</li>
+<li id="trans-note-154"><strong>[154]</strong> 参照：フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）、109：<em>AAS</em> 107 (2015), 891。</li>
+<li id="trans-note-155"><strong>[155]</strong> 参照：ベネディクト十六世、回勅『真理に根ざした愛（<em>Caritas in Veritate</em>）』（2009年6月29日）、32：<em>AAS</em> 101 (2009), 666。</li>
+<li id="trans-note-156"><strong>[156]</strong> 参照：教皇庁正義と平和評議会、『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』、268。</li>
+<li id="trans-note-157"><strong>[157]</strong> 参照：ベネディクト十六世、回勅『真理に根ざした愛（<em>Caritas in Veritate</em>）』（2009年6月29日）、64：<em>AAS</em> 101 (2009), 698。</li>
+<li id="trans-note-158"><strong>[158]</strong> 参照：フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）、129：<em>AAS</em> 107 (2015), 899。</li>
+<li id="trans-note-159"><strong>[159]</strong> 参照：同書。</li>
+<li id="trans-note-160"><strong>[160]</strong> 参照：フランシスコ、回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』（2020年10月3日）、108：<em>AAS</em> 112 (2020), 1006。</li>
+<li id="trans-note-161"><strong>[161]</strong> 参照：教理省・人間開発省、『経済と金融に関する諸問題（<em>Oeconomicae et Pecuniariae Quaestiones</em>）――現代の経済・金融システムの諸側面に関する倫理的識別のための考察』（2018年1月6日）、6：<em>AAS</em> 110 (2018), 772。</li>
+<li id="trans-note-162"><strong>[162]</strong> フランシスコ、国際農業開発基金（IFAD）職員への挨拶（2019年2月14日）：<em>AAS</em> 111 (2019), 309。参照：ベネディクト十六世、回勅『真理に根ざした愛（<em>Caritas in Veritate</em>）』（2009年6月29日）、22：<em>AAS</em> 101 (2009), 657。</li>
+<li id="trans-note-163"><strong>[163]</strong> 参照：同書、36：<em>AAS</em> 101 (2009), 671-672。</li>
+<li id="trans-note-164"><strong>[164]</strong> 参照：フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）、204：<em>AAS</em> 105 (2013), 1105-1106。</li>
+<li id="trans-note-165"><strong>[165]</strong> 参照：聖パウロ六世、回勅『ポプロールム・プログレッシオ（<em>Populorum Progressio</em>）』（1967年3月26日）、87：<em>AAS</em> 59 (1967), 299。</li>
+<li id="trans-note-166"><strong>[166]</strong> 参照：聖ヨハネ・パウロ二世、回勅『新しい百年（<em>Centesimus Annus</em>）』（1991年5月1日）、39：<em>AAS</em> 83 (1991), 841。</li>
+<li id="trans-note-167"><strong>[167]</strong> 参照：教皇庁正義と平和評議会、『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』、211。</li>
+<li id="trans-note-168"><strong>[168]</strong> 参照：聖ヨハネ・パウロ二世、家族への書簡『グラティッシマム・サーネ（<em>Gratissimam Sane</em>）』（1994年2月2日）、17：<em>AAS</em> 86 (1994), 903-906。</li>
+<li id="trans-note-169"><strong>[169]</strong> 参照：アメリカ合衆国カトリック司教協議会、『光の子ら――青年司牧のための司牧計画（<em>Sons and Daughters of the Light: A Pastoral Plan for Ministry with Young Adults</em>）』（1996年11月12日）、ワシントンD.C.、1996年、I, 3。</li>
+<li id="trans-note-170"><strong>[170]</strong> 参照：教皇庁正義と平和評議会、『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』、290。</li>
+<li id="trans-note-171"><strong>[171]</strong> 参照：同書、214。</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_008.html" class="pager-btn">← SEC_008</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_010.html" class="pager-btn">SEC_010 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_009</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】Chapter 4-2 — デジタル移行期における労働の尊厳</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>第4章「共通善と社会的責任」の中核をなす本節（段落148〜169）は、前節（<code>SEC_008</code>：情報と真理の生態系）に続き、<strong>AI・ロボティクス・自動化が労働市場・経済システム・家族と若者に与える構造的衝撃</strong>を正面から論じています。</p>
+<p>1891年のレオ13世『レールム・ノヴァールム』から135年目の節目に発布された本回勅において、本節はまさに「<strong>AI時代の新しい労働問題（<em>res novae</em>）</strong>」への最も具体的な政策・倫理的処方箋にあたります。単なる失業対策や給付金（金銭的支援）にとどまらず、以下の3つの小節を通じて「<strong>人間の尊厳に奉仕する労働と経済の再設計</strong>」を提起しています。</p>
+<ol>
+<li><strong>失業の問題（段落151〜156）</strong>: 自動化によるデスキリング（技能低下）、地域ごとの不均一な影響（富裕国の急速な自動化 vs. 途上国のハイブリッド経済）、事前監督と労働組合の刷新。</li>
+<li><strong>尊厳を重んじる経済（段落157〜164）</strong>: 企業活動の召命、GDPを超える新指標、暗号資産を含む金融の倫理、設計段階からの格差防止、市場の「見えざる手」を超える政治の役割と3つの実践基準。</li>
+<li><strong>家族と若者――希望のための社会的条件（段落165〜169）</strong>: 雇用不安定が家族を蝕む「静かなウイルス」としての作用、若者のアイデンティティ形成と継続的再訓練、安定を可能にする4つの柱。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>労働は社会問題の「本質的な鍵」（段落148〜150）</h3>
+<p>聖ヨハネ・パウロ二世『労働について（<em>Laborem Exercens</em>）』から継承された概念です。労働は単なる所得獲得の手段ではなく、創造主のわざに参与し、他者と協働して成熟していく人間存在の基盤とされます。そのため、緊急時の金銭的支援は必要でも、それだけでは人間の尊厳は満たされず（段落149）、機械のペースに人間を従わせる自動化は逆説的に労働者の主体性を奪います（段落150）。</p>
+<h3>物質的進歩と人間学的退行の逆説（段落154）</h3>
+<p>高度な技術発展を遂げながら、一部の高度専門職だけが働き、大多数が「強制的な無為（forced inactivity）」に置かれる社会を指します。所得が仮に補填されても、日々の務め・責任・社会参加の場が奪われれば、人間的・文化的な貧困化と社会平和の崩壊を招くと警告しています。</p>
+<h3>GDPを超える開発指標（段落159）</h3>
+<p>80年以上にわたり開発の尺度とされてきた国内総生産（GDP）は、労働の尊厳・共有された繁栄・不平等是正・環境保護を体系的に見落としていると指摘し、GDPを補完する新たな統計パラメーターとデータベースの整備を政策課題として明確に掲げています。</p>
+<h3>自己目的化した金融 vs. 実体経済に奉仕する信用（段落160）</h3>
+<p>暗号資産の普及を含む近年の金融革新に言及しつつ、資本所得が労働所得を圧倒し労働が周縁化される危険を指摘します。その上で、貯蓄を実体経済への信用供与へと転換し、雇用や自営業を生み出す「<strong>信用の社会的機能</strong>」こそが本来の金融の使命であると区別しています。</p>
+<h3>事前介入としての社会正義（段落162）</h3>
+<p>「経済は富を生み出すことだけに専念し、正義や再分配は政治が事後的に行うもの」という二分法を明確に退けます。資源調達・資金調達・生産・消費という経済活動の<strong>あらゆる段階（設計段階を含む）</strong>に道徳的帰結があり、正義は最初から組み込まれなければならないと説きます。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<h3>1. 本節が提示する実践フレームワーク一覧</h3>
+<p>本節の最大の特徴は、抽象的な理念にとどまらず、各領域で<strong>3〜4項目の具体的な実践基準</strong>を整理している点にあります。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">領域</th>
+<th style="text-align: left;">該当段落</th>
+<th style="text-align: left;">教皇が提示する具体的基準・柱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>技術移行の事前監督</strong></td>
+<td style="text-align: left;">段落156</td>
+<td style="text-align: left;">1. 技術革新の社会的基準（雇用保護・再訓練・労働者参加の検証可能措置）<br>2. 適応コストを個人に負わせない能動的訓練・移行政策<br>3. 企業の成功指標に「労働の質と尊厳」を組み込むコミットメント</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>尊厳に資する経済の基準</strong></td>
+<td style="text-align: left;">段落164</td>
+<td style="text-align: left;">1. 透明性と説明責任（アルゴリズム決定の理解可能性・異議申し立て・監督）<br>2. 包摂とアクセス（技能・インフラ・不可欠サービスへの同時投資）<br>3. 公正さの確保（富と権力の集中を是正する税制・社会保障・産業政策）</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>家族と若者を支える柱</strong></td>
+<td style="text-align: left;">段落169</td>
+<td style="text-align: left;">1. 雇用の継続性と質を守る労働政策（不安定の常態化への対抗）<br>2. 労働・余暇・休息の健全なバランス<br>3. 誰もがアクセス可能な教育と継続的再訓練<br>4. 孤独や依存症を防ぐネットワークと教育共同体（社会的絆）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. AI・自動化がもたらす構造と「人間中心の転換」</h3>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;AI・ロボティクス・自動化の急速な進展&quot;] --&gt; B{&quot;設計と統治の方向性&quot;}
+    B --&gt;|&quot;効率・利益のみを追求&quot;| C[&quot;デスキリング・自動監視・雇用不安定&quot;]
+    C --&gt; D[&quot;富の集中と南北の二極化（ハイブリッド経済）&quot;]
+    D --&gt; E[&quot;家族の疲弊・若者の孤立（静かなウイルス）&quot;]
+    B --&gt;|&quot;人間の尊厳と共通善を中心化&quot;| F[&quot;事前監督・GDP補完指標・実体経済金融&quot;]
+    F --&gt; G[&quot;透明性・包摂・公正の3基準を実装&quot;]
+    G --&gt; H[&quot;尊厳ある労働・家族の安定・持続可能な平和&quot;]
+</div></div>
+<h3>3. グローバルな非対称性への鋭い目配り（段落153・161）</h3>
+<p>本節は、AIの影響を先進国だけの問題（ホワイトカラー代替など）として描きません。富裕国では「急速かつ無秩序な自動化」が失業と制度摩擦を生む一方、世界の広大な地域では「低賃金労働と部分的技術が混在するハイブリッド経済」に閉じ込められ、不安定労働と強制移住の温床になっているという二重構造を対比させています。さらに医療分野での「富裕層の能力拡張（エンハンスメント）への巨額投資 vs. 途上国の救命機材の欠如」という対比（段落161）は、第3章のトランスヒューマニズム批判とも響き合っています。</p>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>「祈り、働け（<em>Ora et labora</em>）」と聖ベネディクト（段落148）</strong>: 西洋修道制の父・ヌルシアの聖ベネディクト（480頃〜547）の精神が冒頭で引用されています。知的労働・肉体労働を問わず、日常の働きを祈りと同格の「神への応答」と位置づけた伝統が、現代のAI労働論の出発点に置かれています。</li>
+<li><strong>2025年教理省・文化教育省文書『古くて新しいもの（<em>Antiqua et Nova</em>）』の直接引用（段落150・注152）</strong>: AIと人間の知能の関係を論じたバチカン公式文書『Antiqua et Nova』（2025年1月14日）第67項から、AIによる「デスキリング（技能低下）」と「自動監視」のパラドックスが長文で引用されており、本回勅が同文書の社会教説的展開であることを示しています。</li>
+<li><strong>米国司教協議会（USCCB）の青年司牧文書（段落167・注169）</strong>: 米国出身の教皇レオ14世らしく、1996年のアメリカ合衆国カトリック司教協議会文書『光の子ら（<em>Sons and Daughters of the Light</em>）』が引用され、若者にとっての労働が「アイデンティティ形成と召命の識別」の場であることが強調されています。</li>
+<li><strong>「平和の新しい名は開発である」（段落163・注165）</strong>: 聖パウロ六世の1967年回勅『ポプロールム・プログレッシオ』第87項の有名な命題が、AI時代の国際協力と包摂的繁栄の根拠として再び呼び起こされています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_008.html" class="pager-btn">← SEC_008</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_010.html" class="pager-btn">SEC_010 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

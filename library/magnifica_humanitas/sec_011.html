@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="教皇レオ14世回勅『Magnifica Humanitas』第5章第1節の全訳。デジタル時代の「愛の文明」を掲げつつ、戦争の常態化、際限なき軍拡と核の脅威、AI兵器による致死的決定の自動化、多国間主義の危機、偽りの現実主義を厳しく告発します。">
+  <title>【並列リーダー】Chapter 5-1 — 愛の文明と権力の文化 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_011</span>
+            <h1 class="header-title">
+              <span class="title-full">Chapter 5-1 — 愛の文明と権力の文化</span>
+              <span class="title-mobile">SEC_011 Chapter 5-1 — 愛の文明と権力の文化</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_010.html" class="pager-btn" title="前のセクション">← SEC_010</a>
+            <a href="sec_012.html" class="pager-btn" title="次のセクション">SEC_012 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">デジタル時代における愛の文明</option>
+              <option value="h-02">権力の文化</option>
+              <option value="h-03">　戦争の常態化</option>
+              <option value="h-04">　際限なき武力</option>
+              <option value="h-05">　兵器と人工知能</option>
+              <option value="h-06">　多国間主義の危機</option>
+              <option value="h-07">　偽りの政治的現実主義</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">デジタル時代における愛の文明</option>
+              <option value="h-02">権力の文化</option>
+              <option value="h-03">　戦争の常態化</option>
+              <option value="h-04">　際限なき武力</option>
+              <option value="h-05">　兵器と人工知能</option>
+              <option value="h-06">　多国間主義の危機</option>
+              <option value="h-07">　偽りの政治的現実主義</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_011)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_011)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_011)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_011</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:39:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">12</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 愛の文明, 平和と戦争</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第1節の全訳。デジタル時代の「愛の文明」を掲げつつ、戦争の常態化、際限なき軍拡と核の脅威、AI兵器による致死的決定の自動化、多国間主義の危機、偽りの現実主義を厳しく告発します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_011</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:39:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">12</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 愛の文明, 平和と戦争</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第1節の原文。デジタル時代の「愛の文明」と対比される「権力の文化」を分析し、戦争の常態化、際限なき軍拡と核の危機、AI兵器と致死的判断の自動化、多国間主義の危機、偽りの現実主義を厳しく批判します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_011</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 17:39:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">12</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, 愛の文明, 平和と戦争</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">教皇レオ14世回勅『Magnifica Humanitas』第5章第1節の読書ガイド。バベルの塔とエルサレム再建の対比、AI兵器と致死的判断の自動化に対する3基準・3要件、正戦論の時代遅れ宣言、多国間主義の危機と偽りの現実主義批判を構造的に解説します。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_011
+title: 【翻訳】Chapter 5-1 — 愛の文明と権力の文化
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 17:39:00&quot;
+description: 教皇レオ14世回勅『Magnifica Humanitas』第5章第1節の全訳。デジタル時代の「愛の文明」を掲げつつ、戦争の常態化、際限なき軍拡と核の脅威、AI兵器による致死的決定の自動化、多国間主義の危機、偽りの現実主義を厳しく告発します。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人工知能
+- 愛の文明
+- 平和と戦争
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 12
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_011</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 5-1 — The civilization of love &amp; The culture of power</h1>
+<p class="para-block" data-section="p-182" id="orig-p-182"><span class="para-num">182.</span>Having considered how AI is transforming certain aspects of life and society, in particular the serious implications for human dignity, we must now turn our attention to the yet more tragic issue of war. Here the question is not merely the efficiency of new tools, but also the risk that technology, detached from ethics and responsibility, will render decisions about life and death more rapid and impersonal, and will present the use of force as an immediate and viable option. In an increasingly interdependent world, peace is not simply one issue among others, but a prerequisite for the universal common good and a test of the moral maturity of peoples, especially of those who bear responsibility for governing.</p>
+<p class="para-block" data-section="p-183" id="orig-p-183"><span class="para-num">183.</span>The digital revolution is changing the nature of conflict. Alongside conventional warfare, there are hybrid forms such as cyberattacks, information manipulation, campaigns of influence and the automation of strategic decisions. AI acts as an accelerating factor in these processes, particularly within a context where many technologies are intrinsically ambivalent. Consequently, what is created for defense can be rapidly repurposed for offense, and the fine line between protection and aggression becomes blurred. While AI can enhance the defense and protection of civilians, it can also lower the threshold for the use of force, shield people from responsibility and foster a culture in which the enemy is reduced to a statistic and the victim to “collateral damage.” Faced with these transformations, we must recall the principles of Social Doctrine — the dignity of the person, the common good, the universal destination of goods, subsidiarity, solidarity and justice — for they are criteria for judging whether technologies truly serve humanity or are subjugating it. We should, therefore, consider these principles as guidelines for our decision-making.</p>
+<p class="para-block" data-section="p-184" id="orig-p-184"><span class="para-num">184.</span>In this chapter, therefore, I will compare two opposing approaches, which I have already evoked through biblical imagery in the Introduction. On the one hand, there is the temptation of constructing the Tower of Babel, relying on power and pride. On the other hand, patience is required in order to rebuild Jerusalem “piece by piece,” as in the time of Nehemiah, by safeguarding humanity and the common good.</p>
+<p class="para-block" data-section="p-185" id="orig-p-185"><span class="para-num">185.</span>If we examine global dynamics, we can recognize more clearly the spread of a culture of power characterized by polarization and violence. The modern Babel can be seen not only in the globalized technocratic paradigm, but also in the remote clash between opposing imperialisms, between powers that wish to preserve their supremacy, and those that aspire to seize that supremacy, resulting in a multiplicity of local conflicts. Moreover, there seems to be no limit to the race — driven by a dehumanizing ambition — to develop evermore powerful technologies or to secure control over them. Yet, despite this downward spiral, we can also glimpse a great part of humanity that is striving to remain human and working to build the holy city of coexistence and peace. All too often, we are unwitting builders and clumsy architects of this city, capable of generous gestures but lacking an overall vision. This building project is slower, less visible and less spectacular, and awaits a better understanding and greater coordination so that it may become the conscious and clear responsibility of every community, from families to States, and the relations between Nations. It is this prospect of commitment, this construction site of hope, that we call the “civilization of love.”</p>
+<h2 data-section="h-01" id="orig-h-01">The civilization of love in the digital age</h2>
+<p class="para-block" data-section="p-186" id="orig-p-186"><span class="para-num">186.</span>When Saint Paul VI coined the phrase “the civilization of love,” <a class="fn-ref" href="#orig-note-177">[177]</a> the world was in the midst of the Cold War, an arms race and severe economic instability. In that context, the Church proposed an alternative path to that of ideological opposition between systems, and envisioned a social order in which justice and charity are intertwined and love becomes the guiding principle of economic, political and cultural life. Today, we must resolutely recover this vision, for the civilization of love is no naïve utopia, but a demanding project, which consists in translating charity into structures of justice, giving institutional form to fraternity and regarding others — whether individuals or peoples — as allies necessary for building the common good. As the Encyclical Letter <em>Fratelli Tutti</em> reminded us, only this social love is capable of becoming a culture and a norm, and thereby of bringing about a stable international order, transforming mere armed coexistence into a community with a shared future. <a class="fn-ref" href="#orig-note-178">[178]</a></p>
+<p class="para-block" data-section="p-187" id="orig-p-187"><span class="para-num">187.</span>This insight proves even more fundamental in the current context of digital transformation. Digital networks, the globalized economy and the development of AI create increasingly tighter bonds, linking — in real time — decisions made in one place to the effects they produce elsewhere. In this sense, the words of the Second Vatican Council on the growing interdependence between peoples remain timely, for the common good is taking on an increasingly universal dimension, with rights and duties concerning the entire human family. <a class="fn-ref" href="#orig-note-179">[179]</a> The project for a civilization of love, therefore, must undertake the task of transforming this imposed interdependence into a willed and chosen solidarity. This is the guiding principle for technological processes: it is not enough for artificial intelligence to make us more efficient or connected; it must also serve to build a universal human family, with shared rights and duties, where digital proximity becomes a real opportunity for encounter and mutual care.</p>
+<h2 data-section="h-02" id="orig-h-02">The culture of power</h2>
+<p class="para-block" data-section="p-188" id="orig-p-188"><span class="para-num">188.</span>In our time, a culture of power is taking hold, in which the availability of resources and the ability to dominate tend to dictate the agenda and criteria for decision-making. In this way, the common good of humanity is relegated to the background and the concrete tragedy of peoples at war is reduced to a secondary consideration in relation to strategic interests. This culture of power infiltrates society, changes relationships and behaviors, and grows by normalizing war, pursuing ever-greater military power, taking advantage of the crisis of multilateralism and fueling a false realism that insists that there is no alternative.</p>
+<h3 data-section="h-03" id="orig-h-03">The normalization of war</h3>
+<p class="para-block" data-section="p-189" id="orig-p-189"><span class="para-num">189.</span>In 1965, the words of Saint Paul VI resounded powerfully at the UN General Assembly: “Never again war, never again war!” <a class="fn-ref" href="#orig-note-180">[180]</a> We must acknowledge that, despite the desires and declarations for peace, the past sixty years have been marked by conflicts of astonishing brutality, often affecting civilian populations on a massive scale, leading to the death of innocent victims, mass displacement, social destabilization and long-lasting wounds. Nevertheless, in public discourse, there was a widespread conviction that war should remain a last resort, subject to strict ethical and legal limits, and always oriented toward a political vision of peace. Following developments in the immediate post-First World War period, a turning point occurred after the Second World War: peace was made the focus of the international order, as attested in particular by the United Nations Charter, with the intention to “save succeeding generations from the scourge of war.” <a class="fn-ref" href="#orig-note-181">[181]</a> Likewise, many national constitutions restricted the use of force to extreme and strictly limited circumstances. Even during the Cold War, despite the existence of serious conflicts, there remained the awareness that a new world war had to be avoided at all costs.</p>
+<p class="para-block" data-section="p-190" id="orig-p-190"><span class="para-num">190.</span>Today, however, we are witnessing a real paradigm shift in public discourse and in decisions regarding rearmament, with a troubling revival of war as an instrument of international politics, while the very ethical principles that had previously limited its use are being eroded. Regional conflicts that drag on over time, escalating tensions and reciprocal threats are becoming almost commonplace, and forms of conflict driven by the desire for territorial expansion that were thought to be overcome are re-emerging. Public opinion is gradually being shaped and conditioned by polarizing media narratives, which are often amplified by algorithms that prioritize conflict and confrontation.</p>
+<p class="para-block" data-section="p-191" id="orig-p-191"><span class="para-num">191.</span>We are also witnessing a disconcerting loss of historical memory, as first-hand accounts of the Holocaust and the two World Wars are disappearing. This leads to a selective or distorted rewriting of the past, in a context where fake news and the manipulation of narratives obscure the lessons that have been learned. Without a living memory of the horrors of war, political decisions risk being made on the basis of power alone, without any consideration for the long-term consequences.</p>
+<p class="para-block" data-section="p-192" id="orig-p-192"><span class="para-num">192.</span>To all of this, the media and digital dimensions are adding new and decisive elements. Communication networks, fragmented information environments and algorithms that reward conflict can magnify polarization and resentment, increase propaganda and make shared discernment more difficult. Thus, war is not only fought, but also culturally conditioned through simplistic narratives, a friend-or-foe mentality, disinformation and fear. When historical memory fades and the ethical principles that protect civilians and the most vulnerable are weakened, it becomes easier to justify violence as necessary, inevitable or even “sanitized.” It is in this context that humanity is slipping into a violent culture of power, where peace no longer appears as a responsibility to be taken on, but as a fragile interval between conflicts. Today, more than ever, without prejudice to the right to self-defense in the strictest sense, it is important to reaffirm that the “just war” theory, which has all too often been used to justify any kind of war, is now outdated. <a class="fn-ref" href="#orig-note-182">[182]</a> Humanity possesses far more effective and capable tools for promoting human life and resolving conflicts, such as dialogue, diplomacy and forgiveness. The use of force, violence and weapons reflects a relational poverty that always has disastrous consequences for civilian populations.</p>
+<h3 data-section="h-04" id="orig-h-04">Force without limits</h3>
+<p class="para-block" data-section="p-193" id="orig-p-193"><span class="para-num">193.</span>The growth of the military-industrial complex has become a defining feature of the current political landscape and has become a key sector in the economy of various countries. The close link between economic interests, the military apparatus and political decisions produces an “armed nation,” in which war appears as a natural extension of politics, and the arms market becomes an autonomous driving force behind military decisions. Nor can we ignore the enormous economic interests behind war. The armaments industry, and countries that supply weapons, profit from a market that thrives precisely on conflicts. In this sense, there are also financial interests that contribute to fueling tensions in various regions of the world.</p>
+<p class="para-block" data-section="p-194" id="orig-p-194"><span class="para-num">194.</span>Military arsenals are receiving renewed attention. In the past, recognition of the threat posed by weapons capable of destroying all of humanity had promoted paths toward détente and disarmament negotiations. Unfortunately, this approach has been left behind, and the evolution of nuclear arsenals — including the prospect of its “tactical” use — makes the use of such weapons seem less improbable. In this context, the Treaty on the Prohibition of Nuclear Weapons, which came into force in 2021 with the support of over seventy countries, is an important step. However, it risks remaining largely symbolic since the major nuclear powers have not agreed to it. This has led to the widespread yet erroneous belief that nuclear deterrence is an indispensable prerequisite for security. This has also contributed to a new arms race, which is hard to control and accompanied by the gradual dismantling of nuclear reduction agreements, as well as the development of “miniaturized” weapons, that make their use seem like a more viable option.</p>
+<p class="para-block" data-section="p-195" id="orig-p-195"><span class="para-num">195.</span>The same logic applies to conventional warfare. Military force, weak diplomatic initiatives and the complexity of the interests at stake contribute to conflicts that tend to become protracted, with extremely high human and environmental costs. It is much easier to start a war than to stop it, and yet, discussion on conflict prevention remains tragically marginal.</p>
+<p class="para-block" data-section="p-196" id="orig-p-196"><span class="para-num">196.</span>The situation is further destabilized by the presence of new armed operatives, such as jihadist groups, private militias and criminal networks that mark the end of the State’s monopoly on the use of force. Often these groups intertwine vague ideological motivations with concrete economic interests, transforming war into a “way of life” for entire generations of young people and children. Here, the objective is no longer a definitive victory, but the perpetuation of conflict as a source of power and income.</p>
+<h3 data-section="h-05" id="orig-h-05">Weapons and artificial intelligence</h3>
+<p class="para-block" data-section="p-197" id="orig-p-197"><span class="para-num">197.</span>The above-mentioned scenario is linked to the unceasing development of weapons systems, particularly those involving AI. The Holy See has recently observed that the growing ease with which autonomous weapons systems can be deployed makes war more “feasible” and less subject to human control. This violates the principle that armed force should be used only as a last resort in cases of legitimate self-defense. <a class="fn-ref" href="#orig-note-183">[183]</a> For this reason, the development and use of AI in warfare must be subject to the most rigorous ethical constraints, to guarantee respect for human dignity and the sanctity of life and to avoid a race to develop such arms. <a class="fn-ref" href="#orig-note-184">[184]</a></p>
+<p class="para-block" data-section="p-198" id="orig-p-198"><span class="para-num">198.</span>Sometimes there is talk of “artificial moral agents,” as if machines were able to distinguish between right and wrong with greater consistency than a human being. Yet moral judgment cannot be reduced to calculation, for it involves conscience, personal responsibility and the recognition of the other as a person. Therefore, it is not permissible to entrust lethal or otherwise irreversible decisions to artificial systems. No algorithm can make war morally acceptable. AI does not remove the intrinsic inhumanity of conflict; indeed it can only bring about conflict more quickly and render it more impersonal, lowering the threshold for resorting to violence, transforming defense into threat prediction and thus reducing victims to data. In this way, it will accustom us to the idea that violence is inevitable and needs only to be optimized. This does not diminish the importance of instilling, as far as possible, values and sound judgment into the artificial systems we build, so that they can contribute to a moral ecosystem in which humans are better able to listen to their own consciences, as well as allowing AI models to establish appropriate boundaries.</p>
+<p class="para-block" data-section="p-199" id="orig-p-199"><span class="para-num">199.</span>It is not enough to invoke a generic type of ethics. Concrete criteria for discernment must be established. The first such criterion concerns personal responsibility. When a decision to strike becomes automated or opaque, the risk of abdicating responsibility increases. For this reason, the chain of responsibility must be identifiable and verifiable; those who design, train, authorize and employ technology must be held accountable for their decisions. The second criterion pertains to the moral timeframe for making judgments. While AI tends to expedite the decision-making processes, speed and efficiency should never be the supreme motivating force for the irreversible decisions made in the context of war. The third criterion is the identification and protection of civilians. Any technology that facilitates attacks without seeing the face of human beings lowers the moral threshold of conflict. Target selection and the use of force must not confuse combatants and non-combatants, nor ignore the impact on defenseless populations.</p>
+<p class="para-block" data-section="p-200" id="orig-p-200"><span class="para-num">200.</span>These criteria give rise to certain non-negotiable requirements. First, all systems used in a war setting must guarantee the possibility of retracing and reconstructing decision-making processes, so that accountability and blame are not collapsed into “the machine.” Second, the decision to use lethal force cannot be delegated to opaque or automated processes, but must remain under effective, self-aware and responsible human control. Finally, it is imperative to establish a shared framework — also at the international level — in order to curb the technological arms race and ensure robust protection for civilians and the infrastructures necessary for their survival.</p>
+<h3 data-section="h-06" id="orig-h-06">The crisis of multilateralism</h3>
+<p class="para-block" data-section="p-201" id="orig-p-201"><span class="para-num">201.</span>The culture of power also stems from the crisis of the multilateral system. The institutions established to safeguard the concept of a common future for all peoples and a global common good appear to have been weakened. This is due not only to structural limitations, but also to a frequent lack of shared will to support and reform them, or to recognize their moral authority. Instead of making progress, we are regressing from the significant turning point of the twentieth century. After 1989, the collapse of communist regimes in Europe was followed by a predominantly economic globalization, which lacked an adequate political framework capable of sustaining dialogue and peace. An almost blind faith was placed in the ability of the markets to generate prosperity, democracy and stability. In reality, rather than automatically generating unity and peace, globalization has provoked fundamentalist, identity-based and nationalistic reactions. The result is a far cry from genuine multilateralism; instead, what has appeared is a disorderly and conflict-ridden multipolarism with a prevailing sense of mistrust.</p>
+<p class="para-block" data-section="p-202" id="orig-p-202"><span class="para-num">202.</span>What has also re-emerged is the temptation to forge a collective identity in opposition to an enemy, fueled by narratives in which each party portrays itself as a victim entitled to retribution. The reduction of complex issues into simplistic categories — “me first,” “friend or foe,” “us or them” — facilitates decisions that are often irresponsible and undermine mutual trust among nations. The force of international law is thus replaced by the claim that “might makes right.” Consequently, tribunals that are competent for settling disputes between States or dealing with war crimes are often weakened or bypassed, with devastating ramifications for political culture and social cohesion. <a class="fn-ref" href="#orig-note-185">[185]</a></p>
+<p class="para-block" data-section="p-203" id="orig-p-203"><span class="para-num">203.</span>In this context, peacebuilding has been relegated to a secondary role. Cooperation for development, disarmament, conflict prevention and the establishment of mutual trust are neglected in the name of power politics. The achievements of humanitarian law are also being compromised. Indeed, the principle of proportionality in responding to aggression, the protection of access to water, food and essential goods, and respect for the lives of civilians, especially children, come to be regarded as naïve relics of the past.</p>
+<h3 data-section="h-07" id="orig-h-07">A supposed political realism</h3>
+<p class="para-block" data-section="p-204" id="orig-p-204"><span class="para-num">204.</span>We live at a time of significant spiritual and cultural blindness. A false pragmatism urges us to sever the roots of our history, as if it were possible to inaugurate a kind of “new creation” detached from the past. Even those who cite important moral principles can fall into this historical nihilism, mistakenly believing that the atrocities of the twentieth century can never happen again. Yet, in reality, the same dynamics are re-emerging under new guises. The mentality of armed equilibrium and deterrence appears to be reasserting itself. Today, however, in contrast to the two-sided dynamic of the Cold War, the proliferation of operatives and battlefields makes this mentality increasingly fragile. Escalating conflicts lead to asymmetric and “hybrid” wars, fought not only on the battleground but also on the economic, financial and cyber fronts, where disinformation and campaigns that feed people’s fears are used to manipulate public opinion. In many countries, including those in the Global South, increased military spending is presented as the only response to an uncertain future or perceived threats. Meanwhile, the real cost falls on the poorest, who see resources for healthcare, education and social services being reduced.</p>
+<p class="para-block" data-section="p-205" id="orig-p-205"><span class="para-num">205.</span>At the core of these issues is a false realism, based not only on the prevailing mentality of force, but on the cultural and anthropological belief that war is an inevitable part of human nature. It is said that things have always been this way, except for occasional pauses, and that it will always be so! As a result, the concern is no longer the search for peace — which has been lost as a point of reference on the international stage — but rather how and when to take military action. This same argument maintains that it would be irresponsible not to prepare for conflict. I would argue, however, that what is truly irresponsible is <em>Realpolitik</em>, the form of political “realism” that sows in consciences and in society an attitude of resignation to the inevitability of war, and dismisses peace and dialogue as utopian or irrational positions that ignore the risks at stake. In fact, peace is neither a naïve hope nor merely the absence of war; instead, it is always possible as the fruit of justice and charity.</p>
+<p class="para-block" data-section="p-206" id="orig-p-206"><span class="para-num">206.</span>In such a climate, nihilism and pragmatism become intertwined and end up normalizing grave errors. Religious extremism and identity-based fanaticism ally themselves with irrational economic policies, while politics often turns to misinformation and ridiculing opponents, and systematically cultivating fears and resentments. Thus, diversity is increasingly perceived as a threat, which fuels a desire for possession, a will to dominate, hegemonic ambitions, abuses of power and a fear of those who are different, thereby creating an environment in which new conflicts can develop almost imperceptibly. <a class="fn-ref" href="#orig-note-186">[186]</a></p>
+<p class="para-block" data-section="p-207" id="orig-p-207"><span class="para-num">207.</span>This, then, is the fertile ground for new wars that are perhaps even more dangerous than those of the past, since they tend to disregard all ethical limits. What was once considered unacceptable can now be carried out almost without hesitation, while the international response is increasingly influenced more by the interests of individual Governments than by the objective gravity of situations. Decisions now seem to be driven almost exclusively by economic calculations, justified through media distortions, manufactured enthusiasm and “dreams” that inevitably shatter, generating frustration and further violence. When people come to believe that nothing is genuinely true and that principles are hollow words, then the fuse in their hearts is lit for new eruptions of intolerance and aggression.</p>
+<p class="para-block" data-section="p-208" id="orig-p-208"><span class="para-num">208.</span>In these situations, the issue of concrete safeguards to prevent future violence remains an open question. When a culture normalizes and justifies conflict, a dangerous pathway opens up, in that what seems unthinkable today may become acceptable tomorrow in the name of utility or security. In countries marked by serious social tensions, we cannot rule out the possibility that some leaders may consider armed conflict as an effective way of diverting attention from domestic problems and a cynical tool for managing difficulties.</p>
+<p class="para-block" data-section="p-209" id="orig-p-209"><span class="para-num">209.</span>A particular responsibility rests on the shoulders of those who work in the field of research. All the key players in this field — scientists, business owners, investors, academic authorities, politicians and others — must work with a transparent and responsible mindset, while maintaining an acute awareness of the broader context of the technological advancements they help to cultivate, including those related to AI. When people limit themselves to looking only at their own sector, they may deceive themselves into believing they are performing actions that are morally neutral and avoid questions about the ultimate ends that guide certain experiments. In this way, they risk cooperating — perhaps unknowingly — with questionable projects that fuel new forms of violence, manipulation and dominance.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-177"><strong>[177]</strong> Cf. Saint Paul VI, <em>Regina Caeli</em> (17 May 1970): <em>Insegnamenti di Paolo VI</em>, vol. VIII, 506.</li>
+<li id="orig-note-178"><strong>[178]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 183: <em>AAS</em> 112 (2020), 1033-1034.</li>
+<li id="orig-note-179"><strong>[179]</strong> Cf. Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 26: <em>AAS</em> 58 (1966), 1046-1047.</li>
+<li id="orig-note-180"><strong>[180]</strong> Saint Paul VI, Address to the 20th General Assembly of the United Nations (4 October 1965): <em>AAS</em> 57 (1965), 881.</li>
+<li id="orig-note-181"><strong>[181]</strong> United Nations, <em>United Nations Charter</em>, San Francisco (26 June 1945), Preamble.</li>
+<li id="orig-note-182"><strong>[182]</strong> Cf. Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 258: <em>AAS</em> 112 (2020), 1061: “In recent decades, every single war has been ostensibly ‘justified.’ The Catechism of the Catholic Church speaks of the possibility of legitimate defense by means of military force, which involves demonstrating that certain ‘rigorous conditions of moral legitimacy’ have been met. Yet it is easy to fall into an overly broad interpretation of this potential right. In this way, some would also wrongly justify even ‘preventive’ attacks or acts of war that can hardly avoid entailing ‘evils and disorders graver than the evil to be eliminated.’”</li>
+<li id="orig-note-183"><strong>[183]</strong> Cf. Dicastery for the Doctrine of the Faith — Dicastery for Culture and Education, Note <em>Antiqua et Nova</em> (14 January 2025), 99: <em>AAS</em> 117 (2025), 202-203.</li>
+<li id="orig-note-184"><strong>[184]</strong> Cf. ibid., 103: <em>AAS</em> 117 (2025), 204.</li>
+<li id="orig-note-185"><strong>[185]</strong> Cf. Address to the Participants in the Plenary Session of the “Reunion of Aid Agencies for the Oriental Churches (ROACO)” (26 June 2025): <em>AAS</em> 117 (2025), 847-849.</li>
+<li id="orig-note-186"><strong>[186]</strong> Cf. Francis, Message for the 53rd World Day of Peace (8 December 2019): <em>AAS</em> 112 (2020), 54-61.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_010.html" class="pager-btn">← SEC_010</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_012.html" class="pager-btn">SEC_012 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_011</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】Chapter 5-1 — 愛の文明と権力の文化</h1>
+<p class="para-block" data-section="p-182" id="trans-p-182"><span class="para-num">182.</span>AIが生活と社会の特定の側面をどのように変容させているか、とりわけ人間の尊厳に及ぼす深刻な影響を考察してきた今、わたしたちはさらに悲劇的な問題である戦争へと目を向けなければなりません。ここで問われているのは、単に新しい道具の効率性だけではなく、倫理と責任から切り離された技術が生と死に関する決定をより迅速かつ非人格的なものとし、武力行使を即座に実行可能な選択肢として提示してしまう危険性です。相互依存がいっそう深まる世界において、平和は数ある課題の一つではなく、普遍的な共通善の前提条件であり、諸国民、とりわけ統治の責任を負う人々の道徳的成熟度を測る試金石なのです。</p>
+<p class="para-block" data-section="p-183" id="trans-p-183"><span class="para-num">183.</span>デジタル革命は紛争の性質を変えつつあります。通常戦争と並んで、サイバー攻撃、情報操作、影響工作、戦略的決定の自動化といったハイブリッド形態が存在します。AIは、とりわけ多くの技術が本質的に両義的（アンビバレント）である文脈において、これらのプロセスを加速させる要因として作用します。その結果、防衛のために作られたものが急速に攻撃へと転用され、保護と侵略のあいだの微妙な境界線が曖昧になります。AIは民間人の防衛と保護を強化し得る一方で、武力行使の敷居を下げ、人々を責任から遮蔽し、敵を統計数値へ、犠牲者を「副次的被害（コラテラル・ダメージ）」へと貶める文化を助長しかねません。こうした変容を前にして、わたしたちは社会教説の諸原理――人間の尊厳、共通善、財の普遍的用途、補完性、連帯、そして正義――を想起しなければなりません。これらは技術が真に人類に奉仕しているのか、それとも人類を従属させているのかを判断する基準だからです。したがって、わたしたちはこれらの原理を意思決定の指針と見なすべきです。</p>
+<p class="para-block" data-section="p-184" id="trans-p-184"><span class="para-num">184.</span>そこで本章では、序論において聖書の象徴を通じてすでに喚起した、相反する二つのアプローチを比較します。一方には、力と高慢に頼ってバベルの塔を築こうとする誘惑があります。他方には、ネヘミヤの時代のように、人間性と共通善を守りながらエルサレムを「一つひとつ」再建するために求められる忍耐があります。</p>
+<p class="para-block" data-section="p-185" id="trans-p-185"><span class="para-num">185.</span>世界的な動態を観察すれば、分極化と暴力によって特徴づけられる「権力の文化」が広がっていることを、より明確に認識することができます。現代のバベルは、グローバル化したテクノクラシー的パラダイムのうちにだけでなく、優位性を維持しようとする大国と、その優位性を奪取しようとする勢力とのあいだの遠隔的な衝突――その結果として多数の地域紛争が生じています――のうちにも見いだされます。さらに、非人間化する野心に駆られて、いっそう強力な技術を開発し、あるいはその支配権を確保しようとする競争には、果てがないように見えます。それでもなお、この下降螺旋にもかかわらず、人間であり続けようと努め、共存と平和の聖なる都を築くために働いている人類の大きな姿を垣間見ることもできます。あまりにもしばしば、わたしたちはこの都の無自覚な建設者であり不器用な建築家であって、寛大な行いはできても全体的なビジョンを欠いています。この建設事業はより緩やかで、目立たず、華やかさにも欠けますが、家族から国家、さらには諸国民間の関係に至るまで、あらゆる共同体の意識的かつ明確な責任となるために、より深い理解とより大きな協調を待ち望んでいます。この献身の展望、この希望の建設現場こそ、わたしたちが「愛の文明」と呼ぶものなのです。</p>
+<h2 data-section="h-01" id="trans-h-01">デジタル時代における愛の文明</h2>
+<p class="para-block" data-section="p-186" id="trans-p-186"><span class="para-num">186.</span>聖パウロ六世が「愛の文明」という言葉を生み出したとき<a class="fn-ref" href="#trans-note-177">[177]</a>、世界は冷戦、軍拡競争、そして深刻な経済的不安定のただ中にありました。その文脈において教会は、体制間のイデオロギー的対立に代わる別の道を提示し、正義と愛徳が織り合わされ、愛が経済・政治・文化生活の指導原理となる社会秩序を構想しました。今日、わたしたちはこのビジョンを断固として取り戻さなければなりません。愛の文明は素朴なユートピアではなく、愛徳を正義の構造へと具体化し、友愛に制度的な形を与え、他者――個人であれ諸国民であれ――を共通善を築くために不可欠な味方と見なす、厳しい要請を伴うプロジェクトだからです。回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』が想起させたように、この社会的な愛だけが文化となり規範となる力を持ち、それによって安定した国際秩序をもたらし、単なる武装共存を、未来を共有する共同体へと変革することができるのです。<a class="fn-ref" href="#trans-note-178">[178]</a></p>
+<p class="para-block" data-section="p-187" id="trans-p-187"><span class="para-num">187.</span>この洞察は、現在のデジタル変革の文脈においていっそう根本的な意味を持ちます。デジタル・ネットワーク、グローバル化した経済、そしてAIの発展は、ますます緊密な結びつきを生み出し、ある場所で下された決定を、別の場所で生じる影響とリアルタイムで結びつけています。この意味で、諸国民間の増大する相互依存に関する第二バチカン公会議の言葉は今日なお時宜にかなっています。共通善は、人類家族全体に関わる権利と義務を伴いながら、ますます普遍的な次元を帯びつつあるからです。<a class="fn-ref" href="#trans-note-179">[179]</a> それゆえ、愛の文明のプロジェクトは、この強いられた相互依存を、意志され選択された連帯へと変容させる課題を引き受けなければなりません。これこそ技術的プロセスの指導原理です。人工知能がわたしたちをより効率的に、あるいはより緊密に接続するだけでは不十分です。それはまた、デジタルな近接性が真の出会いと相互のケアの機会となるような、権利と義務を共有する普遍的な人類家族を築くために奉仕しなければならないのです。</p>
+<h2 data-section="h-02" id="trans-h-02">権力の文化</h2>
+<p class="para-block" data-section="p-188" id="trans-p-188"><span class="para-num">188.</span>現代において、資源の保有と支配する能力が議題と意思決定の基準を左右しがちな「権力の文化」が定着しつつあります。こうして人類の共通善は背景へと追いやられ、戦火にある人々の具体的な悲劇は戦略的利益との関係において副次的な考慮事項へと貶められます。この権力の文化は社会に浸透し、人間関係や行動様式を変化させ、戦争を常態化し、際限なき軍事力を追求し、多国間主義の危機に乗じ、ほかに選択肢はないと主張する偽りの現実主義を煽ることによって拡大していきます。</p>
+<h3 data-section="h-03" id="trans-h-03">戦争の常態化</h3>
+<p class="para-block" data-section="p-189" id="trans-p-189"><span class="para-num">189.</span>1965年、聖パウロ六世の言葉が国連総会に力強く響き渡りました。「二度と戦争を、二度と戦争を！」<a class="fn-ref" href="#trans-note-180">[180]</a>。平和への願いと宣言にもかかわらず、過去六十年間が驚くべき残虐さを伴う紛争によって刻まれてきたことをわたしたちは認めなければなりません。それらの紛争はしばしば民間人に大規模な被害をもたらし、罪のない犠牲者の死、大量避難、社会の不安定化、そして癒えぬ傷跡を残しました。それでもなお、公的言説においては、戦争は厳格な倫理的・法的制限に服する最後の手段にとどまるべきであり、つねに平和という政治的ビジョンに向けられていなければならないという確信が広く共有されていました。第一次世界大戦直後の展開に続き、第二次世界大戦後に一つの転換点が訪れました。とりわけ国際連合憲章が「将来の世代を戦争の惨害から救う」<a class="fn-ref" href="#trans-note-181">[181]</a>という意図をもって証言しているように、平和が国際秩序の焦点に据えられたのです。同様に、多くの国の憲法も武力行使を極めて限定的かつ極限的な状況に制限しました。冷戦期においてさえ、深刻な紛争が存在したにもかかわらず、新たな世界大戦はいかなる代償を払っても回避しなければならないという自覚が保たれていました。</p>
+<p class="para-block" data-section="p-190" id="trans-p-190"><span class="para-num">190.</span>しかし今日、わたしたちは公的言説と再軍備に関する決定において真のパラダイムシフトを目の当たりにしています。これまで戦争の使用を制限してきた倫理的原理そのものが侵食される一方で、国際政治の道具としての戦争が憂慮すべき復活を遂げているのです。長期化する地域紛争、緊張のエスカレーション、相互の威嚇がほとんど日常茶飯事となり、もはや克服されたと思われていた領土拡張の欲望に駆られた紛争形態が再び姿を現しています。世論は、対立と衝突を優先するアルゴリズムによってしばしば増幅される、分極化したメディアの物語によって次第に形づくられ、条件づけられています。</p>
+<p class="para-block" data-section="p-191" id="trans-p-191"><span class="para-num">191.</span>またわたしたちは、ホロコーストや二つの世界大戦の直接の証言が失われつつある中で、憂慮すべき歴史的記憶の喪失をも目の当たりにしています。これは、フェイクニュースや物語の操作が過去に学んだ教訓を覆い隠す文脈において、過去の恣意的あるいは歪曲された書き換えをもたらします。戦争の惨禍に関する生きた記憶がなければ、政治的決定は長期的な帰結を顧みることなく、力のみに基づいて下される危険にさらされます。</p>
+<p class="para-block" data-section="p-192" id="trans-p-192"><span class="para-num">192.</span>これらすべてに対し、メディアとデジタルの次元が新たな決定的要素を加えています。通信ネットワーク、断片化した情報環境、そして対立に報いるアルゴリズムは、分極化と怨恨を拡大し、プロパガンダを増大させ、共有された識別をいっそう困難にしかねません。こうして戦争は、単に戦場で戦われるだけでなく、単純化された物語、敵か味方かという心性、偽情報、そして恐怖を通じて文化的に条件づけられるのです。歴史的記憶が薄れ、民間人や最も弱い人々を守る倫理的原理が弱まるとき、暴力を必要なもの、避けられないもの、さらには「無菌化された（クリーンな）」ものとして正当化することが容易になります。まさにこの文脈において、人類は暴力的な権力の文化へと滑り落ちつつあり、そこでは平和は引き受けるべき責任ではなく、紛争と紛争のあいだの脆い幕間としてしか映らなくなっています。今日、これまで以上に、最も厳密な意味での自衛権を損なうことなく、あらゆる種類の戦争を正当化するためにあまりにも頻繁に用いられてきた「正戦論」がもはや時代遅れであることを再確認することが重要です。<a class="fn-ref" href="#trans-note-182">[182]</a> 人類は、対話、外交、そして赦しといった、人間の生命を促進し紛争を解決するための、はるかに効果的で有能な手段を備えています。武力、暴力、そして兵器の使用は、つねに民間人に壊滅的な結果をもたらす関係性の貧困を映し出しているのです。</p>
+<h3 data-section="h-04" id="trans-h-04">際限なき武力</h3>
+<p class="para-block" data-section="p-193" id="trans-p-193"><span class="para-num">193.</span>軍産複合体の拡大は、現在の政治情勢を特徴づける要素となり、さまざまな国の経済における基幹部門となっています。経済的利益、軍事機構、そして政治的決定の緊密な結びつきは「武装国家」を生み出し、そこでは戦争が政治の自然な延長のように見え、兵器市場が軍事的決定を動かす自律的な原動力となります。戦争の背後にある莫大な経済的利益も無視できません。軍需産業および兵器を供給する国々は、まさに紛争によって繁栄する市場から利益を得ています。この意味で、世界各地の緊張を煽ることに寄与している金融的利益も存在するのです。</p>
+<p class="para-block" data-section="p-194" id="trans-p-194"><span class="para-num">194.</span>軍事兵器庫が再び注目を集めています。かつては、全人類を滅ぼし得る兵器がもたらす脅威への認識が、デタント（緊張緩和）と軍縮交渉への道を促しました。残念なことに、このアプローチは置き去りにされ、「戦術的」使用の見通しを含む核戦力の進化は、そうした兵器の使用を以前ほどあり得ないものではないかのように見せています。この文脈において、70か国以上の支持を得て2021年に発効した核兵器禁止条約は重要な一歩です。しかし、主要な核保有国が同意していないため、主として象徴的なものにとどまる危険があります。このことは、核抑止が安全保障の不可欠な前提条件であるという、広く流布しているものの誤った信念につながっています。またそれは、核軍縮合意の段階的な解体や、使用をより現実的な選択肢のように見せる「小型化」兵器の開発を伴う、制御困難な新たな軍拡競争をも助長しています。</p>
+<p class="para-block" data-section="p-195" id="trans-p-195"><span class="para-num">195.</span>同じ論理は通常戦争にも当てはまります。軍事力、脆弱な外交的イニシアティブ、そして絡み合う利害の複雑さは、極めて高い人的・環境的コストを伴って長期化しがちな紛争を生み出します。戦争を始めることは、それを止めることよりもはるかに容易であるにもかかわらず、紛争予防に関する議論は悲劇的なほど周縁に追いやられたままです。</p>
+<p class="para-block" data-section="p-196" id="trans-p-196"><span class="para-num">196.</span>状況はさらに、国家による武力独占の終焉を示すジハード主義勢力、民間民兵、犯罪ネットワークといった新たな武装勢力の存在によって不安定化しています。これらの集団はしばしば曖昧なイデオロギー的動機と具体的な経済的利益を絡み合わせ、若者や子どもたちの世代全体にとって戦争を「生き方」へと変えてしまっています。そこでの目的はもはや決定的な勝利ではなく、権力と収入の源泉としての紛争の永続化なのです。</p>
+<h3 data-section="h-05" id="trans-h-05">兵器と人工知能</h3>
+<p class="para-block" data-section="p-197" id="trans-p-197"><span class="para-num">197.</span>上述のシナリオは、兵器システム、とりわけAIを組み込んだ兵器システムの絶え間ない開発と結びついています。聖座は近年、自律型兵器システムがますます容易に配備できるようになることで、戦争がより「実行可能」となり、人間の統制を受けにくくなっていると指摘しました。これは、武力は正当な自衛の場合における最後の手段としてのみ行使されるべきであるという原則に違反します。<a class="fn-ref" href="#trans-note-183">[183]</a> それゆえ、戦争におけるAIの開発と使用は、人間の尊厳と生命の尊厳への尊重を保障し、そうした兵器の開発競争を回避するために、最も厳格な倫理的制約の下に置かれなければなりません。<a class="fn-ref" href="#trans-note-184">[184]</a></p>
+<p class="para-block" data-section="p-198" id="trans-p-198"><span class="para-num">198.</span>時として「人工道徳行為者（アーティフィシャル・モラル・エージェント）」について語られ、あたかも機械が人間よりも一貫して善悪を識別できるかのように言われることがあります。しかし、道徳的判断は計算へと還元することはできません。それは良心、個人的な責任、そして他者をペルソナとして承認することを伴うからです。したがって、致死的あるいは不可逆的な決定を人工システムに委ねることは許されません。いかなるアルゴリズムも、戦争を道徳的に容認可能なものにすることはできません。AIは紛争の本質的な非人間性を取り除くのではなく、むしろ紛争をより迅速にもたらし、より非人格的なものとし、暴力に訴える敷居を下げ、防衛を脅威予測へと変質させ、ひいては犠牲者をデータへと還元することしかできないのです。こうしてAIは、暴力は避けられないものであり、ただ最適化されればよいのだという考えに、わたしたちを慣らしてしまいます。このことは、わたしたちが構築する人工システムにできる限り価値観と健全な判断を組み込むことの重要性を損なうものではありません。それによってシステムが、人間が自らの良心の声によりよく耳を傾けられる道徳的生態系に貢献し、またAIモデルが適切な境界を設定できるようにするためです。</p>
+<p class="para-block" data-section="p-199" id="trans-p-199"><span class="para-num">199.</span>一般的な倫理を呼びかけるだけでは十分ではありません。識別のための具体的な基準を確立しなければなりません。第一の基準は、個人的な責任に関わるものです。攻撃の決定が自動化され、あるいは不透明になるとき、責任放棄のリスクが高まります。それゆえ、責任の連鎖は特定可能かつ検証可能でなければならず、技術を設計し、訓練し、承認し、運用する人々は、自らの決定に対して説明責任を負わなければなりません。第二の基準は、判断を下すための道徳的時間枠に関わるものです。AIは意思決定プロセスを迅速化する傾向がありますが、戦争という文脈において下される不可逆的な決定にとって、速度と効率性が最高の動機となっては決してなりません。第三の基準は、民間人の識別と保護です。人間の顔を見ることなく攻撃を容易にするいかなる技術も、紛争の道徳的敷居を下げます。標的の選定と武力の行使は、戦闘員と非戦闘員を混同してはならず、無防備な人々への影響を無視してはなりません。</p>
+<p class="para-block" data-section="p-200" id="trans-p-200"><span class="para-num">200.</span>これらの基準から、譲ることのできないいくつかの要件が導かれます。第一に、戦争状況で使用されるすべてのシステムは、説明責任と過失が「機械」へと押し付けられてしまわないよう、意思決定プロセスを遡って再構成できる可能性を保障しなければなりません。第二に、致死的武力を行使する決定は、不透明あるいは自動化されたプロセスに委譲してはならず、実効的で自覚的かつ責任ある人間の統制の下にとどまらなければなりません。最後に、技術的軍拡競争を抑制し、民間人とその生存に不可欠なインフラに対する強固な保護を保障するために、国際レベルを含めた共通の枠組みを確立することが不可欠です。</p>
+<h3 data-section="h-06" id="trans-h-06">多国間主義の危機</h3>
+<p class="para-block" data-section="p-201" id="trans-p-201"><span class="para-num">201.</span>権力の文化はまた、多国間主義システムの危機からも生じています。すべての国民の共通の未来と地球規模の共通善という理念を守るために設立された諸機関は、弱体化しているように見えます。これは構造的な限界によるだけでなく、それらを支援し改革しようという共通の意志、あるいはその道徳的権威を認めようという意志がしばしば欠如していることによるものです。前進するどころか、わたしたちは二十世紀の重大な転換点から後退しつつあります。1989年以降、ヨーロッパにおける共産主義体制の崩壊に続いたのは、対話と平和を支えるに足る適切な政治的枠組みを欠いた、主として経済的なグローバル化でした。市場が繁栄、民主主義、安定を生み出す能力に対して、ほとんど盲目的な信頼が置かれたのです。現実には、グローバル化は自動的に一致と平和を生み出すのではなく、原理主義的、アイデンティティ主義的、ナショナリズム的な反発を引き起こしました。その結果は真の多国間主義とはほど遠く、代わりに現れたのは、不信感が支配する無秩序で紛争に満ちた多極主義なのです。</p>
+<p class="para-block" data-section="p-202" id="trans-p-202"><span class="para-num">202.</span>また再び頭をもたげているのは、敵に対抗することで集団的アイデンティティを築こうとする誘惑であり、それは各当事者が自らを報復の権利を持つ被害者として描く物語によって煽られています。複雑な問題を「自分第一」「敵か味方か」「我々か彼らか」といった単純化されたカテゴリーへと還元することは、しばしば無責任な決定を助長し、諸国民間の相互信頼を損ないます。こうして国際法の力は「力こそ正義」という主張に取って代わられます。その結果、国家間の紛争を解決したり戦争犯罪を裁いたりする権限を持つ法廷はしばしば弱体化され、あるいは迂回され、政治文化と社会的結束に壊滅的な影響を及ぼしています。<a class="fn-ref" href="#trans-note-185">[185]</a></p>
+<p class="para-block" data-section="p-203" id="trans-p-203"><span class="para-num">203.</span>この文脈において、平和構築は副次的な役割へと追いやられています。開発協力、軍縮、紛争予防、相互信頼の醸成は、権力政治の名の下に軽視されています。人道法の成果もまた損なわれつつあります。実際、侵略への対応における比例の原則、水・食料・不可欠な物資へのアクセスの保護、そして民間人、とりわけ子どもたちの生命への尊重は、過去の素朴な遺物と見なされるようになっているのです。</p>
+<h3 data-section="h-07" id="trans-h-07">偽りの政治的現実主義</h3>
+<p class="para-block" data-section="p-204" id="trans-p-204"><span class="para-num">204.</span>わたしたちは深刻な霊的・文化的盲目の時代に生きています。偽りのプラグマティズムは、あたかも過去から切り離された一種の「新たな創造」を始められるかのように、歴史の根を断ち切るようわたしたちを促します。重要な道徳的原理を引き合いに出す人々でさえ、二十世紀の残虐行為は二度と起こり得ないと誤って信じ込み、この歴史的ニヒリズムに陥ることがあります。しかし現実には、同じ力学が新たな装いの下で再び現れています。武装均衡と抑止の心性が再び力を得ているように見えます。しかし今日、冷戦期の二極的力学とは対照的に、関与する主体と戦場の拡散によって、この心性はますます脆弱なものとなっています。エスカレートする紛争は非対称戦争や「ハイブリッド」戦争へと発展し、戦場だけでなく経済・金融・サイバーの領域でも戦われ、そこでは偽情報や人々の恐怖を煽るキャンペーンが世論操作に用いられています。グローバル・サウスの国々を含む多くの国々で、軍事費の増額が不確実な未来や認識された脅威に対する唯一の対応策として提示されています。その一方で、本当の代償を払うのは最も貧しい人々であり、医療、教育、社会サービスのための資源が削減されていくのを目の当たりにしているのです。</p>
+<p class="para-block" data-section="p-205" id="trans-p-205"><span class="para-num">205.</span>これらの問題の核心には偽りの現実主義があります。それは単に力の優位という支配的心性だけでなく、戦争は人間本性の避けられない一部であるという文化的・人間学的信念に基づいています。時折の休止期間を除けば、物事はつねにそうであったし、これからもつねにそうであろう、と言われるのです。その結果、国際舞台における基準点としての平和の探求はもはや関心事ではなくなり、むしろいつ、どのように軍事行動をとるかが関心事となります。同じ議論は、紛争に備えないのは無責任だと主張します。しかしわたしは、真に無責任なのは「レアルポリティーク（<em>Realpolitik</em>）」――すなわち、人々の良心と社会のうちに戦争の不可避性への諦念を植え付け、平和と対話を、懸けられているリスクを無視したユートピア的あるいは非合理的な立場として退ける政治的「現実主義」――であると主張します。事実、平和は素朴な希望でも、単なる戦争の不在でもなく、正義と愛徳の実りとしてつねに可能なものなのです。</p>
+<p class="para-block" data-section="p-206" id="trans-p-206"><span class="para-num">206.</span>このような風潮の中で、ニヒリズムとプラグマティズムが絡み合い、重大な過ちを常態化してしまいます。宗教的過激主義とアイデンティティに基づく狂信が非合理的な経済政策と結びつく一方で、政治はしばしば誤情報や政敵の嘲笑に訴え、恐怖と怨恨を組織的に培います。こうして多様性はますます脅威として認識されるようになり、所有欲、支配欲、覇権的野心、権力の濫用、そして異なる者への恐怖を煽り立て、それによって新たな紛争がほとんど気づかれないうちに育つ環境が生み出されるのです。<a class="fn-ref" href="#trans-note-186">[186]</a></p>
+<p class="para-block" data-section="p-207" id="trans-p-207"><span class="para-num">207.</span>これこそ、あらゆる倫理的限界を無視しがちであるがゆえに、おそらく過去のもの以上に危険な新しい戦争の肥沃な土壌です。かつては容認できないと考えられていたことが、今やほとんど躊躇なく実行され得る一方で、国際社会の対応は事態の客観的な重大性よりも、ますます個々の政府の利害によって左右されるようになっています。決定は今やほとんど経済的計算のみによって動かされているように見え、メディアの歪曲、作り出された熱狂、そして必然的に砕け散ってさらなる欲求不満と暴力を生む「夢」によって正当化されています。真に真実なものなど何もなく、原理原則は空虚な言葉にすぎないと人々が信じるようになるとき、その心のうちに、新たな不寛容と攻撃性の噴出へとつながる導火線に火が点されるのです。</p>
+<p class="para-block" data-section="p-208" id="trans-p-208"><span class="para-num">208.</span>こうした状況において、将来の暴力を防ぐための具体的な歯止めの問題は、未解決のまま残されています。ある文化が紛争を常態化し正当化するとき、今日には考えられないように思えることが、明日には有用性や安全保障の名の下に容認可能となり得るという危険な道が開かれます。深刻な社会的緊張を抱える国々においては、一部の指導者が武力紛争を国内問題から注意をそらす効果的な手段、あるいは困難を乗り切るための冷笑的な道具と見なす可能性も排除できません。</p>
+<p class="para-block" data-section="p-209" id="trans-p-209"><span class="para-num">209.</span>研究分野で働く人々の肩には、特別な責任が課せられています。科学者、企業経営者、投資家、学術機関の責任者、政治家など、この分野のすべての主要な担い手は、AIに関連するものを含め、自らが育むのを助けている技術進歩のより広い文脈に対する鋭い自覚を保ちつつ、透明かつ責任ある心構えをもって働かなければなりません。人々が自らの専門分野だけを見ることに視野を限るとき、自分たちは道徳的に中立な行為を行っていると自らを欺き、特定の実験を導く究極の目的についての問いを避けてしまいかねません。こうして彼らは――おそらくは知らぬうちに――新たな形態の暴力、操作、支配を助長する疑わしいプロジェクトに協力してしまう危険を冒しているのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-177"><strong>[177]</strong> 参照：聖パウロ六世、「アレルヤの祈り（<em>Regina Caeli</em>）」（1970年5月17日）：<em>Insegnamenti di Paolo VI</em>, vol. VIII, 506。</li>
+<li id="trans-note-178"><strong>[178]</strong> 参照：フランシスコ、回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』（2020年10月3日）、183：<em>AAS</em> 112 (2020), 1033-1034。</li>
+<li id="trans-note-179"><strong>[179]</strong> 参照：第二バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』、26：<em>AAS</em> 58 (1966), 1046-1047。</li>
+<li id="trans-note-180"><strong>[180]</strong> 聖パウロ六世、第20回国連総会での演説（1965年10月4日）：<em>AAS</em> 57 (1965), 881。</li>
+<li id="trans-note-181"><strong>[181]</strong> 国際連合、『国際連合憲章』、サンフランシスコ（1945年6月26日）、前文。</li>
+<li id="trans-note-182"><strong>[182]</strong> 参照：フランシスコ、回勅『兄弟の皆さん（<em>Fratelli Tutti</em>）』（2020年10月3日）、258：<em>AAS</em> 112 (2020), 1061。「ここ数十年、あらゆる戦争が見せかけ上『正当化』されてきました。『カトリック教会のカテキズム』は軍事力による正当防衛の可能性について語り、それには『道徳的正当性の厳格な諸条件』が満たされていることを証明する必要があると述べています。しかし、この潜在的権利を過度に広く解釈する過ちに陥るのは容易です。こうしてある人々は、排除すべき悪よりも『はるかに深刻な悪と無秩序』を招くことをほとんど避けられない『予防』攻撃や戦争行為さえも、誤って正当化しようとするのです。」</li>
+<li id="trans-note-183"><strong>[183]</strong> 参照：教理省・文化教育省、ノート『古くて新しいもの（<em>Antiqua et Nova</em>）』（2025年1月14日）、99：<em>AAS</em> 117 (2025), 202-203。</li>
+<li id="trans-note-184"><strong>[184]</strong> 参照：同書、103：<em>AAS</em> 117 (2025), 204。</li>
+<li id="trans-note-185"><strong>[185]</strong> 参照：東方教会援助機関連合（ROACO）総会参加者への演説（2025年6月26日）：<em>AAS</em> 117 (2025), 847-849。</li>
+<li id="trans-note-186"><strong>[186]</strong> 参照：フランシスコ、第53回「世界平和の日」メッセージ（2019年12月8日）：<em>AAS</em> 112 (2020), 54-61。</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_010.html" class="pager-btn">← SEC_010</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_012.html" class="pager-btn">SEC_012 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_011</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】Chapter 5-1 — 愛の文明と権力の文化</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>第5章の前半となる本節（段落182〜209）は、AIとデジタル革命が最も悲劇的な形で現れる領域――<strong>現代の戦争、軍拡競争、AI兵器、そして国際秩序の崩壊</strong>――を正面から見据えます。</p>
+<p>序論で提示された聖書的モチーフ、すなわち「<strong>力と高慢で築くバベルの塔（権力の文化）</strong>」と「<strong>ネヘミヤのように一つひとつ再建するエルサレム（愛の文明）</strong>」の対比を軸に、現代世界が滑り落ちつつある「権力の文化」の5つの症状（1.戦争の常態化、2.際限なき武力、3.兵器とAI、4.多国間主義の危機、5.偽りの政治的現実主義）を徹底的に解剖しています。</p>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>愛の文明――強いられた相互依存から選ばれた連帯へ（段落186〜187）</h3>
+<p>聖パウロ六世が1970年に提唱した「<strong>愛の文明（civilization of love）</strong>」を、デジタル時代に合わせて再定義しています。それは素朴な理想論ではなく、愛徳を正義の制度へと具体化し、AIやネットワークによって生じた「強いられた相互依存」を「<strong>意志され選択された連帯</strong>」へと転換する実践的プロジェクトです。</p>
+<h3>「正戦論」はもはや時代遅れ（段落192・注182）</h3>
+<p>最も厳密な意味での自衛権は否定しないとしつつ、教皇フランシスコ『兄弟の皆さん』第258項を継承し、あらゆる戦争を正当化する口実に使われてきた「<strong>正戦論（just war theory）</strong>」はもはや時代遅れであると明言します。対話・外交・赦しこそが人類のより有能な手段であり、武力は「関係性の貧困」の表れであると断じています。</p>
+<h3>「人工道徳行為者」の否定と致死的判断の禁止（段落198〜200）</h3>
+<p>機械が人間より一貫して善悪を判断できるとする「人工道徳行為者（artificial moral agents）」論を明確に退けます。道徳的判断は計算ではなく良心とペルソナの承認に関わるため、<strong>致死的・不可逆的な決定をAIや自動システムに委ねることは一切許されない</strong>と宣言しています。</p>
+<h3>偽りの現実主義（<em>Realpolitik</em>）と研究者の道徳的中立神話の否定（段落205・209）</h3>
+<p>「戦争は人間本性の一部であり不可避だ」と説く<em>Realpolitik</em>こそが、平和への責任を放棄する「真に無責任な立場」であると反転させます。さらに節の結び（段落209）では、科学者・企業経営者・投資家・大学・政治家に向けて、「自分の専門分野だけを見て道徳的中立を装う自己欺瞞」を戒め、技術進歩の究極目的に対する責任を鋭く問うています。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<h3>1. AI兵器に対する「3つの識別基準」と「3つの譲れない要件」（段落199〜200）</h3>
+<p>本節のAI倫理の中核をなす軍事AIの原則は、以下の通り明確に対応づけられています。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: left;">識別基準（段落199）</th>
+<th style="text-align: left;">対応する譲れない要件（段落200）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>個人的な責任</strong>（設計・訓練・承認・運用の責任連鎖の特定）</td>
+<td style="text-align: left;">意思決定プロセスを遡って再構成でき、「機械」に過失を押し付けない仕組み</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>道徳的時間枠</strong>（速度や効率性を不可逆な判断の最高動機にしない）</td>
+<td style="text-align: left;">致死的武力行使の決定を自動プロセスに委譲せず、自覚的・責任ある人間の統制下に置く</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>民間人の識別と保護</strong>（顔を見ない攻撃による道徳的敷居の低下を防ぐ）</td>
+<td style="text-align: left;">技術的軍拡競争を抑制し、民間人と生存インフラを強固に保護する国際的枠組みの確立</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 「権力の文化」の5つの連鎖構造</h3>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;権力の文化（現代のバベル）&quot;] --&gt; B[&quot;戦争の常態化・歴史的記憶の喪失&quot;]
+    A --&gt; C[&quot;軍産複合体・核抑止神話・非国家武装勢力&quot;]
+    A --&gt; D[&quot;AI兵器・致死的決定の自動化&quot;]
+    A --&gt; E[&quot;多国間主義の危機・国際法の形骸化&quot;]
+    A --&gt; F[&quot;偽りの現実主義（Realpolitik）とニヒリズム&quot;]
+    B --&gt; G[&quot;民間人の犠牲と関係性の貧困&quot;]
+    C --&gt; G
+    D --&gt; G
+    E --&gt; G
+    F --&gt; G
+    G -.-&gt;|&quot;転換の呼びかけ&quot;| H[&quot;愛の文明（エルサレムの再建）&quot;]
+</div></div>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>「二度と戦争を！（<em>Jamais plus la guerre!</em>）」（段落189・注180）</strong>: 1965年10月4日、史上初めて国連総会で演説した聖パウロ六世の歴史的な叫びが引用されています。2026年時点から振り返る「過去60年間」の戦争と、2021年発効の核兵器禁止条約（TPNW）の象徴化への危機感が重ねられています。</li>
+<li><strong>レオ14世自身の演説の引用（注185）</strong>: 2025年6月26日の東方教会援助機関連合（ROACO）総会での教皇レオ14世自身の演説が引用されており、国際法と戦争犯罪法廷の弱体化に対する教皇の強い問題意識が示されています。</li>
+<li><strong>『Antiqua et Nova』の軍事AI章との接続（注183・184）</strong>: 2025年1月の教理省・文化教育省文書『古くて新しいもの（<em>Antiqua et Nova</em>）』第99項・第103項を土台に、自律型致死兵器システム（LAWS）への最も厳格な倫理的制約を回勅の権威をもって確認しています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_010.html" class="pager-btn">← SEC_010</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_012.html" class="pager-btn">SEC_012 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

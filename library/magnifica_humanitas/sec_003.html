@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第2章（1）（第46〜58項）の日本語全訳。三位一体の愛の交わりに基づく人間観、効率主義への批判と『ディグニタス・インフィニタ』の存在論的・無限の尊厳、世界人権宣言の意義と現代の二つの危機、女性の権利を詳述する。">
+  <title>【並列リーダー】第2章（1）— 社会教説の土台 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_003</span>
+            <h1 class="header-title">
+              <span class="title-full">第2章（1）— 社会教説の土台</span>
+              <span class="title-mobile">SEC_003 第2章（1）— 社会教説の土台</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_002.html" class="pager-btn" title="前のセクション">← SEC_002</a>
+            <a href="sec_004.html" class="pager-btn" title="次のセクション">SEC_004 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">社会教説の土台</option>
+              <option value="h-02">　人間――三位一体の神のかたち</option>
+              <option value="h-03">　すべての人間の平等な尊厳</option>
+              <option value="h-04">　人権の至高の価値</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">社会教説の土台</option>
+              <option value="h-02">　人間――三位一体の神のかたち</option>
+              <option value="h-03">　すべての人間の平等な尊厳</option>
+              <option value="h-04">　人権の至高の価値</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_003)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_003)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_003)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_003</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:10:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">4</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人間の尊厳, 人権, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（1）（第46〜58項）の日本語全訳。三位一体の愛の交わりに基づく人間観、効率主義への批判と『ディグニタス・インフィニタ』の存在論的・無限の尊厳、世界人権宣言の意義と現代の二つの危機、女性の権利を詳述する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_003</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:10:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">4</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人間の尊厳, 人権, 社会教説</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（1）（第46〜58項）の原文。社会教説の土台として、三位一体の神のかたちである人格、4つの尊厳概念（とくに存在論的尊厳と『ディグニタス・インフィニタ』）、人権の普遍性と女性の尊厳・生命権の擁護を論じる。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_003</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:10:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">4</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人間の尊厳, 人権, ディグニタス・インフィニタ</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第2章（1）（第46〜58項）の読み解きガイド。四つの尊厳概念（道徳的・社会的・実存的・存在論的）の整理、効率・成果主義への批判、人権の形骸化とAI時代の監視・操作リスク、2024年宣言『ディグニタス・インフィニタ』との関連を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_003
+title: 【翻訳】第2章（1）— 社会教説の土台
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:10:00&quot;
+description: 回勅『Magnifica Humanitas』第2章（1）（第46〜58項）の日本語全訳。三位一体の愛の交わりに基づく人間観、効率主義への批判と『ディグニタス・インフィニタ』の存在論的・無限の尊厳、世界人権宣言の意義と現代の二つの危機、女性の権利を詳述する。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人間の尊厳
+- 人権
+- 社会教説
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 4
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_003</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 2-1 — The foundations of Social Doctrine</h1>
+<p class="para-block" data-section="p-46" id="orig-p-46"><span class="para-num">46.</span>The Social Doctrine of the Church is a living reality, in dialogue with history, cultures and sciences. At the same time, it enshrines a core set of unchanging truths. For this reason, it can be considered a form of wisdom that is capable of guiding the personal and societal lives of believers even today. In this second chapter, I would like to focus on some of the foundations and principles of the Church’s Social Doctrine that will help us to interpret the “new things” of our time, particularly in view of the inherent dignity of the human person. In order to protect the human person in the age of artificial intelligence, I believe that today we must once again reflect on the common good, the universal destination of goods, subsidiarity, solidarity and social justice. I am convinced that a harmonious relationship between these principles requires that they be considered collectively, so that it becomes clear how they relate to and complement each other.</p>
+<p class="para-block" data-section="p-47" id="orig-p-47"><span class="para-num">47.</span>In offering these reflections, my hope is, first and foremost, to help the lay faithful and people of goodwill rediscover their duty of implementing the above-mentioned principles in their daily lives, family relationships, work and involvement in society. Thus, they will let themselves be inspired by the aim of embodying God’s love in the concrete events of life. At the same time, I would like to encourage academic institutions and universities to give fresh impetus to these principles, and to apply them in a way that will be relevant and effective in addressing the digital revolution. In this way, theological and philosophical enquiry will be able to further explore and support the Church’s pastoral journey, and contribute to the Magisterium’s task of enlightening the consciences of the faithful and guiding their efforts to make the life of our societies more just and fraternal.</p>
+<h2 data-section="h-01" id="orig-h-01">The foundations of Social Doctrine</h2>
+<h3 data-section="h-02" id="orig-h-02">The human person: image of the Triune God</h3>
+<p class="para-block" data-section="p-48" id="orig-p-48"><span class="para-num">48.</span>The Church’s Social Doctrine brings us to the very heart of our faith: the mystery of the living God, revealed in Jesus Christ, who, as a communion of Persons — Father, Son and Holy Spirit — is love itself in relationship, expressed in the mutual gift of self and in sharing with the world. <a class="fn-ref" href="#orig-note-51">[51]</a> As the Council recalled, human persons are called to communion with God and “can fully discover their true selves only in sincere self-giving.” <a class="fn-ref" href="#orig-note-52">[52]</a> Indeed their deepest vocation is to enter into the Trinitarian dynamic of love received and shared.</p>
+<p class="para-block" data-section="p-49" id="orig-p-49"><span class="para-num">49.</span>If the mystery of God as Love is the source of Social Doctrine, we see its most concrete expression in the face of Jesus Christ, the Incarnate Word. By becoming man, the Son of God enters our history and takes on human flesh, bringing with him the love that unites him to the Father and the Holy Spirit. In him, “the mystery of humanity truly becomes clear” <a class="fn-ref" href="#orig-note-53">[53]</a> because his humanity is completely free, open to others, capable of building healthy and beautiful relationships and committed to the total gift of self. Those who believe in him are engaged in the great work of renewal that began with the mystery of his passion, death and resurrection, and they cooperate in building up the Kingdom of God, learning to embrace all men and women as brothers and sisters, children of one Father. In this way, both the proclamation of the Gospel and Christian life, guided by the action of the Holy Spirit, tend to bring about social consequences in the world. <a class="fn-ref" href="#orig-note-54">[54]</a></p>
+<p class="para-block" data-section="p-50" id="orig-p-50"><span class="para-num">50.</span>At the heart of the Christian understanding of the human person lies the great biblical affirmation that men and women are created in the image and likeness (cf. Gen 1:26-27) of the Triune God. Created for relationship, every human person is planned and willed by God to enter into communion with him, with others and with creation. Human dignity does not depend on a person’s abilities, wealth or position in life, nor on the right or wrong choices made; instead, it is a gift that precedes and transcends each person, endowed by God as an expression of his unfailing love. For this reason, the human person always remains the “way for the Church” <a class="fn-ref" href="#orig-note-55">[55]</a> and the heart of every authentic path of integral human development. <a class="fn-ref" href="#orig-note-56">[56]</a></p>
+<h3 data-section="h-03" id="orig-h-03">The equal dignity of all human beings</h3>
+<p class="para-block" data-section="p-51" id="orig-p-51"><span class="para-num">51.</span>Saint John Paul II stated that, “this heightened sense of the dignity of the human person and of his or her uniqueness, and of the respect due to the journey of conscience, certainly represents one of the positive achievements of modern culture.” <a class="fn-ref" href="#orig-note-57">[57]</a> This statement follows the line already laid out by the Second Vatican Council, which had noted a growing recognition of the sublime dignity of all persons, their superiority over material things and their universal and inviolable rights and duties. <a class="fn-ref" href="#orig-note-58">[58]</a> It is important to ensure that this growth in appreciation of human dignity is not obscured by the pressure of new ideologies or very powerful interests in today’s world. Among these ideologies, I consider particularly insidious the one that suggests that every person must earn or justify his or her own worth, to the point of attributing greater value to those who are more efficient or effective. From this perspective, persons end up being reduced to a means of achieving results, a resource to be used and exploited, and are no longer recognized as a proper end in themselves who should never be instrumentalized. The value of persons, however, does not depend on what they achieve or produce. There are rights that apply to everyone simply by virtue of being human, and no human power can legitimately deny or arbitrarily limit them. <a class="fn-ref" href="#orig-note-59">[59]</a></p>
+<p class="para-block" data-section="p-52" id="orig-p-52"><span class="para-num">52.</span>When we speak of dignity, we do not always use the word in the same way. Sometimes we refer to moral dignity, namely the way in which a person directs his or her choices and actions. At other times, we think of social dignity, which refers to a person’s living conditions and the concrete respect received from society. In other cases, we refer to existential dignity, meaning the way in which a person perceives his or her own worth and the value of life. These aspects of dignity can be enhanced or diminished. In addition to these notions, there is also the more profound and important level of ontological dignity. This is the dignity that belongs to every human being simply by virtue of existing, of having been willed, created and loved by God. <a class="fn-ref" href="#orig-note-60">[60]</a> No sin, failure, humiliation or exclusion can diminish the profound value of a human life that God has willed and called into being. <a class="fn-ref" href="#orig-note-61">[61]</a></p>
+<p class="para-block" data-section="p-53" id="orig-p-53"><span class="para-num">53.</span>The fundamental dignity of each person, therefore, is neither acquired nor earned, nor does it need to be justified. The recent Declaration <em>Dignitas Infinita</em> offers a summary of the Church’s thinking on this subject: “Every human person possesses an infinite dignity, inalienably grounded in his or her very being, which prevails in and beyond every circumstance, state, or situation the person may ever encounter” <a class="fn-ref" href="#orig-note-62">[62]</a> — in other words, always and without exception. The dignity of every human being can be described as infinite, as Saint John Paul II stated, <a class="fn-ref" href="#orig-note-63">[63]</a> for two reasons: first, because the love of God, who calls us to friendship with him, is infinite; and second, his love is absolutely unconditional, in the sense that, even if we search endlessly, we will never find anything that can erase or deny it.</p>
+<h3 data-section="h-04" id="orig-h-04">The supreme value of human rights</h3>
+<p class="para-block" data-section="p-54" id="orig-p-54"><span class="para-num">54.</span>The Church gratefully acknowledges that “the movement toward the identification and proclamation of human rights is one of the most significant attempts to respond effectively to the inescapable demands of human dignity.” <a class="fn-ref" href="#orig-note-64">[64]</a> In this regard, Saint John Paul II stated that the Universal Declaration of Human Rights, proclaimed by the United Nations on 10 December 1948, remains one of the highest expressions of the human conscience of our time. <a class="fn-ref" href="#orig-note-65">[65]</a> It is “a milestone on the long and difficult path of the human race.” <a class="fn-ref" href="#orig-note-66">[66]</a> For this reason, from the Christian perspective, human rights are not an external addition to the person, but an expression of intrinsic human dignity, which the international community is called to protect and promote.</p>
+<p class="para-block" data-section="p-55" id="orig-p-55"><span class="para-num">55.</span>Human rights are inviolable, since they are “inherent in the human person and in human dignity.” <a class="fn-ref" href="#orig-note-67">[67]</a> Consequently, they are universal and inalienable. <a class="fn-ref" href="#orig-note-68">[68]</a> Precisely because they are grounded in the common dignity of every man and woman, they have practical consequences and legal effects, for “it would be vain to proclaim human rights if, at the same time, everything were not done to ensure the duty of respecting them, respect by all, in all places and for all.” <a class="fn-ref" href="#orig-note-69">[69]</a> Among these rights, the first is the right to life, from conception to its natural end, <a class="fn-ref" href="#orig-note-70">[70]</a> without which it is impossible to exercise any other right. When this fundamental right is denied — as in the cases of induced abortion, killing of the innocent and euthanasia — we are faced with choices that the Church considers gravely wrong. <a class="fn-ref" href="#orig-note-71">[71]</a></p>
+<p class="para-block" data-section="p-56" id="orig-p-56"><span class="para-num">56.</span>Looking at our own time, we cannot ignore the fact that the protection of human rights has been exposed to two particularly serious dangers. The first is that these rights are declared in a purely formal sense, while technological progress continues alongside covert or overt violations of human dignity. The second, which is in fact the root of the first, is the inability to recognize the foundation of their universality, since we have abandoned “the search for the solid foundations sustaining our decisions and our laws.” <a class="fn-ref" href="#orig-note-72">[72]</a> Pope Francis urged us not to underestimate this last issue. He pointed out that when reason seriously examines human nature, it is capable of discovering values that apply to everyone, since they derive from human nature. If this task of inquiry were abandoned, it is conceivable that rights considered untouchable today might, in the future, end up being questioned or denied by those in power, perhaps after having obtained only an apparent consensus from populations that are frightened or manipulated. <a class="fn-ref" href="#orig-note-73">[73]</a></p>
+<p class="para-block" data-section="p-57" id="orig-p-57"><span class="para-num">57.</span>Along with a greater awareness of the value of every human person and their rights, recognition of minority rights has also grown. Yet, there is still a long way to go to ensure that the rights of a great many, namely women, are equally and genuinely guaranteed throughout the world. It is a fact that “doubly poor are those women who endure situations of exclusion, mistreatment and violence, since they are frequently less able to defend their rights.” <a class="fn-ref" href="#orig-note-74">[74]</a> It is, therefore, not enough to state simply that men and women have equal dignity and rights; it is necessary that this be reflected in concrete decisions, such as in laws, access to employment, education, social and political responsibilities, and the way society listens to and values women’s contributions. As long as this gap persists, we cannot say that society truly and fully recognizes that women have the same dignity as men.</p>
+<p class="para-block" data-section="p-58" id="orig-p-58"><span class="para-num">58.</span>It is individuals that matter, each and every person, together with their families. Social movements, communal ideologies and grand political proclamations in favor of a population are worthless unless they lead to the flourishing of persons — men and women — with their inalienable rights. Similarly, it is not enough to extol individual freedom or private enterprise if we then allow a multitude of people to continue living without decent work, protections or access to basic necessities.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-51"><strong>[51]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, Vatican City 2004, 32.</li>
+<li id="orig-note-52"><strong>[52]</strong> Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 24: AAS 58 (1966), 1045.</li>
+<li id="orig-note-53"><strong>[53]</strong> Ibid., 22: AAS 58 (1966), 1042.</li>
+<li id="orig-note-54"><strong>[54]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 38.</li>
+<li id="orig-note-55"><strong>[55]</strong> Saint John Paul II, Encyclical Letter <em>Redemptor Hominis</em> (4 March 1979), 14: AAS 71 (1979), 284.</li>
+<li id="orig-note-56"><strong>[56]</strong> Cf. Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 11: AAS 101 (2009), 647-648.</li>
+<li id="orig-note-57"><strong>[57]</strong> Saint John Paul II, Encyclical Letter <em>Veritatis Splendor</em> (6 August 1993), 31: AAS 85 (1993), 1159.</li>
+<li id="orig-note-58"><strong>[58]</strong> Cf. Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 26: AAS 58 (1966), 1046-1047.</li>
+<li id="orig-note-59"><strong>[59]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 11: AAS 83 (1991), 806-807.</li>
+<li id="orig-note-60"><strong>[60]</strong> Cf. Dicastery for the Doctrine of the Faith, Declaration <em>Dignitas Infinita</em> (2 April 2024), 7: AAS 116 (2024), 592-593.</li>
+<li id="orig-note-61"><strong>[61]</strong> Cf. ibid., 8: AAS 116 (2024), 593-594.</li>
+<li id="orig-note-62"><strong>[62]</strong> Ibid., 1: AAS 116 (2024), 589-590.</li>
+<li id="orig-note-63"><strong>[63]</strong> Cf. Saint John Paul II, Angelus with disabled people in the Cathedral of Osnabrück (16 November 1980): <em>Insegnamenti di Giovanni Paolo II</em>, vol. III/2, Vatican City 1980, 1232.</li>
+<li id="orig-note-64"><strong>[64]</strong> Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 152.</li>
+<li id="orig-note-65"><strong>[65]</strong> Cf. Saint John Paul II, Address to the 50th General Assembly of the United Nations (5 October 1995), 2: <em>Insegnamenti di Giovanni Paolo II</em>, vol. XVIII/2, Vatican City 1998, 731.</li>
+<li id="orig-note-66"><strong>[66]</strong> Saint John Paul II, Address to the 34th General Assembly of the United Nations (2 October 1979), 7: AAS 71 (1979), 1148.</li>
+<li id="orig-note-67"><strong>[67]</strong> Saint John Paul II, Message for the 32nd World Day of Peace (1 January 1999), 3: AAS 91 (1999), 379.</li>
+<li id="orig-note-68"><strong>[68]</strong> Cf. Saint John XXIII, Encyclical Letter <em>Pacem in Terris</em> (11 April 1963), 5: AAS 55 (1963), 259.</li>
+<li id="orig-note-69"><strong>[69]</strong> Saint Paul VI, Message to the International Conference on Human Rights (15 April 1968): AAS 60 (1968), 285.</li>
+<li id="orig-note-70"><strong>[70]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Evangelium Vitae</em> (25 March 1995), 2: AAS 87 (1995), 402.</li>
+<li id="orig-note-71"><strong>[71]</strong> Cf. Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 27: AAS 58 (1966), 1047-1048; cf. Saint John Paul II, Encyclical Letter <em>Veritatis Splendor</em> (6 August 1993), 80: AAS 85 (1993), 1197-1198; cf. Saint John Paul II, Encyclical Letter <em>Evangelium Vitae</em> (25 March 1995), 7-28: AAS 87 (1995), 408-427.</li>
+<li id="orig-note-72"><strong>[72]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 208: AAS 112 (2020), 1043.</li>
+<li id="orig-note-73"><strong>[73]</strong> Cf. ibid., 209: AAS 112 (2020), 1043-1044.</li>
+<li id="orig-note-74"><strong>[74]</strong> Ibid., 23: AAS 112 (2020), 977. Cf. Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 212: AAS 105 (2013), 1108.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_002.html" class="pager-btn">← SEC_002</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_004.html" class="pager-btn">SEC_004 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_003</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第2章（1）— 社会教説の土台</h1>
+<p class="para-block" data-section="p-46" id="trans-p-46"><span class="para-num">46.</span>教会の社会教説は、歴史、諸文化、諸科学と対話する生きた現実です。同時に、それは不変の真理の核心を大切に宿しています。それゆえ、それは今日においても信者の個人的および社会的生活を導くことのできる英知のかたちと見なすことができます。この第2章において、わたしは現代の「新しい事態（<em>res novae</em>）」を、とりわけ人間の固有の尊厳という観点から解釈する助けとなる、教会の社会教説の幾つかの土台と諸原理に焦点を当てたいと思います。人工知能の時代において人間を守るためには、今日わたしたちは、<strong>共通善</strong>、<strong>財の普遍的用途</strong>、<strong>補完性</strong>、<strong>連帯</strong>、そして<strong>社会正義</strong>について改めて省察しなければならないと信じています。これらの諸原理のあいだに調和ある関係を築くには、それらを総合的に考察し、互いにどのように関連し補い合っているかを明らかにすることが不可欠であると確信しています。</p>
+<p class="para-block" data-section="p-47" id="trans-p-47"><span class="para-num">47.</span>これらの省察を差し出すにあたってわたしが何よりも願うのは、信徒および善意の人々が、日常生活、家族関係、労働、そして社会参画のなかで上記の諸原理を実践するという自らの務めを再発見できるよう助けることです。そうすることで、人々は人生の具体的な出来事のなかに神の愛を体現するという目標に鼓舞されるでしょう。同時に、わたしは学術機関や大学に対して、これらの諸原理に新たな推進力を与え、デジタル革命に向き合ううえで意義深く実効的な仕方で適用するよう励ましたいと思います。こうして神学的および哲学的探求は、教会の司牧的歩みをいっそう深め支えるとともに、信者の良心を照らし、社会の生活をより公正で友愛に満ちたものにしようとする努力を導く教導権の務めに貢献することができるでしょう。</p>
+<h2 data-section="h-01" id="trans-h-01">社会教説の土台</h2>
+<h3 data-section="h-02" id="trans-h-02">人間――三位一体の神のかたち</h3>
+<p class="para-block" data-section="p-48" id="trans-p-48"><span class="para-num">48.</span>教会の社会教説は、わたしたちを信仰のまさに核心へと導きます。すなわち、イエス・キリストにおいて啓示された生ける神の神秘――父と子と聖霊という位格（ペルソナ）の交わりとして、相互の自己贈与と世界との分かち合いのうちに表現される、関係における愛そのものである神の神秘です <a class="fn-ref" href="#trans-note-51">[51]</a>。公会議が思い起こさせたように、人間は神との交わりへと招かれており、「誠実な自己贈与によってのみ、真の自己を十全に見いだすことができる」のです <a class="fn-ref" href="#trans-note-52">[52]</a>。実際、人間の最も深い召命は、受け取り分かち合う愛という三位一体のダイナミズムへと入っていくことにあります。</p>
+<p class="para-block" data-section="p-49" id="trans-p-49"><span class="para-num">49.</span>愛としての神の神秘が社会教説の源泉であるとすれば、わたしたちはその最も具体的な表現を、肉となられたみことばであるイエス・キリストの御顔のうちに見ます。人となることによって、神の子はわたしたちの歴史に入り、人間の肉をとられ、父と聖霊とにご自身を結びつける愛を携えてこられました。キリストにおいて「人間の神秘が真に明らかになる」<a class="fn-ref" href="#trans-note-53">[53]</a> のは、キリストの人間性が完全に自由であり、他者に開かれ、健やかで美しい関係を築く力をもち、全面的な自己贈与に献身しているからです。キリストを信じる人々は、主の受難・死・復活の神秘とともに始まった偉大な刷新の業に参与し、一人の父の子である兄弟姉妹としてすべての男女を受け入れることを学びながら、神の国の建設に協力します。こうして、聖霊の働きに導かれた福音の告知とキリスト教的生活の双方が、世界のうちに社会的帰結をもたらす方向へと働くのです <a class="fn-ref" href="#trans-note-54">[54]</a>。</p>
+<p class="para-block" data-section="p-50" id="trans-p-50"><span class="para-num">50.</span>キリスト教的な人間理解の中心には、男女は三位一体の神のかたちと似姿に創造された（創世記1・26-27参照）という偉大な聖書の宣言があります。関係性のために造られたすべての人間は、神との交わり、他者との交わり、そして被造界との交わりに入るよう神によって計画され望まれています。人間の尊厳は、その人の能力や富、社会的地位に依存するものではなく、正しい選択をしたか誤った選択をしたかにも依存しません。そうではなく、それは一人ひとりに先行し超越する賜物であり、変わることのない愛の表現として神から授けられたものです。それゆえ、人間は常に「教会の道」<a class="fn-ref" href="#trans-note-55">[55]</a> であり続け、あらゆる真正な総合的な人間開発の歩みの中心であり続けるのです <a class="fn-ref" href="#trans-note-56">[56]</a>。</p>
+<h3 data-section="h-03" id="trans-h-03">すべての人間の平等な尊厳</h3>
+<p class="para-block" data-section="p-51" id="trans-p-51"><span class="para-num">51.</span>聖ヨハネ・パウロ2世は、「人格の尊厳とその唯一性に対するこの高まった意識、および良心の歩みに対する敬意は、確かに現代文化の積極的な成果の一つである」<a class="fn-ref" href="#trans-note-57">[57]</a> と述べられました。この言葉は、すべての人の崇高な尊厳、物質的事物に対する人間の優位、そして普遍的かつ不可侵の権利と義務に対する認識の高まりに注目した第2バチカン公会議の路線を受け継ぐものです <a class="fn-ref" href="#trans-note-58">[58]</a>。人間の尊厳に対するこの評価の高まりが、今日の世界における新たなイデオロギーやきわめて強大な利害の圧力によって覆い隠されないようにすることが重要です。これらのイデオロギーのなかでも、わたしは、すべての人は自らの価値を稼ぎ出し正当化しなければならないと説き、より効率的で有能な人々により大きな価値を帰するに至る思想を、とりわけ狡猾で危険なものと考えます。この視点に立てば、人間はついには成果を達成するための手段、利用され搾取される資源へと貶められ、けっして道具化されてはならないそれ自体としての目的とは認められなくなってしまいます。しかしながら、人間の価値は、何を達成し何を生産するかに依存するものではありません。単に人間であるという理由だけで万人に適用される権利が存在し、いかなる人間の権力もそれらを正当に否定したり恣意的に制限したりすることはできないのです <a class="fn-ref" href="#trans-note-59">[59]</a>。</p>
+<p class="para-block" data-section="p-52" id="trans-p-52"><span class="para-num">52.</span>「尊厳」という言葉を用いるとき、わたしたちは必ずしも同じ意味で使っているわけではありません。あるときには<strong>道徳的尊厳</strong>、すなわち人が自らの選択や行動をどのように方向づけるかを指します。またあるときには<strong>社会的尊厳</strong>、すなわち人の生活条件や社会から受ける具体的な敬意を考えます。さらに別の場合には<strong>実存的尊厳</strong>、すなわち人が自らの価値や生の意味をどのように認識するかを指します。尊厳のこれらの側面は、高められることも損なわれることもあります。しかしこれらの概念に加えて、さらに深く重要な次元として<strong>存在論的尊厳</strong>があります。これは、すべての人間に、ただ存在しているという事実、神によって望まれ、創造され、愛されているという事実によってのみ属する尊厳です <a class="fn-ref" href="#trans-note-60">[60]</a>。いかなる罪も、失敗も、屈辱も、排除も、神が望み存在へと招き入れた人間のいのちの深い価値を損なうことはできないのです <a class="fn-ref" href="#trans-note-61">[61]</a>。</p>
+<p class="para-block" data-section="p-53" id="trans-p-53"><span class="para-num">53.</span>したがって、一人ひとりの根本的な尊厳は、獲得されるものでも稼ぎ出されるものでもなく、正当化される必要もありません。近年の宣言『ディグニタス・インフィニタ（<em>Dignitas Infinita</em>）』は、この主題に関する教会の考えを次のように要約しています。「すべての人間は、その存在そのものに不可分に根ざした無限の尊厳を有しており、それはその人が直面しうるいかなる状況、状態、境遇のなかでも、またそれらを超えて揺るぎなく存続する」<a class="fn-ref" href="#trans-note-62">[62]</a>――言い換えれば、常に、例外なく存続するのです。すべての人間の尊厳が「無限」と呼ばれうるのは、聖ヨハネ・パウロ2世が述べられたように <a class="fn-ref" href="#trans-note-63">[63]</a>、二つの理由によります。第一に、わたしたちをご自身との友情へと招かれる神の愛が無限だからであり、第二に、神の愛は絶対的に無条件であって、どれほど果てしなく探しても、それを消し去ったり否定したりできるものは何一つ見いだせないからなのです。</p>
+<h3 data-section="h-04" id="trans-h-04">人権の至高の価値</h3>
+<p class="para-block" data-section="p-54" id="trans-p-54"><span class="para-num">54.</span>教会は、「人権を明確にし宣言しようとする動きは、人間の尊厳が課す避けがたい要請に実効的に応えるための最も重要な試みの一つである」<a class="fn-ref" href="#trans-note-64">[64]</a> ことを感謝をもって認めています。この点に関して、聖ヨハネ・パウロ2世は、1948年12月10日に国際連合によって宣言された世界人権宣言は、今日なお現代の人類の良心の最も崇高な表現の一つであり <a class="fn-ref" href="#trans-note-65">[65]</a>、「人類の長く困難な歩みにおける道標」<a class="fn-ref" href="#trans-note-66">[66]</a> であると述べられました。それゆえ、キリスト教的視点から見れば、人権は人間に外側から付け加えられるものではなく、国際社会が保護し促進するよう招かれている内在的な人間の尊厳の表現なのです。</p>
+<p class="para-block" data-section="p-55" id="trans-p-55"><span class="para-num">55.</span>人権は、「人格と人間の尊厳に内在する」<a class="fn-ref" href="#trans-note-67">[67]</a> ものであるゆえに不可侵です。したがって、人権は普遍的であり、譲渡不可能です <a class="fn-ref" href="#trans-note-68">[68]</a>。まさにすべての男女に共通する尊厳に根ざしているからこそ、人権は実践的な帰結と法的効力をもちます。というのも、「すべての人によって、あらゆる場所で、すべての人のために人権を尊重する義務を確実にするためのあらゆる努力が同時になされないのであれば、人権を宣言しても空しいものとなる」<a class="fn-ref" href="#trans-note-69">[69]</a> からです。これらの権利のなかで第一のものは、受胎から自然死に至るまでの<strong>生命に対する権利</strong>であり <a class="fn-ref" href="#trans-note-70">[70]</a>、この権利なくして他のいかなる権利を行使することも不可能です。人工妊娠中絶、無辜の人の殺害、安楽死の事例のように、この根本的な権利が否定されるとき、わたしたちは教会が重大な悪と見なす選択に直面しているのです <a class="fn-ref" href="#trans-note-71">[71]</a>。</p>
+<p class="para-block" data-section="p-56" id="trans-p-56"><span class="para-num">56.</span>わたしたちの時代を見つめるとき、人権の擁護がとりわけ深刻な二つの危険にさらされている事実を見過ごすことはできません。第一の危険は、技術の進歩が人間の尊厳に対する隠れた、あるいは公然たる侵害と並行して進んでいるにもかかわらず、人権が純粋に形式的な意味でのみ宣言されていることです。そして第二の危険――実のところ第一の危険の根源にあるもの――は、わたしたちが「自らの決定や法を支える確固たる土台の探求」<a class="fn-ref" href="#trans-note-72">[72]</a> を放棄してしまったために、人権の普遍性の根拠を認識できなくなっていることです。教皇フランシスコは、この後者の問題を過小評価しないようわたしたちに促されました。教皇は、理性が人間本性を真剣に検証するとき、人間本性に由来するがゆえにすべての人に妥当する諸価値を見いだすことができると指摘されました。もしこの探求の務めが放棄されれば、今日では不可侵と考えられている諸権利が、将来、おそらくは恐怖に駆られたり操作されたりした人々から見かけだけの合意を取り付けたうえで、権力者によって疑問視されたり否定されたりする事態さえ起こりうるのです <a class="fn-ref" href="#trans-note-73">[73]</a>。</p>
+<p class="para-block" data-section="p-57" id="trans-p-57"><span class="para-num">57.</span>すべての人間の価値とその権利に対する意識の高まりとともに、少数者の権利に対する認識も深まってきました。しかし、きわめて多くの人々、すなわち<strong>女性</strong>の権利が世界中で平等かつ実質的に保障されるまでには、なお長い道のりが残されています。「排除や虐待、暴力の状況に耐えている女性たちは、自らの権利を守ることができないことが多いため、二重の意味で貧しい」<a class="fn-ref" href="#trans-note-74">[74]</a> のは事実です。したがって、男女が平等な尊厳と権利をもつと単に述べるだけでは不十分です。それが法律、雇用へのアクセス、教育、社会的・政治的責任、そして社会が女性の貢献に耳を傾け評価するあり方といった具体的な決定に反映されなければなりません。この格差が存続する限り、社会が女性に男性と同じ尊厳を真に、かつ十分に認めていると言うことはできないのです。</p>
+<p class="para-block" data-section="p-58" id="trans-p-58"><span class="para-num">58.</span>大切なのは一人ひとりの個人であり、その家族と共にあるかけがえのないすべての人です。社会運動や共同体的イデオロギー、あるいは民衆のための壮大な政治的宣言も、譲渡不可能な権利をもつ男女一人ひとりの開花につながらないならば無価値です。同様に、個人の自由や民間企業を称賛するだけでは、その結果として多くの人々が尊厳ある労働も保護も基本的必需品へのアクセスもないまま暮らし続けるのを放置するのであれば、決して十分ではないのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-51"><strong>[51]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』バチカン市国 2004年、32参照。</li>
+<li id="trans-note-52"><strong>[52]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』24: AAS 58 (1966), 1045.</li>
+<li id="trans-note-53"><strong>[53]</strong> 同上、22: AAS 58 (1966), 1042.</li>
+<li id="trans-note-54"><strong>[54]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要』38参照。</li>
+<li id="trans-note-55"><strong>[55]</strong> 聖ヨハネ・パウロ2世、回勅『人間のあがない主（<em>Redemptor Hominis</em>）』（1979年3月4日）14: AAS 71 (1979), 284.</li>
+<li id="trans-note-56"><strong>[56]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）11参照: AAS 101 (2009), 647-648.</li>
+<li id="trans-note-57"><strong>[57]</strong> 聖ヨハネ・パウロ2世、回勅『真理の輝き（<em>Veritatis Splendor</em>）』（1993年8月6日）31: AAS 85 (1993), 1159.</li>
+<li id="trans-note-58"><strong>[58]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』26参照: AAS 58 (1966), 1046-1047.</li>
+<li id="trans-note-59"><strong>[59]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）11参照: AAS 83 (1991), 806-807.</li>
+<li id="trans-note-60"><strong>[60]</strong> 教理省、宣言『ディグニタス・インフィニタ（<em>Dignitas Infinita</em>）』（2024年4月2日）7参照: AAS 116 (2024), 592-593.</li>
+<li id="trans-note-61"><strong>[61]</strong> 同上、8参照: AAS 116 (2024), 593-594.</li>
+<li id="trans-note-62"><strong>[62]</strong> 同上、1: AAS 116 (2024), 589-590.</li>
+<li id="trans-note-63"><strong>[63]</strong> 聖ヨハネ・パウロ2世、オスナブリュック大聖堂での障がいのある人々とのアンジェラス（1980年11月16日）参照: <em>Insegnamenti di Giovanni Paolo II</em>, vol. III/2, Vatican City 1980, 1232.</li>
+<li id="trans-note-64"><strong>[64]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要』152.</li>
+<li id="trans-note-65"><strong>[65]</strong> 聖ヨハネ・パウロ2世、第50回国連総会での演説（1995年10月5日）2参照: <em>Insegnamenti di Giovanni Paolo II</em>, vol. XVIII/2, Vatican City 1998, 731.</li>
+<li id="trans-note-66"><strong>[66]</strong> 聖ヨハネ・パウロ2世、第34回国連総会での演説（1979年10月2日）7: AAS 71 (1979), 1148.</li>
+<li id="trans-note-67"><strong>[67]</strong> 聖ヨハネ・パウロ2世、第32回世界平和の日メッセージ（1999年1月1日）3: AAS 91 (1999), 379.</li>
+<li id="trans-note-68"><strong>[68]</strong> 聖ヨハネ23世、回勅『パーチェム・イン・テリス（<em>Pacem in Terris</em>）』（1963年4月11日）5参照: AAS 55 (1963), 259.</li>
+<li id="trans-note-69"><strong>[69]</strong> 聖パウロ6世、国際人権会議へのメッセージ（1968年4月15日）: AAS 60 (1968), 285.</li>
+<li id="trans-note-70"><strong>[70]</strong> 聖ヨハネ・パウロ2世、回勅『いのちの福音（<em>Evangelium Vitae</em>）』（1995年3月25日）2参照: AAS 87 (1995), 402.</li>
+<li id="trans-note-71"><strong>[71]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』27参照: AAS 58 (1966), 1047-1048; 聖ヨハネ・パウロ2世、回勅『真理の輝き（<em>Veritatis Splendor</em>）』（1993年8月6日）80参照: AAS 85 (1993), 1197-1198; 聖ヨハネ・パウロ2世、回勅『いのちの福音（<em>Evangelium Vitae</em>）』（1995年3月25日）7-28参照: AAS 87 (1995), 408-427.</li>
+<li id="trans-note-72"><strong>[72]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）208: AAS 112 (2020), 1043.</li>
+<li id="trans-note-73"><strong>[73]</strong> 同上、209参照: AAS 112 (2020), 1043-1044.</li>
+<li id="trans-note-74"><strong>[74]</strong> 同上、23: AAS 112 (2020), 977; 使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）212参照: AAS 105 (2013), 1108.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_002.html" class="pager-btn">← SEC_002</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_004.html" class="pager-btn">SEC_004 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_003</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第2章（1）— 社会教説の土台</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第46〜58項）は、第2章「教会の社会教説の土台と諸原理」の導入部にあたり、次セクション（<code>SEC_004</code>）で展開される5つの社会原理（共通善・財の普遍的用途・補完性・連帯・社会正義）を支える<strong>人間学的・神学的な最深部の土台</strong>を据えます。</p>
+<p>構成は以下の4つです。</p>
+<ol>
+<li><strong>第2章の課題設定（46〜47項）</strong>: 5つの原理を個別ではなく相互補完的な全体として捉え直すこと、そして信徒・善意の人々だけでなく<strong>大学・学術機関</strong>にもデジタル革命への適用を促す。</li>
+<li><strong>三位一体の神のかたちとしての人間（48〜50項）</strong>: 父・子・聖霊の「関係における愛の交わり」に根ざす人格観。人間は孤立した個体ではなく関係のために造られ、能力や富・選択の正誤を超えて尊厳をもつ。</li>
+<li><strong>すべての人間の平等かつ無限の尊厳（51〜53項）</strong>: 「効率・成果で価値を稼ぐ」イデオロギーを厳しく批判し、2024年の教理省宣言『ディグニタス・インフィニタ』の<strong>4つの尊厳概念</strong>（とりわけ揺るぎない「存在論的尊厳」）を提示する。</li>
+<li><strong>人権の至高の価値と現代の危機（54〜58項）</strong>: 1948年世界人権宣言を高く評価しつつ、生命権の優先、人権の「形式化」と「根拠喪失」という二つの現代的危機、女性の権利の実質的保障の遅れ、そして集団主義・放任的個人主義の双方に対する具体的な人格の優位を論じる。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>四つの尊厳概念（第52〜53項・『ディグニタス・インフィニタ』）</h3>
+<p>本セクションの核となる概念整理です。「尊厳」という言葉の混同を避けるため、4つの次元が厳密に区別されます。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>尊厳の次元</th>
+<th>意味・指し示す対象</th>
+<th>増減・変動するか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>道徳的尊厳</strong>（<em>moral dignity</em>）</td>
+<td>人の選択や行動のあり方（善悪の生き方）</td>
+<td>変動する（高められも損なわれもする）</td>
+</tr>
+<tr>
+<td><strong>社会的尊厳</strong>（<em>social dignity</em>）</td>
+<td>生活条件や社会から受ける具体的な敬意・処遇</td>
+<td>変動する（貧困や差別の影響を受ける）</td>
+</tr>
+<tr>
+<td><strong>実存的尊厳</strong>（<em>existential dignity</em>）</td>
+<td>自らの価値や生の意味を本人がどう感じるか</td>
+<td>変動する（苦悩や孤立で揺らぐ）</td>
+</tr>
+<tr>
+<td><strong>存在論的尊厳</strong>（<em>ontological dignity</em>）</td>
+<td>ただ存在し、神に望まれ愛されているという事実そのもの</td>
+<td><strong>絶対に不変・無限・不可侵</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>AI時代において「生産性・効率・パフォーマンス」で人間の価値を測る思想（51項）は、本質的に<strong>存在論的尊厳</strong>を無視し、人間を成果達成の手段（リソース）へと還元する点に最大の危険があると論じられます。</p>
+<h3>現代における人権擁護の二つの危機（第56項）</h3>
+<ol>
+<li><strong>形式化の危機</strong>: 人権が美辞麗句として形式的に宣言される一方で、技術進歩の裏側で隠れた、あるいは公然たる尊厳の侵害（監視・データ搾取・アルゴリズム差別など）が同時進行している。</li>
+<li><strong>普遍的根拠の喪失（第一の危機の根源）</strong>: 人間本性に基づく普遍的価値の探求を放棄した結果、今日不可侵とされる権利でさえ、将来「恐怖に駆られ操作された大衆の見かけだけの合意」を通じて権力者に覆される恐れがある。</li>
+</ol>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;三位一体の神: 関係における愛の交わり&quot;] --&gt; B[&quot;神のかたち（imago Dei）としての人間&quot;]
+    B --&gt; C[&quot;存在論的尊厳: 能力・効率・成果に依存しない無限の価値&quot;]
+    C --&gt; D[&quot;不可侵・普遍的・譲渡不可能な人権（第一に生命権・女性の平等）&quot;]
+    E[&quot;現代の危険1: 効率主義による人間の手段化&quot;] -.-&gt;|対立| C
+    F[&quot;現代の危険2: 技術による侵害と大衆操作による人権の相対化&quot;] -.-&gt;|脅威| D
+</div></div>
+<ul>
+<li><strong>AI評価軸に対する根本的アンチテーゼ（51〜52項）</strong>: 「より効率的で有能な人々により大きな価値を帰する思想」への批判は、AIが人間の認知・生産能力を代替・凌駕する時代に「AIより生産性の低い人間の価値とは何か」という問いへ真正面から答える土台です。答えは「生産性ではなく存在論的尊厳」に置かれます。</li>
+<li><strong>「操作された合意」への警告（56項）</strong>: フランシスコ『フラテッリ・トゥッティ』209項を踏まえ、「恐怖に駆られ操作された人々から見かけだけの合意を取り付けて人権が否定される」シナリオを挙げている点は、SNS・AIによる世論操作やディープフェイク・プロパガンダ時代（第4章で詳述）を強く意識した警鐘です。</li>
+<li><strong>女性の権利への明確な言及（57項）</strong>: 抽象的な「男女平等」の宣言にとどめず、法律・雇用・教育・社会的および政治的責任・発言の傾聴という具体的な実装ギャップを指摘している点も本セクションの重要ポイントです。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>教理省宣言『ディグニタス・インフィニタ（<em>Dignitas Infinita</em>）』（53項・脚注[60]〜[62]）</strong>: 2024年4月2日にバチカン教理省が公表した「人間の尊厳に関する宣言」です。5年の歳月をかけて起草され、貧困・戦争・人身売買・デジタル暴力・中絶・安楽死・代理出産など現代の尊厳侵害を網羅的に扱いました。本回勅はその4層尊厳モデルを直接の土台として採用しています。</li>
+<li><strong>「無限の尊厳」の出典（53項・脚注[63]）</strong>: 「人間の尊厳は無限である」という表現の典拠として引用されているのは、聖ヨハネ・パウロ2世が1980年11月16日にドイツのオスナブリュック大聖堂で障がいのある人々と共に行ったアンジェラス（お告げの祈り）での言葉です。「能力や生産性に左右されない尊厳」という文脈にこれ以上なくふさわしい出典が選ばれています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_002.html" class="pager-btn">← SEC_002</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_004.html" class="pager-btn">SEC_004 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

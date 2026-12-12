@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第3章（1）（第90〜111項）の日本語全訳。AIと人間知性の本質的差異、擬似共感のリスク、データセンターの環境負荷、少数者による「アライメント」独占への警鐘、アルゴリズムを支える隠れた労働者、AIの「武装解除」を詳述する。">
+  <title>【並列リーダー】第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_006</span>
+            <h1 class="header-title">
+              <span class="title-full">第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能</span>
+              <span class="title-mobile">SEC_006 第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_005.html" class="pager-btn" title="前のセクション">← SEC_005</a>
+            <a href="sec_007.html" class="pager-btn" title="次のセクション">SEC_007 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">テクノクラシー的パラダイムとデジタル権力</option>
+              <option value="h-02">人工知能</option>
+              <option value="h-03">警戒を要する貴重な道具</option>
+              <option value="h-04">AIの責任・透明性・ガバナンス</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">テクノクラシー的パラダイムとデジタル権力</option>
+              <option value="h-02">人工知能</option>
+              <option value="h-03">警戒を要する貴重な道具</option>
+              <option value="h-04">AIの責任・透明性・ガバナンス</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_006)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_006)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_006)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_006</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:25:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">7</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, テクノクラシー, AIガバナンス</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第3章（1）（第90〜111項）の日本語全訳。AIと人間知性の本質的差異、擬似共感のリスク、データセンターの環境負荷、少数者による「アライメント」独占への警鐘、アルゴリズムを支える隠れた労働者、AIの「武装解除」を詳述する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_006</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:25:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">7</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, テクノクラシー, AIガバナンス</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第3章（1）（第90〜111項）の原文。テクノクラシー的パラダイムとデジタル権力、「構築より育成される」AIの非中立性・環境負荷・アライメントの限界を分析し、データの共有財化・AIの「武装解除」・開発者への訴えを展開する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_006</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:25:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">7</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 人工知能, テクノクラシー, AIガバナンス</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第3章（1）（第90〜111項）の読み解きガイド。「構築より育成されるAI」、擬似共感の3リスク、「アライメント」の政治的問い直し、社会教説五原理のAI適用表、AIの「武装解除」と2025年文書『アンティクア・エト・ノヴァ』の関連を解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_006
+title: 【翻訳】第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:25:00&quot;
+description: 回勅『Magnifica Humanitas』第3章（1）（第90〜111項）の日本語全訳。AIと人間知性の本質的差異、擬似共感のリスク、データセンターの環境負荷、少数者による「アライメント」独占への警鐘、アルゴリズムを支える隠れた労働者、AIの「武装解除」を詳述する。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 人工知能
+- テクノクラシー
+- AIガバナンス
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 7
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_006</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 3-1 — The technocratic paradigm, digital power, and Artificial intelligence</h1>
+<p class="para-block" data-section="p-90" id="orig-p-90"><span class="para-num">90.</span>Having recalled the principles that shine a light on Social Doctrine, I would now like to focus on certain challenges that profoundly shape our way of living today. The biblical image accompanying these reflections is that of a building project. On the one hand, there is the Tower of Babel, where collective effort follows a plan that dominates and ultimately dehumanizes (cf. Gen 11:1-9). On the other hand, there are the ruins of Jerusalem, which under Nehemiah’s direction are rebuilt piece by piece as a project of shared responsibility (cf. Neh 2–6). We are called to reflect on the great “construction sites” of our era and ask: What are we building? As technological development rapidly transforms languages, relationships, institutions and forms of power, we believers must and can choose which projects to work on and in what manner, so as to safeguard and value the grandeur of humanity that has been given to us as a gift. This is a choice not only for our future but also for our present, since artificial intelligence and other emerging technologies are already part of our daily lives.</p>
+<p class="para-block" data-section="p-91" id="orig-p-91"><span class="para-num">91.</span>I am convinced that the concrete way of living out social relationships in the light of the Gospel is not established once and for all, but remains a task entrusted, from generation to generation, to the Christian community. Under the guidance of the Holy Spirit, the Church allows herself to be enlightened by God’s word, reads the signs of the times and creatively seeks new ways for relationships between peoples and nations to become ever more conformed to the demands of the Kingdom of God. <a class="fn-ref" href="#orig-note-118">[118]</a> For this reason, I encourage all members of the Church not to be afraid of the present challenges, but to listen to one another and firmly embrace their responsibilities in building a more humane and fraternal society.</p>
+<h2 data-section="h-01" id="orig-h-01">The technocratic paradigm and digital power</h2>
+<p class="para-block" data-section="p-92" id="orig-p-92"><span class="para-num">92.</span>In his Encyclical <em>Laudato Si’</em>, Pope Francis denounced the growing dominance of a technocratic paradigm <a class="fn-ref" href="#orig-note-119">[119]</a> in our globalized world: the tendency to let the logic of efficiency, control and profit alone shape personal, social and economic decisions. This makes it clear that technology is not simply a tool. When it becomes the standard by which everything is judged, it begins to dictate what matters and what can be discarded, reducing creation to an object of exploitation and human beings to mere cogs in a system driven toward ever greater efficiency.</p>
+<p class="para-block" data-section="p-93" id="orig-p-93"><span class="para-num">93.</span>This paradigm has spread rapidly in recent years, fueled in part by the expansion of artificial intelligence, cognitive science, nanotechnology, robotics and biotechnology. In themselves, these innovations can greatly serve integral human development and the care of our common home. Yet precisely because of their power, they can also hasten the expansion of the technocratic paradigm and therefore require a new spiritual, ethical and political framework. More power does not necessarily imply something better. In this respect, the words of Romano Guardini remain relevant: “Contemporary man has not been trained to use power well.” <a class="fn-ref" href="#orig-note-120">[120]</a></p>
+<p class="para-block" data-section="p-94" id="orig-p-94"><span class="para-num">94.</span>The danger of humanity becoming a victim of its own achievements was already clearly recognized by Saint Paul VI, who warned that “the most extraordinary scientific progress, the most astounding technical feats and the most amazing economic growth, unless accompanied by authentic moral and social progress, will in the long run go against man.” <a class="fn-ref" href="#orig-note-121">[121]</a> For this reason, technological progress — valuable in itself — requires careful discernment of the anthropological vision that guides it and the ends it pursues. If technological development advances without a corresponding ethical and social progress, the result may be an increase in means without a growth in humanity: “having more” without “being more.” In such a scenario, there is a risk that individuals will be evaluated principally according to the outcomes they produce. <a class="fn-ref" href="#orig-note-122">[122]</a></p>
+<p class="para-block" data-section="p-95" id="orig-p-95"><span class="para-num">95.</span>Here, we must recognize another crucial aspect, which I have noted earlier. In many cases within the digital context, control over platforms, infrastructure, data and computing power does not rest with States, but with major economic and technological actors. These entities effectively set the conditions for access, determine the rules of visibility and shape the very possibilities for participation. When such power is concentrated in the hands of a few, it tends to become opaque and evade public oversight, increasing the risk of distorted forms of development that give rise to new dependencies, exclusions, manipulations and inequalities.</p>
+<p class="para-block" data-section="p-96" id="orig-p-96"><span class="para-num">96.</span>Faced with this concentration of power in the digital world, the criteria for judgment and discernment in this new situation are the noble principles of Social Doctrine: the inalienable dignity of the human person, the common good, the universal destination of goods, subsidiarity, solidarity and social justice. They demand that we assess whether the power of digital infrastructures and algorithms truly fosters participation and responsibility, protects the vulnerable, ensures fair access to opportunities and remains directed toward the good of all. On this basis, we can now examine more closely what artificial intelligence is, the possibilities it opens up and the risks it entails.</p>
+<h2 data-section="h-02" id="orig-h-02">Artificial intelligence</h2>
+<p class="para-block" data-section="p-97" id="orig-p-97"><span class="para-num">97.</span>It is not my intention here to offer a comprehensive treatment of artificial intelligence, nor to give an overview of the extensive relevant literature, since authoritative contributions already exist, including within the ecclesial context. <a class="fn-ref" href="#orig-note-123">[123]</a> I limit myself to recalling a few essential elements for a moral and social discernment that safeguards the primacy of the human person, in order to ensure that it will always be human intelligence, with its conscience and freedom, that guides technical innovations and responsibly determines their use and limits.</p>
+<p class="para-block" data-section="p-98" id="orig-p-98"><span class="para-num">98.</span>It is appropriate to preface this discussion with two considerations. First, any statement regarding AI risks becoming quickly outdated, given the remarkable pace at which these systems are developing. Second, all of us, including those who design them, possess only a limited understanding of their actual functioning. Indeed, current AI systems are more “cultivated” than “built,” for developers do not directly design every detail, but instead create a framework within which the intelligence “grows.” As a result, fundamental scientific aspects — such as the internal representations and computational processes of these systems — remain, at present, unknown. There thus emerges an urgent need for a twofold commitment: on the one hand, a deepening of scientific research; on the other, the exercise of moral and spiritual discernment.</p>
+<p class="para-block" data-section="p-99" id="orig-p-99"><span class="para-num">99.</span>It is not possible to provide a single, comprehensive definition of AI. What can be stated, however, is that we must avoid the misconception of equating this type of “intelligence” with that of human beings. These systems merely imitate certain functions of human intelligence. In doing so, they often surpass human intelligence in speed and computational capacity, offering tangible benefits across many fields. Yet this power remains entirely tied to data processing. So-called artificial intelligences do not undergo experiences, do not possess a body, do not feel joy or pain, do not mature through relationships and do not know from within what love, work, friendship or responsibility mean. Nor do they have a moral conscience, since they do not judge good and evil, grasp the ultimate meaning of situations, or bear responsibility for consequences. They may imitate language, behavior and analytical skills, or even simulate empathy and understanding, but they do not understand what they produce, for they lack the affective, relational and spiritual perspective through which human beings grow in wisdom. Even when these tools are described as capable of “learning,” their way of doing so is different from that of a human person. It is not the experience of those who allow themselves to be shaped by life and grow over time through choices, mistakes, forgiveness and fidelity. Rather, it is a form of statistical adaptation based on data and feedback, which can be very effective, but does not imply inner growth.</p>
+<h2 data-section="h-03" id="orig-h-03">A valuable tool that requires vigilance</h2>
+<p class="para-block" data-section="p-100" id="orig-p-100"><span class="para-num">100.</span>In light of what has been said, we can better understand why AI can be a valuable tool and, at the same time, why it calls for a measured and vigilant approach. In recent years, its private use has expanded significantly, prompting growing reflection on both the opportunities it offers and the risks tied to its rapid spread. In personal use, three aspects in particular deserve careful consideration: the ease with which results are obtained, the impression of objectivity and the simulation of human communication. The speed and simplicity with which information, complex analyses, media content and practical assistance can be accessed undoubtedly makes life easier. Yet they can also encourage excessive reliance and the search for ready-made answers, and weaken personal creativity and judgment. The apparent objectivity of the responses and suggestions these systems provide can lead us to overlook the fact that they reflect the cultural assumptions of those who designed and trained them, with all their strengths and limitations. The artificial imitation of positive human communication — words of advice, empathy, friendship and even love — can be engaging and at times genuinely helpful. However, for less discerning users, it can also be misleading, creating the illusion of a relationship with a real personal subject. When words are simulated, they do not build genuine relationships, but only their appearance. The artificial imitation of care or support can become particularly risky when it enters contexts where real relationships and emotional bonds are lacking. Here, the danger is not so much that a person may believe they are communicating with another person, but rather that they may gradually lose the very desire to form genuine human connections.</p>
+<p class="para-block" data-section="p-101" id="orig-p-101"><span class="para-num">101.</span>Broadening our perspective to the use of AI in society, we see that it is now embedded in decision-making processes across many sectors and at multiple levels: in communication, management and control. The gains in efficiency and the potential to improve certain services are clear, yet rapidly and uncritically adopting them exposes us to a range of risks, including the tendency to overlook the environmental impact. Current AI systems require enormous amounts of energy and water, significantly influencing carbon dioxide emissions, and place heavy demands on natural resources. As their complexity increases, especially in the case of large language models, the need for computing power and storage capacity grows too, which requires an extensive network of machines, cables, data centers and energy-intensive infrastructure. For this reason, it is essential to develop more sustainable technological solutions that reduce environmental impact and help protect our common home. <a class="fn-ref" href="#orig-note-124">[124]</a></p>
+<h2 data-section="h-04" id="orig-h-04">Responsibility, transparency and the governance of AI</h2>
+<p class="para-block" data-section="p-102" id="orig-p-102"><span class="para-num">102.</span>The use of AI is never a purely technical matter: when it enters processes that affect people’s lives, it touches on rights, opportunities, status and freedom. Important and sensitive decisions — concerning employment, credit, access to public services or even a person’s reputation — risk being fully delegated to automated systems that do not know “compassion, mercy, forgiveness, and above all, the hope that people are able to change,” <a class="fn-ref" href="#orig-note-125">[125]</a> and can therefore give rise to new forms of exclusion. There are clearly harmful uses, such as the manipulation of information or violations of privacy. Yet there is also a subtler danger, for when AI systems present themselves as neutral and objective, they end up reflecting and reinforcing the stereotypes or ideological bias of their designers and developers.</p>
+<p class="para-block" data-section="p-103" id="orig-p-103"><span class="para-num">103.</span>Indeed, entrusting an algorithm in practice with the power to select who is worthy or not, without anyone bearing responsibility for that judgment, is to hand over the task of redefining the boundaries of human possibilities. In this process, political responsibility is also lost, not just empathy toward those excluded, which can, after all, be simulated. The exclusion of the vulnerable becomes cloaked in a veneer of neutrality and objectivity, against which it becomes difficult to raise objections. In this way, injustice goes unnoticed, and compassion, mercy and forgiveness — understood not as mere appearances but as real political actions — gradually disappear from view.</p>
+<p class="para-block" data-section="p-104" id="orig-p-104"><span class="para-num">104.</span>From this follows a simple but compelling consequence: we cannot consider AI to be morally neutral. In reality, every technical tool embodies choices and priorities through what it measures, ignores and optimizes, and how it classifies people and situations. If a system is designed or used in a way that treats some lives as less worthy, or excludes them without the possibility of appeal, then it is not merely a tool “to be used well,” since it has already introduced criteria that contradict the inalienable dignity of the human person. For this reason, ethical discernment cannot be limited to asking whether we are using a system for good or bad purposes; it must also examine how that system is designed and what vision of the human person and society is embedded in the data and models that guide it. <a class="fn-ref" href="#orig-note-126">[126]</a></p>
+<p class="para-block" data-section="p-105" id="orig-p-105"><span class="para-num">105.</span>For AI to respect human dignity and truly serve the common good, responsibility must be clearly defined at every stage: from those who design and develop these systems to those who use them and rely on them for concrete decisions. In many cases, however, the internal processes leading to a result remain opaque, making it harder to assign responsibility and correct errors. This is where accountability becomes crucial: the possibility of identifying who must “account” for decisions, justify them, monitor them, and, when necessary, challenge them and remedy any harm caused. <a class="fn-ref" href="#orig-note-127">[127]</a></p>
+<p class="para-block" data-section="p-106" id="orig-p-106"><span class="para-num">106.</span>Calling for prudence, rigorous evaluation and even, at times, a slower pace in adopting AI does not mean opposing progress; instead, it is an exercise of responsible care for the human family. This need is all the more urgent given the frequent imbalance between the speed of technological growth and the slower development of awareness, norms, safeguards and institutions capable of governing its effects. It is not enough to invoke ethics in the abstract; robust legal frameworks, independent oversight, informed users and a political system that does not abdicate its responsibility are required. Otherwise, change will be governed only by technocratic thinking and presented as necessary and inevitable, ultimately imposing rules shaped by those who control data, infrastructure and computing power.</p>
+<p class="para-block" data-section="p-107" id="orig-p-107"><span class="para-num">107.</span>We cannot be satisfied with merely calling for the moralization of machines — the so-called “alignment” of AI with human values — without also having the courage to insist on a further condition: the possibility of openly discussing the ethical frameworks involved and subjecting them to shared standards of social justice. Otherwise, those who control AI will impose their own moral vision, which will become the invisible infrastructure of these systems. A more moral AI is not enough if that morality is determined by a few. What is needed is a more active political involvement that is capable of slowing things down when everything is accelerating, and of protecting the opportunities for communities still to be able to participate and ask questions.</p>
+<p class="para-block" data-section="p-108" id="orig-p-108"><span class="para-num">108.</span>In fact, as with every major technological shift, AI tends to amplify the power of those who already possess economic resources, expertise and access to data. In light of the common good and the universal destination of goods, this raises serious concerns, since small but highly influential groups can shape information and consumption patterns, influence democratic processes and steer economic dynamics to their own advantage, undermining social justice and solidarity among peoples. For this reason, it is essential that the use of AI, especially when it touches on public goods and fundamental rights, be guided by clear criteria and effective oversight, grounded in participation and subsidiarity. Communities and intermediary organizations must not be reduced to passive recipients of decisions made elsewhere; they must be able to contribute to discernment and oversight. Moreover, ownership of data cannot be left solely in private hands but must be appropriately regulated. Data is the product of many contributors and should not be treated as something to be sold off or entrusted to a select few. It is necessary to think creatively in order to manage data as a common or shared good, in a spirit of participation, as Saint John Paul II already suggested regarding collective goods. <a class="fn-ref" href="#orig-note-128">[128]</a></p>
+<p class="para-block" data-section="p-109" id="orig-p-109"><span class="para-num">109.</span>The principles of Social Doctrine offer a framework for understanding this new reality. In a world where data, computational resources and regulatory influence remain in the hands of a few, to speak of the common good means exposing this new form of epistemic, economic and political asymmetry and naming the new monopolies of AI. To speak of the universal destination of goods means finding ways of ensuring universal access to both technologies and the education needed to use them. To speak of subsidiarity calls for protecting the ability of communities to make choices and corrections, rather than confining their role to mere oversight after the standards have been set elsewhere. To speak of solidarity obliges us to recognize the hidden, often exploited workers, who sustain algorithmic systems. To speak of justice requires questioning the global distribution of power that decides who in fact can train these models and who is merely subjected to them. Likewise, it means acknowledging that social justice is not only a goal to be safeguarded after technologies are deployed, but a condition that must shape their very design from the outset.</p>
+<p class="para-block" data-section="p-110" id="orig-p-110"><span class="para-num">110.</span>Finally, I would like to employ the expression “to disarm,” which is close to my heart. Disarming AI means freeing it from the mentality of “armed” competition, which today is not limited simply to the military context, but is also an economic and cognitive phenomenon. This entails a race for ever more powerful algorithms and larger datasets, driven by the desire to secure geopolitical or commercial dominance. To disarm means discrediting the assumption that technical power automatically confers the right to govern. To disarm does not mean rejecting technology, but preventing it from dominating humanity. It means freeing technology from monopolistic control and opening it to discussion and debate, therefore making it human-friendly and restoring it to the plurality of human cultures and ways of life. Our task today is not only ethical or technical. It is ecological in the deepest sense, for it concerns a new dimension of our common home. AI is already an environment in which we are immersed, as well as a force with which we must engage. For this reason, merely regulating it is insufficient; it must be disarmed, welcoming and accessible.</p>
+<p class="para-block" data-section="p-111" id="orig-p-111"><span class="para-num">111.</span>I wish to address a special appeal to those who develop artificial intelligence. In one sense, technological innovation can represent human participation in the divine act of creation. Developers, therefore, bear a particular ethical and spiritual responsibility, for every design choice reflects a vision of humanity. Just as the creator of an artistic or literary work must consider the values it conveys, so developers are called to embed values in their projects with due seriousness: with transparency, responsibility toward affected communities and careful attention to ensuring that what is being cultivated is a genuine good.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-118"><strong>[118]</strong> Cf. Pontifical Council for Justice and Peace, <em>Compendium of the Social Doctrine of the Church</em>, 53.</li>
+<li id="orig-note-119"><strong>[119]</strong> Cf. Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 106-109: AAS 107 (2015), 889-891.</li>
+<li id="orig-note-120"><strong>[120]</strong> R. Guardini, <em>Das Ende der Neuzeit</em>, Würzburg 1951, 89.</li>
+<li id="orig-note-121"><strong>[121]</strong> Saint Paul VI, Address on the occasion of the 25th Anniversary of the FAO (16 November 1970): AAS 62 (1970), 833.</li>
+<li id="orig-note-122"><strong>[122]</strong> Cf. Francis, Address to the Council for an Inclusive Capitalism (11 November 2019): <em>L’Osservatore Romano</em>, 11-12 November 2019, 8.</li>
+<li id="orig-note-123"><strong>[123]</strong> Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note <em>Antiqua et Nova</em> (14 January 2025): AAS 117 (2025), 159-210; Francis, Message for the 57th World Day of Peace (8 December 2023): AAS 116 (2024), 54-64; Francis, Message for the 58th World Day of Social Communications (24 January 2024): AAS 116 (2024), 261-266; Francis, Address to the G7 Session on Artificial Intelligence: “An exciting and fearsome tool” (14 June 2024): AAS 116 (2024), 866-875; International Theological Commission, <em>Quo vadis, humanitas?</em> Thinking about Christian anthropology in the face of some scenarios on the future of humanity (9 February 2026); Message for the 60th World Day of Social Communications (24 January 2026): <em>L’Osservatore Romano</em>, 24 January 2026, 2-3.</li>
+<li id="orig-note-124"><strong>[124]</strong> Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note <em>Antiqua et Nova</em> (14 January 2025), 96: AAS 117 (2025), 201.</li>
+<li id="orig-note-125"><strong>[125]</strong> Francis, Address to Participants at the Meeting of the “Minerva Dialogues” promoted by the Dicastery for Culture and Education (27 March 2023): AAS 115 (2023), 465.</li>
+<li id="orig-note-126"><strong>[126]</strong> Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note <em>Antiqua et Nova</em> (14 January 2025), 41: AAS 117 (2025), 178.</li>
+<li id="orig-note-127"><strong>[127]</strong> Cf. ibid., 44-45: AAS 117 (2025), 179-180.</li>
+<li id="orig-note-128"><strong>[128]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 40: AAS 83 (1991), 843.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_005.html" class="pager-btn">← SEC_005</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_007.html" class="pager-btn">SEC_007 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_006</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能</h1>
+<p class="para-block" data-section="p-90" id="trans-p-90"><span class="para-num">90.</span>社会教説に光を当てる諸原理を振り返ったうえで、今やわたしは、今日のわたしたちの生き方を深く形づくっている幾つかの課題に焦点を当てたいと思います。これらの省察に寄り添う聖書的イメージは「建設事業」のそれです。一方には、集団的な努力が支配し、ついには非人間化へと至る計画に従う「バベルの塔」があります（創世記11・1-9参照）。他方には、ネヘミヤの導きのもと、共同責任の事業として一つひとつ再建されていく「エルサレムの廃墟」があります（ネヘミヤ記2〜6参照）。わたしたちは、わたしたちの時代の大規模な「建設現場」を見つめ、「わたしたちは何を築いているのか」と問うよう招かれています。技術の発展が言語、人間関係、制度、権力のあり方を急速に変容させていくなかで、わたしたち信者は、賜物として与えられた人間性の偉大さを守り尊ぶために、どの事業にどのような仕方で取り組むのかを選ばなければなりませんし、選ぶことができます。これは未来のためだけでなく、現在のための選択でもあります。人工知能をはじめとする新興技術は、すでにわたしたちの日常生活の一部となっているからです。</p>
+<p class="para-block" data-section="p-91" id="trans-p-91"><span class="para-num">91.</span>福音の光のもとで社会関係を生きる具体的なあり方は、一度きりで固定されるものではなく、世代から世代へとキリスト教共同体に委ねられ続ける務めであるとわたしは確信しています。聖霊の導きのもとで、教会は神のことばによって照らされることを受け入れ、時代のしるしを読み解き、諸民族と諸国家のあいだの関係が神の国の要請にいっそう適うものとなるよう、創造的に新たな道を探求します <a class="fn-ref" href="#trans-note-118">[118]</a>。それゆえわたしは、教会のすべての構成員に対し、現在の課題を恐れることなく、互いに耳を傾け合い、より人間的で友愛に満ちた社会を築く責任をしっかりと引き受けるよう励ましたいと思います。</p>
+<h2 data-section="h-01" id="trans-h-01">テクノクラシー的パラダイムとデジタル権力</h2>
+<p class="para-block" data-section="p-92" id="trans-p-92"><span class="para-num">92.</span>回勅『ラウダート・シ』において、教皇フランシスコはグローバル化した世界における「<strong>テクノクラシー的パラダイム</strong>」<a class="fn-ref" href="#trans-note-119">[119]</a> の支配の拡大――すなわち、効率性・制御・利潤の論理だけで個人的・社会的・経済的決定を形づくろうとする傾向――を告発されました。このことは、技術が単なる道具ではないことを明らかにしています。技術がすべてを判断する基準となるとき、それは何が重要で何が切り捨てられてよいかを決定し始め、被造界を搾取の対象へ、そして人間をいっそう高い効率性へと駆り立てられるシステムの単なる歯車へと貶めてしまうのです。</p>
+<p class="para-block" data-section="p-93" id="trans-p-93"><span class="para-num">93.</span>このパラダイムは近年、人工知能、認知科学、ナノテクノロジー、ロボティクス、バイオテクノロジーの拡大にも後押しされて急速に広がっています。これらの革新はそれ自体としては、総合的な人間開発とわたしたちの共通の家への配慮に大きく貢献しうるものです。しかし、まさにその強大な力ゆえに、テクノクラシー的パラダイムの拡大を加速させかねず、それゆえ新たな霊的・倫理的・政治的枠組みを必要としています。より大きな力は、必ずしもより良いものを意味しません。この点において、ロマーノ・グアルディーニの言葉は今もなお現代的意義をもっています。「現代人は、力を善く用いる訓練を受けていない」<a class="fn-ref" href="#trans-note-120">[120]</a>。</p>
+<p class="para-block" data-section="p-94" id="trans-p-94"><span class="para-num">94.</span>人類が自らの達成の犠牲者となる危険は、すでに聖パウロ6世によって明確に認識されていました。教皇は「最も驚異的な科学的進歩、最も目覚ましい技術的偉業、そして最も驚くべき経済成長も、真正な道徳的・社会的進歩を伴わなければ、長期的には人間に敵対することになる」<a class="fn-ref" href="#trans-note-121">[121]</a> と警告されました。それゆえ、それ自体としては価値ある技術的進歩も、それを導く人間学的ビジョンとそれが追求する目的について慎重な識別を必要とします。もし技術開発がそれに相応する倫理的・社会的進歩なしに進めば、その結果は人間性の成長を伴わない手段の増大、すなわち「より多く在ること（being more）」なき「より多く持つこと（having more）」となりかねません。そのようなシナリオでは、個人が主として生み出す成果によってのみ評価される危険が生じるのです <a class="fn-ref" href="#trans-note-122">[122]</a>。</p>
+<p class="para-block" data-section="p-95" id="trans-p-95"><span class="para-num">95.</span>ここでわたしたちは、先にも指摘したもう一つの決定的な側面を認識しなければなりません。デジタル領域の多くの場面において、プラットフォーム、インフラ、データ、計算能力に対する支配権は国家ではなく、巨大な経済的・技術的主体の手に握られています。これらの主体は事実上、アクセスの条件を設定し、可視性のルールを定め、参加の可能性そのものを形づくっています。そのような権力が少数の手に集中すると、それは不透明になり公的監視を免れがちになり、新たな依存、排除、操作、不平等を生み出す歪んだ開発形態の危険を高めるのです。</p>
+<p class="para-block" data-section="p-96" id="trans-p-96"><span class="para-num">96.</span>デジタル世界におけるこの権力集中に直面したとき、この新たな状況における判断と識別の基準となるのが、社会教説の崇高な諸原理――人間の譲渡不可能な尊厳、共通善、財の普遍的用途、補完性、連帯、社会正義――です。これらの原理は、デジタル・インフラとアルゴリズムの力が本当に参加と責任を育み、脆弱な人々を守り、機会への公正なアクセスを保障し、すべての人の善へと方向づけられ続けているかを評価するようわたしたちに求めています。この土台の上に立って、今やわたしたちは、人工知能とは何か、それが開く可能性とそれが孕むリスクについて、さらに詳しく検討することができます。</p>
+<h2 data-section="h-02" id="trans-h-02">人工知能</h2>
+<p class="para-block" data-section="p-97" id="trans-p-97"><span class="para-num">97.</span>ここで人工知能について網羅的な論考を行ったり、広範な関連文献を概観したりすることはわたしの意図ではありません。教会の文脈におけるものを含め、すでに権威ある貢献が存在しているからです <a class="fn-ref" href="#trans-note-123">[123]</a>。わたしは、人間の優位性を守る道徳的・社会的識別のための幾つかの本質的要素を思い起こすにとどめます。それは、技術革新を導き、その利用と限界を責任をもって決定するのが、常に良心と自由を備えた人間の知性であり続けるようにするためです。</p>
+<p class="para-block" data-section="p-98" id="trans-p-98"><span class="para-num">98.</span>この議論に入るにあたり、二つの考慮事項を前置きしておくのが適切です。第一に、これらのシステムが発展する驚異的な速度を考えれば、AIに関するいかなる言明も急速に時代遅れになるリスクを負っています。第二に、設計者自身を含め、わたしたち全員がAIの実際の機能について限られた理解しかもっていないということです。実際、現在のAIシステムは「構築される（built）」というよりもむしろ「<strong>育成される（cultivated）</strong>」ものと言えます。開発者は細部のすべてを直接設計するのではなく、知性が「成長する」枠組みをつくるだけだからです。その結果、これらのシステムの内部表現や計算プロセスといった基本的な科学的側面は、現時点でも未知のまま残されています。そこから、二重の取り組みに対する切迫した必要性が生まれます。一方では科学研究の深化であり、他方では道徳的・霊的識別の実践です。</p>
+<p class="para-block" data-section="p-99" id="trans-p-99"><span class="para-num">99.</span>AIについて単一の包括的な定義を与えることは不可能です。しかし明言できるのは、この種の「知能」を人間の知性と同一視する誤解を避けなければならないということです。これらのシステムは人間の知性の特定の機能を模倣しているにすぎません。その過程で、AIは速度と計算能力においてしばしば人間の知性を凌駕し、多くの分野で確かな恩恵をもたらします。しかし、この力は完全にデータ処理に結びついたままです。いわゆる人工知能は、経験を積むことも、身体をもつことも、喜びや痛みを感じることも、人間関係を通して成熟することもなく、愛・労働・友情・責任が何を意味するのかを内側から知ることもありません。また、善悪を判断せず、状況の究極的な意味を把握せず、結果に対する責任も負わないため、道徳的良心ももちません。AIは言語、行動、分析能力を模倣し、さらには共感や理解をシミュレートすることさえあるかもしれませんが、自らが生成するものを理解してはいません。人間が知恵のうちに成長するための感情的・関係的・霊的視点を欠いているからです。これらの道具が「学習する」能力をもつと表現される場合でも、その学習の仕方は人間のそれとは異なります。それは、人生によって形づくられることを受け入れ、選択・過ち・赦し・誠実さを通して時とともに成長する者の経験ではありません。むしろ、データとフィードバックに基づく統計的適応の一形態であり、非常に効果的ではありえても、内面的な成長を意味するものではないのです。</p>
+<h2 data-section="h-03" id="trans-h-03">警戒を要する貴重な道具</h2>
+<p class="para-block" data-section="p-100" id="trans-p-100"><span class="para-num">100.</span>これまで述べてきたことに照らせば、AIがなぜ貴重な道具でありうると同時に、節度ある警戒の姿勢を求めるのかがいっそうよく理解できます。近年、AIの個人的利用が著しく拡大し、それがもたらす機会と急速な普及に伴うリスクの双方について省察が深まっています。個人的利用においては、とりわけ三つの側面――<strong>結果を得る容易さ</strong>、<strong>客観性の印象</strong>、<strong>人間的コミュニケーションのシミュレーション</strong>――に細心の注意を払う必要があります。情報、複雑な分析、メディア・コンテンツ、実用的な支援に素早く簡単にアクセスできることは、疑いなく生活を便利にします。しかし同時に、過度な依存や出来合いの答えを求める傾向を助長し、個人の創造性や判断力を弱める可能性もあります。また、これらのシステムが提供する応答や提案の「見かけ上の客観性」は、それらが設計者や訓練者の文化的諸前提をその長所も限界も含めて反映しているという事実を、わたしたちに見落とさせかねません。助言、共感、友情、さらには愛の言葉といった肯定的な人間的コミュニケーションの人工的模倣は、魅力的であり、ときには本当に役立つこともあります。しかし、識別力の十分でない利用者にとっては誤解を招き、実在する人格的主体と関係を結んでいるという幻想を生み出すおそれがあります。言葉がシミュレートされたものであるとき、それは真正な人間関係ではなく、その見かけを築くにすぎません。ケアや支援の人工的模倣は、現実の人間関係や情緒的絆が欠如している文脈に入り込むとき、とりわけ危険になりえます。ここでの危険は、人が「もう一人の人間と対話していると思い込んでしまう」ことよりも、むしろ<strong>真正な人間関係を築こうとする意欲そのものを次第に失ってしまう</strong>ことにあるのです。</p>
+<p class="para-block" data-section="p-101" id="trans-p-101"><span class="para-num">101.</span>視野を社会におけるAIの利用へと広げると、AIは今やコミュニケーション、管理、制御といった多くの分野・多層的なレベルで意思決定プロセスに組み込まれています。効率性の向上や特定サービスの改善の可能性は明らかですが、それらを急速かつ無批判に導入することは、<strong>環境への影響</strong>を見落としがちになることを含め、さまざまなリスクにわたしたちをさらします。現在のAIシステムは膨大なエネルギーと水を消費し、二酸化炭素排出量に大きな影響を与え、天然資源に重い負荷をかけています。とりわけ大規模言語モデル（LLM）のように複雑さが増すにつれ、計算能力とストレージ容量の需要も増大し、機械、ケーブル、データセンター、エネルギー集約型インフラの広大なネットワークが必要になります。それゆえ、環境負荷を低減し、わたしたちの共通の家を守る助けとなる、より持続可能な技術的解決策を開発することが不可欠です <a class="fn-ref" href="#trans-note-124">[124]</a>。</p>
+<h2 data-section="h-04" id="trans-h-04">AIの責任・透明性・ガバナンス</h2>
+<p class="para-block" data-section="p-102" id="trans-p-102"><span class="para-num">102.</span>AIの利用はけっして純粋に技術的な問題ではありません。それが人々の人生に影響を及ぼすプロセスに入るとき、それは権利、機会、地位、自由に関わるのです。雇用、信用（与信）、公的サービスへのアクセス、さらには個人の評判に関わる重要かつ繊細な決定が、「思いやり、あわれみ、赦し、そして何よりも人が変わりうるという希望」<a class="fn-ref" href="#trans-note-125">[125]</a> を知らない自動化システムに全面的に委ねられてしまい、新たな形態の排除を生み出す危険があります。情報操作やプライバシー侵害のように明らかに有害な用途も存在します。しかし、より見えにくい危険もあります。AIシステムが自らを中立的・客観的なものとして提示するとき、結局は設計者や開発者のステレオタイプやイデオロギー的偏見を反映し強化してしまうからです。</p>
+<p class="para-block" data-section="p-103" id="trans-p-103"><span class="para-num">103.</span>実際、誰がふさわしく誰がふさわしくないかを選別する力を、その判断に対する責任を誰も負わないまま事実上アルゴリズムに委ねることは、人間の可能性の境界線を再定義する務めを明け渡すことにほかなりません。この過程では、排除された人々への共感――それは結局のところシミュレートさえ可能なのですが――だけでなく、<strong>政治的責任</strong>も失われます。脆弱な人々の排除が中立性と客観性というベールで覆われ、それに対して異議を唱えることが困難になるのです。こうして不正義は気づかれないままになり、単なる見かけではなく現実の政治的行為として理解されるべき思いやり・あわれみ・赦しが、次第に視界から消え去ってしまいます。</p>
+<p class="para-block" data-section="p-104" id="trans-p-104"><span class="para-num">104.</span>ここから、単純でありながら切実な帰結が導かれます。すなわち、<strong>わたしたちはAIを道徳的に中立なものと見なすことはできない</strong>ということです。現実には、あらゆる技術的道具は、何を測定し、何を無視し、何を最適化し、人々や状況をどう分類するかを通じて、特定の選択と優先順位を体現しています。もしあるシステムが、一部のいのちを価値の低いものとして扱ったり、異議申し立ての可能性なしに排除したりするように設計または使用されているならば、それは単に「善く使うべき道具」なのではありません。なぜならそのシステムは、すでに人間の譲渡不可能な尊厳に反する基準を組み込んでしまっているからです。それゆえ、倫理的識別は「システムを善い目的に使っているか悪い目的に使っているか」を問うだけにとどまらず、そのシステムがどのように設計され、それを導くデータとモデルのなかにどのような人間観・社会観が埋め込まれているかを検証しなければなりません <a class="fn-ref" href="#trans-note-126">[126]</a>。</p>
+<p class="para-block" data-section="p-105" id="trans-p-105"><span class="para-num">105.</span>AIが人間の尊厳を尊重し真に共通善に奉仕するためには、これらのシステムを設計・開発する人々から、それを使用し具体的な決定に依拠する人々に至るまで、あらゆる段階で責任が明確に定義されなければなりません。しかし多くの場合、結果に至る内部プロセスが不透明なままであるため、責任の所在を特定し誤りを是正することが困難になっています。ここで<strong>説明責任（アカウンタビリティ）</strong>が決定的に重要になります。すなわち、決定について誰が「説明」し、正当化し、監視し、必要なときには異議を申し立てて生じた損害を救済しなければならないのかを特定できる可能性です <a class="fn-ref" href="#trans-note-127">[127]</a>。</p>
+<p class="para-block" data-section="p-106" id="trans-p-106"><span class="para-num">106.</span>AIの導入にあたって慎重さ、厳格な評価、さらにはときにペースを落とすことを求めることは、進歩に反対することを意味しません。むしろそれは、人類家族に対する責任ある配慮の実践なのです。技術成長の速度と、その影響を統治しうる意識・規範・安全策・制度の緩やかな発展とのあいだにしばしば生じる不均衡を考えれば、この必要性はなおさら切迫しています。抽象的に倫理を唱えるだけでは不十分です。強固な法的枠組み、独立した監視、十分な情報を得た利用者、そして自らの責任を放棄しない政治体制が求められます。そうでなければ、変化はテクノクラシー的思考のみによって支配され、必然的かつ不可避なものとして提示され、最終的にはデータ・インフラ・計算能力を支配する人々によって形づくられたルールが押しつけられることになるでしょう。</p>
+<p class="para-block" data-section="p-107" id="trans-p-107"><span class="para-num">107.</span>わたしたちは単に機械の道徳化――いわゆるAIと人間の価値観との「<strong>アライメント（整合）</strong>」――を求めるだけでは満足できません。さらに一歩踏み込んで、そこに関わる倫理的枠組みを公に議論し、社会正義の共有された基準に服させる可能性を主張する勇気をもたなければなりません。そうでなければ、AIを支配する人々が自らの道徳的ビジョンを押しつけ、それがこれらのシステムの「見えないインフラ」となってしまうでしょう。<strong>その道徳がごく少数の人々によって決められるのであれば、より道徳的なAIであっても不十分なのです。</strong> 求められているのは、すべてが加速するなかで速度を落とすことができ、共同体がなお参加し問いを投げかける機会を守ることのできる、より積極的な政治的関与なのです。</p>
+<p class="para-block" data-section="p-108" id="trans-p-108"><span class="para-num">108.</span>実際、あらゆる大きな技術転換と同様に、AIはすでに経済資源、専門知識、データへのアクセスをもつ人々の力を増幅させる傾向があります。共通善と財の普遍的用途に照らせば、これは深刻な懸念を引き起こします。というのも、小規模ながらきわめて影響力の大きい集団が、情報や消費のパターンを形づくり、民主的プロセスに影響を及ぼし、経済の力学を自らの利益になるよう誘導することで、社会正義と諸民族間の連帯を損ないうるからです。それゆえ、AIの利用がとりわけ公共財や基本的人権に関わる場合、参加と補完性に基づく明確な基準と実効的な監視によって導かれることが不可欠です。地域共同体や中間団体は、他所で下された決定の受動的な受け手に貶められてはならず、識別と監視に貢献できなければなりません。さらに、<strong>データの所有権</strong>を民間のみの手に委ねておくことはできず、適切に規制されなければなりません。データは多くの貢献者の産物であり、売り払われたりごく少数の人々に委ねられたりする対象として扱われてはならないのです。聖ヨハネ・パウロ2世がすでに集合財について示唆されたように <a class="fn-ref" href="#trans-note-128">[128]</a>、参加の精神のもとでデータを共通財または共有財として管理するための創造的な方策を考える必要があります。</p>
+<p class="para-block" data-section="p-109" id="trans-p-109"><span class="para-num">109.</span>社会教説の諸原理は、この新たな現実を理解するための枠組みを提供してくれます。データ、計算資源、規制への影響力が少数の手にとどまる世界において、<strong>共通善</strong>を語るとは、この新たな形態の認識論的・経済的・政治的非対称性を白日の下にさらし、AIの新たな独占を名指しすることを意味します。<strong>財の普遍的用途</strong>を語るとは、技術とそれを用いるために必要な教育の双方への普遍的アクセスを保障する道を見いだすことを意味します。<strong>補完性</strong>を語るとは、他所で基準が定められた後の単なる事後監視に共同体の役割を限定するのではなく、共同体が選択し修正を行う能力を守ることを求めます。<strong>連帯</strong>を語るとは、アルゴリズム・システムを支えている<strong>隠れた、しばしば搾取されている労働者たち</strong>を認識することをわたしたちに義務づけます。<strong>正義</strong>を語るとは、実際に誰がこれらのモデルを訓練でき、誰がただそれに従属させられるのかを決定している地球規模の権力配分を問い直すことを求めます。同様にそれは、社会正義とは技術が配備された後に守られるべき目標であるだけでなく、最初から技術の設計そのものを形づくるべき条件であると認めることを意味するのです。</p>
+<p class="para-block" data-section="p-110" id="trans-p-110"><span class="para-num">110.</span>最後に、わたしの心に深く寄り添う「<strong>武装解除する（to disarm）</strong>」という表現を用いたいと思います。AIを武装解除するとは、今日では単に軍事的文脈にとどまらず経済的・認知的現象ともなっている「武装した」競争のメンタリティからAIを解放することを意味します。そこには、地政学的または商業的覇権を確保したいという欲望に駆り立てられた、より強力なアルゴリズムとより巨大なデータセットをめぐる軍拡競争が含まれます。武装解除するとは、技術的権力が自動的に統治する権利を与えるという前提の誤りを暴くことです。武装解除するとは、技術を拒絶することではなく、技術が人類を支配するのを防ぐことです。それは技術を独占的支配から解放して議論と討議に開き、それによって人間に寄り添うものとし、人間の文化と生活様式の複数性へと取り戻すことを意味します。今日のわたしたちの務めは、倫理的あるいは技術的なものにとどまりません。それは、わたしたちの共通の家の新たな次元に関わるものであるゆえに、最も深い意味で<strong>エコロジー的</strong>な務めなのです。AIはすでにわたしたちが浸されている環境であると同時に、わたしたちが向き合わなければならない力でもあります。それゆえ、単に規制するだけでは不十分であり、AIは武装解除され、人々を迎え入れ、開かれたものとならなければならないのです。</p>
+<p class="para-block" data-section="p-111" id="trans-p-111"><span class="para-num">111.</span>わたしは、人工知能を開発する人々に向けて特別な訴えを届けたいと思います。ある意味で、技術革新は神の創造の業への人間の参与を表しうるものです。したがって開発者は、特別な倫理的かつ霊的責任を担っています。なぜなら、あらゆる設計上の選択は一つの人間観を映し出しているからです。芸術作品や文学作品の創作者がその作品の伝える価値を考えなければならないのと同じように、開発者もまた、透明性、影響を受ける共同体への責任、そして「育成されているもの」が真の善であることを確かなものにする細心の注意をもって、相応の真摯さで自らのプロジェクトに価値を織り込むよう招かれているのです。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-118"><strong>[118]</strong> 教皇庁正義と平和評議会『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』53参照。</li>
+<li id="trans-note-119"><strong>[119]</strong> フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）106-109参照: AAS 107 (2015), 889-891.</li>
+<li id="trans-note-120"><strong>[120]</strong> R. グアルディーニ（Romano Guardini）『近代の終焉（<em>Das Ende der Neuzeit</em>）』ヴュルツブルク 1951年、89.</li>
+<li id="trans-note-121"><strong>[121]</strong> 聖パウロ6世、国連食糧農業機関（FAO）創設25周年記念講話（1970年11月16日）: AAS 62 (1970), 833.</li>
+<li id="trans-note-122"><strong>[122]</strong> フランシスコ、包摂的資本主義評議会への講話（2019年11月11日）参照: <em>L’Osservatore Romano</em>, 2019年11月11-12日、8.</li>
+<li id="trans-note-123"><strong>[123]</strong> 教理省・文化教育省、覚書『アンティクア・エト・ノヴァ（<em>Antiqua et Nova</em>）』（2025年1月14日）参照: AAS 117 (2025), 159-210; フランシスコ、第57回「世界平和の日」メッセージ（2023年12月8日）: AAS 116 (2024), 54-64; フランシスコ、第58回「世界広報の日」メッセージ（2024年1月24日）: AAS 116 (2024), 261-266; フランシスコ、G7サミット人工知能セッション演説「胸躍るものであり、かつ恐ろしい道具」（2024年6月14日）: AAS 116 (2024), 866-875; 国際神学委員会『クォ・ヴァディス、フマニタス？（<em>Quo vadis, humanitas?</em>）――人類の未来に関する幾つかのシナリオに直面したキリスト教人間学の省察』（2026年2月9日）; レオ14世、第60回「世界広報の日」メッセージ（2026年1月24日）: <em>L’Osservatore Romano</em>, 2026年1月24日、2-3.</li>
+<li id="trans-note-124"><strong>[124]</strong> 教理省・文化教育省、覚書『アンティクア・エト・ノヴァ（<em>Antiqua et Nova</em>）』（2025年1月14日）96参照: AAS 117 (2025), 201.</li>
+<li id="trans-note-125"><strong>[125]</strong> フランシスコ、文化教育省主催「ミネルヴァ対話」会議参加者への講話（2023年3月27日）: AAS 115 (2023), 465.</li>
+<li id="trans-note-126"><strong>[126]</strong> 教理省・文化教育省、覚書『アンティクア・エト・ノヴァ（<em>Antiqua et Nova</em>）』（2025年1月14日）41参照: AAS 117 (2025), 178.</li>
+<li id="trans-note-127"><strong>[127]</strong> 同上、44-45参照: AAS 117 (2025), 179-180.</li>
+<li id="trans-note-128"><strong>[128]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）40参照: AAS 83 (1991), 843.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_005.html" class="pager-btn">← SEC_005</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_007.html" class="pager-btn">SEC_007 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_006</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第3章（1）— テクノクラシー的パラダイム、デジタル権力、そして人工知能</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第90〜111項）は、第3章「テクノロジーと支配――AIの約束に照らした人間性の偉大さ」の前半であり、回勅全体の中核となる<strong>人工知能（AI）の本格的解剖とガバナンス提言</strong>が展開されます。</p>
+<p>構成は以下の5段階です。</p>
+<ol>
+<li><strong>導入（90〜91項）</strong>: 序論の「バベルの塔 vs ネヘミヤのエルサレム」を再想起し、「わたしたちは何を築いているのか」と問う。</li>
+<li><strong>テクノクラシー的パラダイムとデジタル権力（92〜96項）</strong>: フランシスコ『ラウダート・シ』、グアルディーニ、パウロ6世を踏まえ、効率・制御・利潤の論理が人間を歯車化する危機と、民間テック主体への権力集中を診断する。</li>
+<li><strong>AIの本質と限界（97〜99項）</strong>: 現代のAIは「構築される」というより「<strong>育成される（cultivated）</strong>」ブラックボックスであり、身体・経験・感情・道徳的良心をもたない統計的適応であって人間の知性とは本質的に異なることを明示する。</li>
+<li><strong>個人・社会利用におけるリスク（100〜101項）</strong>: 個人利用の3大リスク（容易さによる依存、客観性の錯覚、擬似共感による対人意欲の喪失）と、LLMやデータセンターの膨大なエネルギー・水消費という環境負荷を指摘する。</li>
+<li><strong>責任・透明性・ガバナンス・武装解除・開発者への訴え（102〜111項）</strong>: AIの道徳的非中立性、少数者による「アライメント」独占批判、データの共有財化、社会教説五原理のAI適用、AIの「<strong>武装解除</strong>」、そしてAI開発者への特別な呼びかけで締めくくる。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>「構築される」のではなく「育成される（cultivated）」AI（第98項）</h3>
+<p>現代の深層学習・大規模言語モデル（LLM）の本質を的確に言い当てた表現です。開発者がすべての論理ルールを明示的に記述（build）するのではなく、学習枠組みとデータを与えて内部表現を成長（cultivate）させるため、設計者自身も内部計算プロセスを完全には把握できていません。そのため「科学研究の深化」と「道徳的・霊的識別」の両輪が不可欠とされます。</p>
+<h3>個人利用における3つの落とし穴（第100項）</h3>
+<ol>
+<li><strong>結果を得る容易さ</strong>: 即座の回答への過度な依存が、個人の創造性や判断力を衰えさせる。</li>
+<li><strong>客観性の印象</strong>: 中立に見える出力も、実際には設計者・訓練者の文化的諸前提や限界を反映している。</li>
+<li><strong>人間的コミュニケーションのシミュレーション</strong>: 助言・共感・友情・愛を模倣するAIは、孤独な文脈に入り込むと、人を「AIを人間と錯覚させる」以上に、<strong>現実の人間関係を築こうとする意欲そのものを徐々に奪う</strong>危険がある。</li>
+</ol>
+<h3>「アライメント（整合）」の政治的問い直し（第107項）</h3>
+<p>AI安全研究で多用される「アライメント（AIを人間の価値観に整合させること）」に対し、レオ14世は鋭い一石を投じています。</p>
+<blockquote>
+<p>「その道徳がごく少数の人々によって決められるのであれば、より道徳的なAIであっても不十分なのです。」</p>
+</blockquote>
+<p>倫理的枠組み自体が公の議論と社会正義の基準に開かれていなければ、テック企業の価値観が「見えないインフラ」として人類に押しつけられてしまう、という民主的ガバナンスの要請です。</p>
+<h3>社会教説の五原理によるAIの診断（第109項）</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>原理</th>
+<th>AI・デジタル現実に対する具体的診断と要請</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>共通善</strong></td>
+<td>データ・計算資源・規制影響力の集中による「認識論的・経済的・政治的非対称性」と新たなAI独占を名指しする</td>
+</tr>
+<tr>
+<td><strong>財の普遍的用途</strong></td>
+<td>AI技術そのものと、それを使いこなすための教育への普遍的アクセスを保障する（108項ではデータの共有財化も提言）</td>
+</tr>
+<tr>
+<td><strong>補完性</strong></td>
+<td>他所で基準が決まった後の事後監視にとどめず、地域共同体が選択・修正できる能力を守る</td>
+</tr>
+<tr>
+<td><strong>連帯</strong></td>
+<td>データラベリングやコンテンツ監視など、アルゴリズムを支える「<strong>隠れた、しばしば搾取されている労働者</strong>」を可視化する</td>
+</tr>
+<tr>
+<td><strong>社会正義</strong></td>
+<td>「誰がモデルを訓練でき、誰が従属させられるか」という地球規模の権力配分を問い直し、配備後ではなく<strong>設計段階から</strong>正義を組み込む</td>
+</tr>
+</tbody>
+</table></div>
+<h3>AIの「武装解除（<em>to disarm</em>）」（第110項）</h3>
+<p>軍事AIの規制にとどまらず、経済的・認知的な「軍拡競争（より巨大なモデルとデータセットで覇権を争うメンタリティ）」からAIを解放することを指します。「技術的権力が自動的に統治する権利を与える」という前提を否定し、AIを独占から開かれた対話と文化的多様性のなかへ取り戻す、最も深い意味での「エコロジー的課題」と位置づけられます。</p>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;テクノクラシー的パラダイムと巨大テックへの権力集中&quot;] --&gt; B[&quot;AIの特性: 育成されるブラックボックス・道徳的非中立性&quot;]
+    B --&gt; C[&quot;個人リスク: 依存・客観性の錯覚・擬似共感による対人意欲喪失&quot;]
+    B --&gt; D[&quot;社会・環境リスク: 差別固定化・政治的責任喪失・電力と水の大量消費&quot;]
+    C --&gt; E[&quot;処方箋1: 説明責任・法的枠組み・開かれたアライメント議論&quot;]
+    D --&gt; E
+    E --&gt; F[&quot;処方箋2: データの共有財化・AIの武装解除・開発者の倫理的責任&quot;]
+</div></div>
+<ul>
+<li><strong>「AI開発者への特別な訴え」（第111項）のトーン</strong>: 批判一辺倒ではなく、技術革新を「神の創造の業への人間の参与」と肯定的に評価し、開発者を芸術家や作家になぞらえて「自らが育成しているものが真の善であるか」に責任をもつよう温かく、かつ厳粛に呼びかけています。</li>
+<li><strong>「共感のシミュレーション」と「政治的責任の喪失」（第103項）</strong>: AIは共感の言葉だけはシミュレートできても、排除された人々を救い制度を改める「現実の政治的行為としての思いやり・あわれみ・赦し」を担うことはできない、という洞察は極めて鋭い指摘です。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>2025年〜2026年のバチカン最新AI文書群（脚注[123]）</strong>: 脚注[123]には、本回勅の直接の前提となった重要文書が網羅されています。とくに教理省・文化教育省の共同覚書『アンティクア・エト・ノヴァ（<em>Antiqua et Nova</em>）』（2025年1月14日＝AIと人間知性の関係に関するバチカン初の体系的文書）、教皇フランシスコの2024年G7サミット演説、国際神学委員会の文書『クォ・ヴァディス、フマニタス？』（2026年2月9日）、そしてレオ14世自身の第60回「世界広報の日」メッセージ（2026年1月24日）が挙げられています。</li>
+<li><strong>ロマーノ・グアルディーニ『近代の終焉』（93項・脚注[120]）</strong>: 20世紀ドイツのカトリック神学者グアルディーニ（1885–1968）の主著『近代の終焉（<em>Das Ende der Neuzeit</em>）』からの引用です。フランシスコの『ラウダート・シ』でも頻繁に引用された思想家であり、「人類は力を増大させたが、それを倫理的に使いこなす訓練ができていない」という警句は現代AI論の核心を突いています。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_005.html" class="pager-btn">← SEC_005</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_007.html" class="pager-btn">SEC_007 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

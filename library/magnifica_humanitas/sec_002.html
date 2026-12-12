@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="porcelain" data-font="serif" data-size="medium">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="回勅『Magnifica Humanitas』第1章後半（第28〜45項）の日本語全訳。レオ13世からフランシスコ『ディレキシト・ノス』に至る歴代教皇の社会回勅と第2バチカン公会議の貢献を年代順に跡づけ、信仰の光のもとで歴史を解釈し続けてきた社会教説の連続性を示す。">
+  <title>【並列リーダー】第1章（2）— レオ13世から現代に至る社会教説の発展 | 教皇レオ14世『Magnifica Humanitas』 | 来火</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../story/story-common.css">
+  <link rel="stylesheet" href="reader-common.css">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+  <script src="reader-common.js" defer></script>
+</head>
+<body>
+  <div class="reader-shell">
+    <header class="global-header" id="globalHeader" role="banner">
+      <div class="header-bar">
+        <div class="header-left">
+          <a href="index.html" class="back-link" title="教皇レオ14世『Magnifica Humanitas』 目録へ戻る">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <span class="back-label">教皇レオ14世『MAGNIFICA HUMANI // 目録</span>
+          </a>
+          <div class="header-title-wrap">
+            <span class="series-pill">SEC_002</span>
+            <h1 class="header-title">
+              <span class="title-full">第1章（2）— レオ13世から現代に至る社会教説の発展</span>
+              <span class="title-mobile">SEC_002 第1章（2）— レオ13世から現代に至る社会教説の発展</span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="view-toggle" role="tablist" aria-label="表示モード切替">
+          <button class="view-btn active" id="btnAll3" data-view="all3" onclick="setView('all3')">3列並行</button>
+          <button class="view-btn" id="btnOrigTrans" data-view="orig-trans" onclick="setView('orig-trans')">原文×翻訳</button>
+          <button class="view-btn" id="btnTransGuide" data-view="trans-guide" onclick="setView('trans-guide')">翻訳×ガイド</button>
+          <button class="view-btn" id="btnOnlyOrig" data-view="original" onclick="setView('original')">原文</button>
+          <button class="view-btn" id="btnOnlyTrans" data-view="translation" onclick="setView('translation')">翻訳</button>
+          <button class="view-btn" id="btnOnlyGuide" data-view="guide" onclick="setView('guide')">ガイド</button>
+        </div>
+
+        <div class="header-right">
+          <div class="sec-pager">
+            <a href="sec_001.html" class="pager-btn" title="前のセクション">← SEC_001</a>
+            <a href="sec_003.html" class="pager-btn" title="次のセクション">SEC_003 →</a>
+          </div>
+          <select class="quick-jump-select desktop-only-control" aria-label="セクション内ジャンプ" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">教会の社会教説の初期段階</option>
+              <option value="h-02">第2バチカン公会議の時代</option>
+              <option value="h-03">近年の教導権</option>
+              <option value="h-04">信仰の光のもとで歴史を解釈する</option>
+              <option value="notes">Notes（脚注）</option>
+          </select>
+          <button class="tool-btn active" id="btnSyncScroll" onclick="toggleSync()" title="並列スクロール連動を切替">
+            <span class="sync-dot" aria-hidden="true"></span>
+            <span class="sync-label">連動: ON</span>
+          </button>
+          <button class="tool-btn" id="btnMobileMenu" onclick="toggleSettingsDrawer()" aria-expanded="false" aria-controls="settingsDrawer" title="設定とメタデータ">
+            <span>⚙ 設定</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="reading-progress-bar" id="readingProgress" aria-hidden="true"></div>
+
+      <div class="settings-drawer" id="settingsDrawer" aria-label="読書設定とプロパティ">
+        <div class="drawer-controls-row">
+          <div class="ctrl-group mobile-only-jump">
+            <select class="quick-jump-select" aria-label="セクション内ジャンプ（モバイル）" onchange="jumpToAnchor(this)">
+              <option value="">-- セクション移動 --</option>
+              <option value="h-01">教会の社会教説の初期段階</option>
+              <option value="h-02">第2バチカン公会議の時代</option>
+              <option value="h-03">近年の教導権</option>
+              <option value="h-04">信仰の光のもとで歴史を解釈する</option>
+              <option value="notes">Notes（脚注）</option>
+            </select>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">THEME:</span>
+            <button class="ctrl-pill active" data-theme-btn="porcelain" onclick="setTheme('porcelain')">白磁</button>
+            <button class="ctrl-pill" data-theme-btn="washi" onclick="setTheme('washi')">和紙</button>
+            <button class="ctrl-pill" data-theme-btn="midnight" onclick="setTheme('midnight')">蒼碧</button>
+            <button class="ctrl-pill" data-theme-btn="obsidian" onclick="setTheme('obsidian')">漆黒</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">FONT:</span>
+            <button class="ctrl-pill active" data-font-btn="serif" onclick="setFontFamily('serif')">明朝</button>
+            <button class="ctrl-pill" data-font-btn="sans" onclick="setFontFamily('sans')">ゴシック</button>
+          </div>
+          <div class="ctrl-group">
+            <span class="ctrl-label">SIZE:</span>
+            <button class="ctrl-pill" data-size-btn="small" onclick="setFontSize('small')">小</button>
+            <button class="ctrl-pill active" data-size-btn="medium" onclick="setFontSize('medium')">中</button>
+            <button class="ctrl-pill" data-size-btn="large" onclick="setFontSize('large')">大</button>
+          </div>
+        </div>
+
+        <div class="meta-tabs">
+          <button class="meta-tab-btn active" data-meta-tab="trans" onclick="switchMetaTab('trans')">翻訳メタ (H_SEC_002)</button>
+          <button class="meta-tab-btn" data-meta-tab="orig" onclick="switchMetaTab('orig')">原文メタ (SEC_002)</button>
+          <button class="meta-tab-btn" data-meta-tab="guide" onclick="switchMetaTab('guide')">ガイドメタ (G_SEC_002)</button>
+          <button class="meta-tab-btn" data-meta-tab="raw" onclick="switchMetaTab('raw')">Raw YAML</button>
+        </div>
+
+        <div class="meta-panel active" id="metaPanel-trans">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">H_sec_002</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:05:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">3</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">翻訳</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, レールム・ノヴァルム, 歴代教皇</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章後半（第28〜45項）の日本語全訳。レオ13世からフランシスコ『ディレキシト・ノス』に至る歴代教皇の社会回勅と第2バチカン公会議の貢献を年代順に跡づけ、信仰の光のもとで歴史を解釈し続けてきた社会教説の連続性を示す。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-orig">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">sec_002</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:05:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">3</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">原文</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, レールム・ノヴァルム, 歴代教皇</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章後半（第28〜45項）の原文。レオ13世『レールム・ノヴァルム』からピオ11世・12世、ヨハネ23世、第2バチカン公会議、パウロ6世、ヨハネ・パウロ2世、ベネディクト16世、フランシスコまで、教会の社会教説135年の歴史的発展を辿る。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-guide">
+          <div class="meta-grid">
+<div class="meta-cell"><span class="meta-key">uid</span><span class="meta-val">G_sec_002</span></div>
+<div class="meta-cell"><span class="meta-key">date</span><span class="meta-val">2026-12-12 07:37:32</span></div>
+<div class="meta-cell"><span class="meta-key">lastmod</span><span class="meta-val">2026-12-12 08:05:00</span></div>
+<div class="meta-cell"><span class="meta-key">seriesTitle</span><span class="meta-val">Magnifica Humanitas</span></div>
+<div class="meta-cell"><span class="meta-key">seriesNo</span><span class="meta-val">3</span></div>
+<div class="meta-cell"><span class="meta-key">author</span><span class="meta-val">Pope Leo XIV</span></div>
+<div class="meta-cell"><span class="meta-key">editor</span><span class="meta-val">Gemini</span></div>
+<div class="meta-cell"><span class="meta-key">format</span><span class="meta-val">ガイド</span></div>
+<div class="meta-cell"><span class="meta-key">categories</span><span class="meta-val">宗教</span></div>
+<div class="meta-cell"><span class="meta-key">tags</span><span class="meta-val">教皇回勅, レオ14世, 社会教説, レールム・ノヴァルム, 歴代教皇</span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">source</span><span class="meta-val"><a href="https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html" target="_blank" rel="noopener noreferrer">https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html</a></span></div>
+<div class="meta-cell meta-cell-full"><span class="meta-key">description</span><span class="meta-val">回勅『Magnifica Humanitas』第1章後半（第28〜45項）の読み解きガイド。1891年から2024年までの歴代教皇と主要社会回勅の年表・キーワード一覧、補完性・構造的罪・総合的エコロジー等の概念の系譜、AI時代への接続ポイントを解説する。</span></div>
+</div>
+        </div>
+        <div class="meta-panel" id="metaPanel-raw">
+          <pre class="yaml-raw"><code>---
+uid: H_sec_002
+title: 【翻訳】第1章（2）— レオ13世から現代に至る社会教説の発展
+date: &quot;2026-12-12 07:37:32&quot;
+lastmod: &quot;2026-12-12 08:05:00&quot;
+description: 回勅『Magnifica Humanitas』第1章後半（第28〜45項）の日本語全訳。レオ13世からフランシスコ『ディレキシト・ノス』に至る歴代教皇の社会回勅と第2バチカン公会議の貢献を年代順に跡づけ、信仰の光のもとで歴史を解釈し続けてきた社会教説の連続性を示す。
+source: &quot;https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html&quot;
+tags:
+- 教皇回勅
+- レオ14世
+- 社会教説
+- レールム・ノヴァルム
+- 歴代教皇
+categories:
+- 宗教
+format: 翻訳
+author: Pope Leo XIV
+editor: Gemini
+seriesTitle: Magnifica Humanitas
+seriesNo: 3
+socialImage: &#x27;&#x27;
+fmContentType: page
+draft: false
+---</code></pre>
+        </div>
+      </div>
+    </header>
+
+    <main class="panes-container view-all3" id="panesContainer">
+      <aside class="pane pane-original" id="paneOriginal" aria-label="原文ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">ORIGINAL // SEC_002</span>
+          <span class="pane-subtitle">Pope Leo XIV</span>
+        </div>
+        <div class="pane-content" id="scrollOriginal">
+          <article class="prose">
+<h1>Chapter 1-2 — The development of Social Doctrine from Leo XIII to the present</h1>
+<p class="para-block" data-section="p-28" id="orig-p-28"><span class="para-num">28.</span>Having outlined the way in which the Church is present in history and engages in dialogue with the world, I would now like to consider the development of Social Doctrine in the Magisterium, which has responded to the major social transformations from the nineteenth century to the present day. Naturally, I cannot do justice to the full richness of this teaching, whose fundamental principles are presented in the <em>Compendium of the Social Doctrine of the Church</em> and have been further examined by recent Magisterial teaching. Nor can I systematically explore everything that has been developed in the Encyclicals of my late venerable predecessors, especially in <em>Laudato Si’</em> and <em>Fratelli Tutti</em>. Nevertheless, I will emphasize some essential points in order to show how the present text stands in continuity with that tradition. I would also like to stress how, within this tradition, the unchanging core of revealed truths regarding the human person and society is constantly intertwined with a renewed capacity for listening to historical situations and for responding to contemporary issues. I will now review some of the significant stages of this development, beginning with the period inaugurated by the Encyclical <em>Rerum Novarum</em>.</p>
+<h2 data-section="h-01" id="orig-h-01">The first stages of the Church’s Social Doctrine</h2>
+<p class="para-block" data-section="p-29" id="orig-p-29"><span class="para-num">29.</span>What we now call the “Social Doctrine of the Church” is not a spontaneous product of the modern age. Instead, it is the fruit of receiving and structuring a long tradition of ecclesial reflection on life in society, rooted in Sacred Scripture, the Church Fathers and the theological and legal developments of the Middle Ages and modern era. Although the expression “Social Doctrine of the Church” was coined by Pius XII in 1950, <a class="fn-ref" href="#orig-note-23">[23]</a> its content began to take shape as an organic corpus of social teaching with Leo XIII’s Encyclical <em>Rerum Novarum</em>. Confronted with the “new things” of his time — the conflict between capital and labor, the question of the workforce, and economic and social transformations — Leo XIII did not limit himself merely to acknowledging the unrest, but saw these situations as an area for the Church’s pastoral mission. He exposed them to rigorous discernment, illuminating their causes and possible solutions in the light of the Gospel and an integral vision of the human person created in the image of God. Saint John Paul II regarded this approach as a “lasting paradigm” <a class="fn-ref" href="#orig-note-24">[24]</a> of Social Doctrine: an exemplary practice through which the Church, when faced with historical changes, exercises her right and duty to examine social realities, make pronouncements about them and indicate paths for finding just solutions. In this way, the perennial contents of the faith and ancient ecclesial wisdom find expression in a living doctrine that remains faithful to the Gospel while growing in response to the “new things” of every era.</p>
+<p class="para-block" data-section="p-30" id="orig-p-30"><span class="para-num">30.</span>Leo XIII’s Encyclical <em>Rerum Novarum</em> constitutes a milestone in the development of the Church’s social teaching. The document places the dignity of work and of workers at the forefront of its reflection; affirms the right to a fair wage for oneself and one’s family; recognizes that persons have a fundamental value that takes precedence over capital and profit; defends private property along with its indispensable societal role; esteems workers’ associations; and proposes forms of cooperation between the different components of society as an alternative to the mentality of class struggle. It is not surprising, then, that Pius XI defined it as the “Magna Carta” <a class="fn-ref" href="#orig-note-25">[25]</a> of Christian social action. In <em>Rerum Novarum</em>, the Church’s ancient wisdom regarding the human person and life in society took on a new form capable of responding to the industrial age and offering the first major systematic framework for the Social Doctrine that would be further developed in the following decades. While many of the historical conditions described by Leo XIII have changed, at least two insights remain highly relevant today: the primacy of human labor over any mindset focused solely on finance or productivity — with the consequent attention to the people and families most susceptible to exploitation — and the inseparable link between proclaiming the Gospel and pursuing a more just social order. <em>Rerum Novarum</em> thereby continues to remind us that there is no authentic evangelization that does not also affect the structures of human society.</p>
+<p class="para-block" data-section="p-31" id="orig-p-31"><span class="para-num">31.</span>Pius XI’s Encyclical <em>Quadragesima Anno</em> was published in 1931 on the fortieth anniversary of <em>Rerum Novarum</em> at the height of a major global economic crisis, marking a further step in the Church’s social teaching. Rather than limiting itself to addressing the “workforce question,” it broadened its focus to encompass the overall structure of the economic and political order. The Encyclical denounces the concentration of economic power in the hands of a few; criticizes both unlimited competition and collectivist projects that undermine the freedom and responsibility of the individual; strongly affirms the workers’ right to association; and reiterates the requirement that wages be proportionate not only to performance, but also to the needs of workers and their families. Within this framework, Pius XI systematically formulated the principle of subsidiarity, which was to become one of the cornerstones of Social Doctrine. According to this principle, whatever can be carried out by individuals, families, intermediary organizations and local communities should not be carried out by higher-level authorities. Alongside these contributions, in various interventions of his Magisterium — from the Encyclicals <em>Non Abbiamo Bisogno</em> and <em>Mit Brennender Sorge</em> to <em>Divini Redemptoris</em> — Pius XI clearly recalled the societal role of private property and denounced forms of totalitarianism that demean the dignity of the person, stifle life in society, exalt the State above its just value and discriminate according to race. At least three insights of his social teaching remain particularly relevant today: the awareness that injustice concerns not only individual behavior but also economic and institutional structures; the importance of the principle of subsidiarity, which calls for the strengthening of the fabric of associations and communities while avoiding further centralization of power; and the link between the dignity of work, fair remuneration and the genuine possibility for families to lead a dignified life.</p>
+<p class="para-block" data-section="p-32" id="orig-p-32"><span class="para-num">32.</span>In the tragic context of the Second World War, and the years of reconstruction that followed, the teachings of Pius XII made a significant contribution to the development of Social Doctrine. This is particularly true of his Christmas radio messages, in which he outlined the framework of an international order based on justice, peace and the recognition of human dignity. In these messages, the Pope proposed a dialogue with society based on an appeal to natural law understood as a set of objective principles that precede the interests of individuals and States, and which must regulate both the internal life of nations and their mutual relations. Pius XII also attributed a decisive role to professional associations, labor unions and the various intermediary organizations in the economic and social order. He recognized these organized forms of society as an essential safeguard for civil equilibrium and for protecting the common good. He affirmed the need for a sound rule of law for guarding against the abuse of power, and he recognized democracy as a means for ensuring the proper exercise of authority. At the same time, he warned against any attempt to base law on utility or force, recalling that an international order governed by the advantage of the strongest exposes weaker peoples to oppression and fundamentally undermines trust between nations. Finally, Pius XII identified profound economic imbalances between countries as one of the factors fueling conflicts. <a class="fn-ref" href="#orig-note-26">[26]</a> Three guidelines remain particularly significant for our own times, currently marked by new forms of global power and growing inequalities: the need for law to take precedence over interests; the awareness that economic disparities are a breeding ground for tension and violence; and the necessity of a network of associations capable of mediating between the individual and the State. These guidelines continue to provide important criteria that enable Social Doctrine to interpret the dynamics of globalization and promote a more just and peaceful international order.</p>
+<h2 data-section="h-02" id="orig-h-02">The years of the Second Vatican Council</h2>
+<p class="para-block" data-section="p-33" id="orig-p-33"><span class="para-num">33.</span>A new phase in the Church’s social teaching began with Saint John XXIII, who placed a greater emphasis on the global dimension of social issues and the language of rights. In <em>Mater et Magistra</em>, he presented the Christian faith as a light capable of uniting heaven and earth. He recalled that, while the Church’s primary mission is the sanctification and proclamation of eternal goods, she does not neglect the concrete needs of people’s daily lives, and is concerned with every authentic human good. <a class="fn-ref" href="#orig-note-27">[27]</a> Based on this unified vision of humanity, John XXIII emphasized that societal life requires a balance between the initiative of citizens and groups — who are called to organize themselves and work together — and the action of the State, which must coordinate and provide support without stifling the freedom and responsibility of individuals. Hence, he drew attention to fair remuneration for work, worker participation and the growing disparities between countries. A few years later, in <em>Pacem in Terris</em>, John XXIII addressed for the first time not only the faithful, but also all people of good will, organically linking the dignity of the person to the recognition of fundamental rights and duties, and proposing a direction for society — at the international level too — based on truth, justice, love and freedom. <a class="fn-ref" href="#orig-note-28">[28]</a> In the present day, which is marked by widespread conflict and new forms of global interdependence, the following aspects of his thought remain particularly significant: the universal perspective of his appeal; his reference to human rights as a shared framework; and his conviction that lasting peace requires institutions and relations between peoples that are inspired by the dignity of every person.</p>
+<p class="para-block" data-section="p-34" id="orig-p-34"><span class="para-num">34.</span>The Second Vatican Council marked a turning point in the Church’s understanding of herself in the contemporary world. In the Pastoral Constitution <em>Gaudium et Spes</em>, the Council presented the image of a Church that is close to humanity, engaged with the world and committed to reflecting on the concrete reality of historical situations, rather than abstract concepts. The text addresses the major issues of marriage and the family, economic and societal life, the political community, war and peace. It insists that economic and institutional structures are just only to the extent that they serve the integral development of the person and promote the responsible participation of all. <a class="fn-ref" href="#orig-note-29">[29]</a> The importance of this conciliar document for the Social Doctrine of the Church lies not only in having opened up horizons for thematic reflection, but also in its method of discernment that invites us to interpret historical changes guided by the Gospel and human expertise. This approach reveals that dialogue with the world is not a tactical choice for the Church, but a concrete expression of her mission because the Gospel, like leaven, is capable of transforming the structures of society from within and forging paths toward a greater humanity. The Declaration <em>Dignitatis Humanae</em> can be included in the same context. Here, the Council recognized that religious freedom is a fundamental right grounded in human dignity that must be guaranteed by law so as to prevent people from being forced to act against their conscience or impeded from seeking and professing the truth both privately and publicly. <a class="fn-ref" href="#orig-note-30">[30]</a> This principle is highly relevant today and continues to provide Social Doctrine with decisive criteria for protecting individuals and building pluralistic and peaceful societies.</p>
+<p class="para-block" data-section="p-35" id="orig-p-35"><span class="para-num">35.</span>During the Pontificate of Saint Paul VI, an understanding of peace emerged that was not reduced to the mere absence of war, but took shape within the scope of integral human development. In <em>Populorum Progressio</em>, he described development as a transition from less humane to more humane living conditions. He further understood it as a process that concerns “each person and the whole person,” <a class="fn-ref" href="#orig-note-31">[31]</a> that is every dimension of the person and all people without exception. For this reason, Paul VI could affirm that development understood in this way is in reality “the new name for peace,” <a class="fn-ref" href="#orig-note-32">[32]</a> because it aims to eradicate the roots of injustice and conflict and create opportunities for a more dignified life for all. The establishment of the Pontifical Commission <em>Iustitia et Pax</em> should also be seen in this light as an attempt to give stable form to this insight at the ecclesial and international levels, while bearing in mind the growing gap between rich and poor countries and the need for policies that genuinely promote more humane living conditions for all.</p>
+<p class="para-block" data-section="p-36" id="orig-p-36"><span class="para-num">36.</span>In <em>Octogesima Adveniens</em>, written on the occasion of the eightieth anniversary of <em>Rerum Novarum</em>, Paul VI applied this perspective to postindustrial society, marked by urbanization, new forms of poverty and rapid cultural changes that called into question the future of individuals and communities. Paul VI believed that although the Gospel was proclaimed, written and lived out in a historical and cultural context very different from our own, its message was not “outdated.” <a class="fn-ref" href="#orig-note-33">[33]</a> Instead, it offers a vision of the human person, relationships, authority and the common good that is still capable of guiding economic, political and cultural choices today. In other words, the Gospel remains relevant because it provides the criteria for recognizing what humanizes or dehumanizes and what liberates or oppresses in ever-changing situations. For the Social Doctrine of the Church, Paul VI’s most demanding legacy is precisely this: as long as there are people in the world who are excluded from the development befitting human dignity, the Christian community cannot be content with a theoretical proclamation of peace. Rather, beginning where people are marginalized, it must allow the Gospel to pass judgment on those economic and political structures which — as John Paul II would later remind us — can become veritable “structures of sin.” <a class="fn-ref" href="#orig-note-34">[34]</a> As a result, no person or people will be treated as expendable in the processes of development.</p>
+<h2 data-section="h-03" id="orig-h-03">The recent Magisterium</h2>
+<p class="para-block" data-section="p-37" id="orig-p-37"><span class="para-num">37.</span>The rich social teaching of Saint John Paul II lies at the crossroads of the crisis of the great ideological systems of the twentieth century and the onset of economic globalization. His Encyclical <em>Laborem Exercens</em>, written ninety years after the publication of <em>Rerum Novarum</em>, opened up a new avenue for reflection on work. It presents fair wages as the concrete means of verifying the justness of the entire socioeconomic system because they reveal whether the worker is treated as a person or merely as a cost of production. <a class="fn-ref" href="#orig-note-35">[35]</a> Work is not considered simply as a problem to be dealt with or a means of generating income, but a fundamental good for the person, a principle of economic activity and the key to the entire societal question. Through work, human beings bring their freedom, creativity and capacity for cooperation into play, contributing to the cultural and moral elevation of society. <a class="fn-ref" href="#orig-note-36">[36]</a> In light of this, the various kinds of job insecurity, fragmented career paths and automation must not be evaluated solely in terms of efficiency, but in relation to the dignity of the worker, the right to sufficient remuneration and the genuine possibility of participating in society.</p>
+<p class="para-block" data-section="p-38" id="orig-p-38"><span class="para-num">38.</span>With his Encyclical <em>Sollicitudo Rei Socialis</em>, marking the twentieth anniversary of <em>Populorum Progressio</em>, John Paul II reexamined the scourge of underdevelopment. He acknowledged the failure of numerous attempts to accelerate the economic development of poor peoples and to assist them in the process of industrialization, noting the persistent and indeed widening gap between the world’s North and South. <a class="fn-ref" href="#orig-note-37">[37]</a> He also denounced the economic, financial and commercial mechanisms that, managed by the strongest economies, structurally favor their own interests while stifling weaker economies, and he asked that they be subjected to serious ethical, not just technical, scrutiny. <a class="fn-ref" href="#orig-note-38">[38]</a> In this context, solidarity was understood as a concrete, shared responsibility among individuals, peoples and nations — a form of social friendship or political charity oriented toward the “civilization of love” proposed by Paul VI. <a class="fn-ref" href="#orig-note-39">[39]</a></p>
+<p class="para-block" data-section="p-39" id="orig-p-39"><span class="para-num">39.</span>On the centenary of <em>Rerum Novarum</em>, the Encyclical <em>Centesimus Annus</em> offered a reflection on the collapse of the Soviet system and the rise of democracy and the market economy. Saint John Paul II reiterated Pius XII’s message that the Church values democracy insofar as it guarantees the effective participation of citizens, enables them to elect and peacefully replace their leaders and prevents power from being monopolized by small elite groups motivated by particular or ideological interests. <a class="fn-ref" href="#orig-note-40">[40]</a> Likewise, the Church recognizes the positive potential of the market and private initiative only if they remain subordinate to the moral law and are guided by the principle of solidarity, without sacrificing the most vulnerable to the rationale of profit. <a class="fn-ref" href="#orig-note-41">[41]</a> This adds a particularly relevant legacy to the Social Doctrine of the Church. The affirmation of the link between the dignity of work, solidarity among peoples, a critical assessment of democracy and the market economy continues to provide criteria for evaluating new forms of exploitation, exclusion and crises in political representation.</p>
+<p class="para-block" data-section="p-40" id="orig-p-40"><span class="para-num">40.</span>In his social Encyclical <em>Caritas in Veritate</em>, Pope Benedict XVI sought to reassess and expand the concept of development presented in <em>Populorum Progressio</em>, interpreting it in light of globalization. He noted that such development should translate into “real growth, of benefit to everyone and genuinely sustainable.” <a class="fn-ref" href="#orig-note-42">[42]</a> That is, economic progress that is truly inclusive and respectful of the limits of creation. He reaffirmed, however, that in wealthy countries new kinds of poverty were emerging as well as unprecedented forms of exclusion, while, in poorer regions, small minorities lived in consumerist affluence alongside situations of dehumanizing poverty. <a class="fn-ref" href="#orig-note-43">[43]</a> In addition, he observed that the new global economic and financial system, marked by a vast mobility of capital and means of production, had reduced the political power of States and their ability to influence economic processes. <a class="fn-ref" href="#orig-note-44">[44]</a> For this reason, Benedict XVI reiterated that economic activity cannot claim to solve social problems simply through the expansion of a commercial mentality, but must be ordered toward the common good, for which the political community bears its own irreplaceable responsibility. <a class="fn-ref" href="#orig-note-45">[45]</a></p>
+<p class="para-block" data-section="p-41" id="orig-p-41"><span class="para-num">41.</span>Benedict XVI placed charity at the center of his analysis, stating that it “is at the heart of the Church’s Social Doctrine,” <a class="fn-ref" href="#orig-note-46">[46]</a> provided that it is always united with truth. He also noted with concern that there is a tendency to dismiss moral relevance precisely within the social, legal, political and economic fields. The originality of his contribution lies in showing that development, justice, institutions and the market are not neutral realities, but spaces where charity in truth must find historical expression. This teaching is especially relevant today in light of growing inequalities, pressures in the financial markets, the environmental crisis and a lack of trust in politics. It stands as an invitation to evaluate every model of development on its ability to be inclusive and sustainable, to rebuild the relationship between economics and politics on the common good, and to acknowledge the critical and generative role of charity in public life.</p>
+<p class="para-block" data-section="p-42" id="orig-p-42"><span class="para-num">42.</span>Pope Francis’ social teaching develops along the lines of <em>Gaudium et Spes</em>, which invites us to view history through the lens of human hopes and vulnerabilities, and to bring them into dialogue with the Gospel. This approach emerges with particular clarity in <em>Evangelii Gaudium</em>, where he states that the Christian proclamation has an intrinsic social dimension and calls for a Church capable of listening to the cry of the poor, migrants and victims of new forms of slavery. Francis’ insistence on a synodal Church, a Church that “walks together,” that seeks to read the signs of the times in the light of the Gospel and allows herself to be evangelized by the poor with whom she shares history, also fits into this perspective. <a class="fn-ref" href="#orig-note-47">[47]</a></p>
+<p class="para-block" data-section="p-43" id="orig-p-43"><span class="para-num">43.</span>In <em>Laudato Si’</em>, Francis provided the first significant systematic treatment of the environmental crisis in a social Encyclical, demonstrating that it is not an isolated issue, but rather the ecological aspect of the contemporary socio-economic crisis. His proposal for an integral ecology combined care for our common home with the preferential option for the poor, and strongly affirmed that “the cry of the earth and the cry of the poor” <a class="fn-ref" href="#orig-note-48">[48]</a> cannot be separated. In this light, the universal destination of goods was brought to the forefront, alongside the critique of a technocratic paradigm that seeks to reduce everything to an object to be dominated; the defense of human labor threatened by the mindset of waste; and the need for intergenerational justice. Finally, he advocated for genuine dialogue between those working in the fields of politics and finance, so that neither would become self-referential.</p>
+<p class="para-block" data-section="p-44" id="orig-p-44"><span class="para-num">44.</span>Faced with the breakdown of the social fabric, a “world war being fought piecemeal,” individualistic globalization and the impact of the pandemic on community ties, Francis, in <em>Fratelli Tutti</em>, sought to revive the dream of a humanity that opts for social friendship and universal fraternity. He proposed a culture of encounter, a “better politics” capable of seeking the common good, paths of reconciliation and a world that ensures “land, housing and work for all.” <a class="fn-ref" href="#orig-note-49">[49]</a> Finally, in <em>Dilexit Nos</em>, he showed that these significant social endeavors cannot be separated from a personal relationship with Christ. Turning to the word of God, he reminded us that the truest response to the love of the heart of Jesus is concrete love for our brothers and sisters, and affirmed that “there is no greater way for us to return love for love.” <a class="fn-ref" href="#orig-note-50">[50]</a></p>
+<h2 data-section="h-04" id="orig-h-04">Interpreting history in the light of faith</h2>
+<p class="para-block" data-section="p-45" id="orig-p-45"><span class="para-num">45.</span>Considering this historical overview, it is clear that the Church’s Social Doctrine is not the result of a project devised at a desk, but rather the product of a patient process in which each pontiff — together with the Second Vatican Council — made a unique contribution in light of the “new things” of each particular era. In response to the challenges of their time, each one interpreted historical changes according to the Gospel, bringing to light different aspects of a single heritage: the dignity of the person, the value of work, the universal destination of goods, solidarity and subsidiarity, care for creation and the centrality of peace and fraternity. The result is a harmonious, though not always linear, development that is marked by different emphases, progressive insights, and, at times, changes in perspective that do not break with what came before, but allow its implications to mature. If today we can speak of a corpus of shared principles and criteria, it is because this faith-based interpretation of history has never been interrupted, remaining ever open to the challenges posed by each generation. It is to the great principles of Social Doctrine, which direct the discernment of believers in their personal and public lives, that I now wish to turn our attention, in order to grasp more effectively their internal coherence and capacity to guide our times.</p>
+<div class="notes-section" data-section="notes" id="orig-notes">
+<h2>Notes</h2>
+<ul>
+<li id="orig-note-23"><strong>[23]</strong> Cf. Pius XII, Apostolic Exhortation <em>Menti Nostrae</em> (23 September 1950): AAS 42 (1950), 657-702.</li>
+<li id="orig-note-24"><strong>[24]</strong> Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 5: AAS 83 (1991), 799.</li>
+<li id="orig-note-25"><strong>[25]</strong> Pius XI, Encyclical Letter <em>Quadragesimo Anno</em> (15 May 1931), 39: AAS 23 (1931), 189; cf. Pius XII, Radio Message on the 50th Anniversary of “<em>Rerum Novarum</em>”: AAS 33 (1941), 198.</li>
+<li id="orig-note-26"><strong>[26]</strong> Cf. Pius XII, Address to the Sacred College of Cardinals and the Roman Prelature (24 December 1940): AAS 33 (1941), 13.</li>
+<li id="orig-note-27"><strong>[27]</strong> Cf. Saint John XXIII, Encyclical Letter <em>Mater et Magistra</em> (15 May 1961), 2-3: AAS 53 (1961), 402.</li>
+<li id="orig-note-28"><strong>[28]</strong> Cf. Saint John XXIII, Encyclical Letter <em>Pacem in Terris</em> (11 April 1963), 87: AAS 55 (1963), 301.</li>
+<li id="orig-note-29"><strong>[29]</strong> Cf. Second Vatican Ecumenical Council, Pastoral Constitution <em>Gaudium et Spes</em>, 26: AAS 58 (1966), 1046-1047.</li>
+<li id="orig-note-30"><strong>[30]</strong> Cfr. Second Vatican Ecumenical Council, Declaration <em>Dignitatis Humanae</em>, 2: AAS 58 (1966), 930-931.</li>
+<li id="orig-note-31"><strong>[31]</strong> Saint Paul VI, Encyclical Letter <em>Populorum Progressio</em> (26 March 1967), 14: AAS 59 (1967), 264.</li>
+<li id="orig-note-32"><strong>[32]</strong> Ibid., 76: AAS 59 (1967), 299.</li>
+<li id="orig-note-33"><strong>[33]</strong> Cf. Saint Paul VI, Apostolic Letter <em>Octogesima Adveniens</em> (14 May 1971), 4-7: AAS 63 (1971), 404-406.</li>
+<li id="orig-note-34"><strong>[34]</strong> Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 36: AAS 80 (1988), 561.</li>
+<li id="orig-note-35"><strong>[35]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Laborem Exercens</em> (14 September 1981), 19: AAS 73 (1981), 625-629.</li>
+<li id="orig-note-36"><strong>[36]</strong> Cf. ibid., 10: AAS 73 (1981), 600-602.</li>
+<li id="orig-note-37"><strong>[37]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Sollicitudo Rei Socialis</em> (30 December 1987), 14: AAS 80 (1988), 526-528.</li>
+<li id="orig-note-38"><strong>[38]</strong> Cf. ibid., 16: AAS 80 (1988), 531.</li>
+<li id="orig-note-39"><strong>[39]</strong> Cf. ibid., 31-33: AAS 80 (1988), 555-559.</li>
+<li id="orig-note-40"><strong>[40]</strong> Cf. Saint John Paul II, Encyclical Letter <em>Centesimus Annus</em> (1 May 1991), 46: AAS 83 (1991), 850-851.</li>
+<li id="orig-note-41"><strong>[41]</strong> Cf. ibid., 42: AAS 83 (1991), 844-846.</li>
+<li id="orig-note-42"><strong>[42]</strong> Benedict XVI, Encyclical Letter <em>Caritas in Veritate</em> (29 June 2009), 21: AAS 101 (2009), 656.</li>
+<li id="orig-note-43"><strong>[43]</strong> Cf. ibid., 22: AAS 101 (2009), 657.</li>
+<li id="orig-note-44"><strong>[44]</strong> Cf. ibid., 24: AAS 101 (2009), 658-659.</li>
+<li id="orig-note-45"><strong>[45]</strong> Cf. ibid., 36: AAS 101 (2009), 671-672.</li>
+<li id="orig-note-46"><strong>[46]</strong> Ibid., 2: AAS 101 (2009), 642.</li>
+<li id="orig-note-47"><strong>[47]</strong> Cf. Francis, Apostolic Exhortation <em>Evangelii Gaudium</em> (24 November 2013), 198: AAS 105 (2013), 1103.</li>
+<li id="orig-note-48"><strong>[48]</strong> Francis, Encyclical Letter <em>Laudato Si’</em> (24 May 2015), 49: AAS 107 (2015), 866.</li>
+<li id="orig-note-49"><strong>[49]</strong> Francis, Encyclical Letter <em>Fratelli Tutti</em> (3 October 2020), 127: AAS 112 (2020), 1013.</li>
+<li id="orig-note-50"><strong>[50]</strong> Francis, Encyclical Letter <em>Dilexit Nos</em> (24 October 2024), 167: AAS 116 (2024), 1421.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_001.html" class="pager-btn">← SEC_001</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_003.html" class="pager-btn">SEC_003 →</a></div>
+          </article>
+        </div>
+      </aside>
+
+      <section class="pane pane-translation" id="paneTranslation" aria-label="日本語翻訳ペイン">
+        <div class="pane-header">
+          <span class="pane-badge">TRANSLATION // H_SEC_002</span>
+          <span class="pane-subtitle">日本語全訳</span>
+        </div>
+        <div class="pane-content" id="scrollTranslation">
+          <article class="prose">
+<h1>【翻訳】第1章（2）— レオ13世から現代に至る社会教説の発展</h1>
+<p class="para-block" data-section="p-28" id="trans-p-28"><span class="para-num">28.</span>教会が歴史のなかでどのように存在し、世界と対話するかを概観したうえで、次にわたしは、19世紀から今日に至る大きな社会変革に応答してきた教導権のなかで、社会教説がどのように発展してきたかを考察したいと思います。もとより、その基本原理が『教会の社会教説綱要（<em>Compendium of the Social Doctrine of the Church</em>）』にまとめられ、さらに近年の教導権の教えによって深められてきたこの教説の豊かさを、ここで余すところなく描き出すことはできません。また、敬愛する亡き先任者たちの回勅、とりわけ『ラウダート・シ』や『フラテッリ・トゥッティ』で展開されたすべてを体系的に探求することもできません。それでもなお、本書がいかにその伝統との連続性のうちに立っているかを示すために、幾つかの本質的な点を強調しておきたいと思います。また、この伝統のなかで、人間と社会に関する啓示された真理の不変の核が、歴史的状況に耳を傾け現代の課題に応答する新たな力と絶えず織り合わされていることも強調したいと思います。それでは、回勅『レールム・ノヴァルム』によって開かれた時代から始めて、この発展の重要な諸段階を振り返ってみましょう。</p>
+<h2 data-section="h-01" id="trans-h-01">教会の社会教説の初期段階</h2>
+<p class="para-block" data-section="p-29" id="trans-p-29"><span class="para-num">29.</span>今日わたしたちが「<strong>教会の社会教説</strong>」と呼ぶものは、近代になって突然生まれた産物ではありません。むしろそれは、聖書、教父たち、そして中世および近代の神学的・法的発展に根ざした、社会生活に関する教会の長年にわたる省察の伝統を受け継ぎ、体系化した実りなのです。「教会の社会教説」という表現自体は1950年にピオ12世によってつくられたものですが <a class="fn-ref" href="#trans-note-23">[23]</a>、その内容が社会に関する教えの有機的な体系として形を成し始めたのは、レオ13世の回勅『レールム・ノヴァルム』によってでした。資本と労働の対立、労働者問題、そして経済的・社会的変容という当時の「新しい事態（<em>res novae</em>）」に直面したレオ13世は、ただ社会の動揺を認めるだけにとどまらず、それらの状況を教会の司牧的使命の場と見なしました。レオ13世はそれらを厳密な識別に付し、福音と、神のかたちに創造された人間の総合的なビジョンに照らして、その原因と可能な解決策を明らかにしたのです。聖ヨハネ・パウロ2世は、この姿勢を社会教説の「<strong>永続的なパラダイム</strong>」<a class="fn-ref" href="#trans-note-24">[24]</a> と見なしました。すなわち、歴史的変化に直面したとき、教会が社会的現実を検証し、それについて見解を表明し、公正な解決策を見いだす道を示す権利と務めを行使する模範的な実践です。こうして、信仰の永遠の内容と古来の教会の英知は、福音に忠実であり続けながら、いつの時代の「新しい事態」にも応答して成長する生きた教説のうちに表現されるのです。</p>
+<p class="para-block" data-section="p-30" id="trans-p-30"><span class="para-num">30.</span>レオ13世の回勅『レールム・ノヴァルム』は、教会の社会的教えの発展における画期的な道標です。この文書は、労働と労働者の尊厳を省察の最前面に据え、本人とその家族のための公正な賃金を受ける権利を擁護し、資本や利潤に優先する人格の根本的価値を認め、私有財産をその不可欠な社会的役割とともに擁護し、労働者団体を高く評価し、階級闘争のメンタリティに代わるものとして社会の諸構成要素間の協力を提案しました。それゆえ、ピオ11世がこの回勅をキリスト教的社会活動の「<strong>マグナ・カルタ</strong>」<a class="fn-ref" href="#trans-note-25">[25]</a> と定義したのも驚くにあたりません。『レールム・ノヴァルム』において、人間と社会生活に関する教会の古来の英知は、産業時代に応答しうる新たな形態をとり、その後の数十年間にさらに発展することになる社会教説の最初の大きな体系的枠組みを提供したのです。レオ13世が記した歴史的条件の多くは変化しましたが、少なくとも二つの洞察は今日でもきわめて現代的な意義を保っています。すなわち、金融や生産性のみに焦点を当てた思考様式に対する人間の労働の優位――およびそれに伴う、搾取されやすい人々や家族への配慮――と、福音の告知とより公正な社会秩序の追求との切り離せない結びつきです。こうして『レールム・ノヴァルム』は、人間社会の構造にも働きかけない真正な福音宣教など存在しないことを、わたしたちに絶えず思い起こさせているのです。</p>
+<p class="para-block" data-section="p-31" id="trans-p-31"><span class="para-num">31.</span>ピオ11世の回勅『クアドラジェジモ・アンノ（<em>Quadragesima Anno</em>）』は、世界的な大経済危機のさなかの1931年、『レールム・ノヴァルム』40周年を記念して発布され、教会の社会的教えにおけるさらなる一歩を記しました。それは「労働者問題」への対処にとどまらず、経済的・政治的秩序の全体構造へと視野を広げたのです。この回勅は、少数の手への経済権力の集中を告発し、無制限の競争と、個人の自由と責任を損なう集産主義的計画の双方を批判し、労働者の団結権を力強く肯定し、賃金は業績だけでなく労働者とその家族の必要にも見合ったものでなければならないという要請を改めて強調しました。この枠組みのなかで、ピオ11世は、後に社会教説の礎石の一つとなる<strong>補完性の原理</strong>を体系的に定式化しました。この原理によれば、個人、家族、中間団体、地域共同体が自ら遂行できることを、より上位の権威が奪って遂行してはなりません。これらの貢献と並行して、ピオ11世は『ノン・アッビアーモ・ビゾーニョ』や『ミット・ブレンネンダー・ゾルゲ』から『ディヴィニ・レデンプトリス』に至る数々の教導権の表明において、私有財産の社会的役割を明確に思い起こさせるとともに、人格の尊厳を貶め、社会生活を抑圧し、国家を正当な価値以上に絶対化し、人種によって差別する全体主義の諸形態を断罪しました。ピオ11世の社会的教えのうち、少なくとも三つの洞察は今日とりわけ現代的な意味をもっています。すなわち、不正義は個人の行動だけでなく経済的・制度的構造にも関わるという認識、権力のさらなる集中を避けつつ諸団体や共同体の絆を強めることを求める補完性の原理の重要性、そして労働の尊厳・公正な報酬・家族が尊厳ある生活を送る実質的可能性の結びつきです。</p>
+<p class="para-block" data-section="p-32" id="trans-p-32"><span class="para-num">32.</span>第二次世界大戦という悲劇的な状況とその後の復興期において、ピオ12世の教えは社会教説の発展に大きな貢献を果たしました。とりわけクリスマスのラジオ・メッセージにおいて、教皇は正義と平和と人間の尊厳の承認に基づく国際秩序の枠組みを描き出しました。これらのメッセージのなかで、教皇は、個人や国家の利害に先行し、諸国の国内生活と相互関係の双方を規律すべき客観的諸原理の体系としての「自然法」に訴えかけることで、社会との対話を提案しました。またピオ12世は、経済・社会秩序における職能団体、労働組合、各種の中間団体に決定的な役割を認めました。教皇は、社会のこうした組織化された形態を、市民的均衡を保ち共通善を守るための不可欠な防波堤として認識していたのです。さらに、権力の濫用を防ぐための健全な法の支配の必要性を明言し、権威の適切な行使を保障する手段として民主主義を評価しました。同時に、法を効用や力に基づかせようとするいかなる試みに対しても警告を発し、強者の利益によって支配される国際秩序は弱い民を抑圧にさらし、諸国民間の信頼を根底から損なうと思い起こさせました。最後にピオ12世は、国家間の深刻な経済的不均衡を紛争を煽る要因の一つとして指摘しました <a class="fn-ref" href="#trans-note-26">[26]</a>。新たな形態のグローバルな権力と拡大する不平等に特徴づけられる現代において、三つの指針がとりわけ重要な意義を保っています。すなわち、利害に対する法の優位の必要性、経済格差が緊張と暴力の温床になるという認識、そして個人と国家のあいだを媒介する諸団体のネットワークの必要性です。これらの指針は今なお、社会教説がグローバル化の力学を読み解き、より公正で平和な国際秩序を促進するための重要な基準を与え続けています。</p>
+<h2 data-section="h-02" id="trans-h-02">第2バチカン公会議の時代</h2>
+<p class="para-block" data-section="p-33" id="trans-p-33"><span class="para-num">33.</span>教会の社会的教えの新たな段階は、社会問題の地球規模の次元と「権利」の言語にいっそうの重点を置いた聖ヨハネ23世とともに始まりました。『マーテル・エト・マジストラ』において、教皇はキリスト教信仰を天と地を結び合わせる光として提示しました。教皇は、教会の第一の使命は聖化と永遠の財の告知にあるとはいえ、人々の日常生活の具体的な必要をおろそかにせず、すべての真正な人間の善に関心を寄せることを思い起こさせました <a class="fn-ref" href="#trans-note-27">[27]</a>。この統一された人間観に基づき、ヨハネ23世は、社会生活には、自ら組織化し協力するよう招かれた市民や集団のイニシアティブと、個人の自由と責任を抑圧することなく調整し支援すべき国家の行動とのあいだの均衡が必要であると強調しました。そこから教皇は、労働に対する公正な報酬、労働者の経営参加、そして国家間の拡大する格差に注意を促しました。数年後の『パーチェム・イン・テリス』では、ヨハネ23世は史上初めて信者だけでなくすべての善意の人々に向けて語りかけ、人格の尊厳を基本的人権と義務の承認に有機的に結びつけ、国際レベルにおいても真理・正義・愛・自由に基づく社会の方向性を提示しました <a class="fn-ref" href="#trans-note-28">[28]</a>。広範な紛争と新たな形態の地球規模の相互依存に特徴づけられる今日において、教皇の思想の次の諸側面はとりわけ重要です。すなわち、その呼びかけの普遍的視野、共有された枠組みとしての人権への言及、そして永続的な平和にはすべての人の尊厳に鼓舞された諸制度と諸国民間の関係が必要であるという確信です。</p>
+<p class="para-block" data-section="p-34" id="trans-p-34"><span class="para-num">34.</span>第2バチカン公会議は、現代世界における教会の自己理解に転換点をもたらしました。現代世界憲章『ガウディウム・エト・スペス』において、公会議は、抽象的概念ではなく歴史的状況の具体的な現実について省察することに身を投じ、人類に寄り添い世界と関わる教会の姿を示しました。同文書は、婚姻と家族、経済・社会生活、政治共同体、戦争と平和といった重要課題を扱い、経済的・制度的構造は、人格の総合的な人間開発に奉仕し、すべての人の責任ある参加を促進する限りにおいてのみ公正であると強調しています <a class="fn-ref" href="#trans-note-29">[29]</a>。教会の社会教説にとってこの公会議文書がもつ重要性は、テーマ別の省察の地平を開いたことだけにあるのではなく、福音と人間の専門知識に導かれながら歴史的変化を解釈するよう招く「識別の方法」にあります。この姿勢は、世界との対話が教会にとって戦術的な選択ではなく、その使命の具体的な表現であることを示しています。なぜなら、福音はパン種のように、社会の構造を内側から変革し、より豊かな人間性へと向かう道を切り開く力をもっているからです。宣言『ディグニターティス・フマーネ』もこれと同じ文脈に位置づけることができます。ここで公会議は、信教の自由が人間の尊厳に根ざした基本的人権であり、人々が良心に反して行動するよう強制されたり、私的にも公的にも真理を探求し表明することを妨げられたりしないよう、法によって保障されなければならないと認めました <a class="fn-ref" href="#trans-note-30">[30]</a>。この原理は今日でもきわめて重要であり、個人を守り多元的で平和な社会を築くための決定的な基準を社会教説に与え続けています。</p>
+<p class="para-block" data-section="p-35" id="trans-p-35"><span class="para-num">35.</span>聖パウロ6世の在位中、平和を単なる戦争の不在に還元するのではなく、総合的な人間開発の射程のうちに捉える理解が生まれました。『ポプロルム・プログレシオ』において、教皇は開発を「より非人間的な生活条件から、より人間的な生活条件への移行」として描きました。さらに教皇は、それを「すべての人、そして人間全体」<a class="fn-ref" href="#trans-note-31">[31]</a>、すなわち人格のあらゆる次元と例外なくすべての人々に関わるプロセスとして理解しました。それゆえパウロ6世は、このように理解された開発こそ現実には「<strong>平和の新しい名前</strong>」<a class="fn-ref" href="#trans-note-32">[32]</a> であると明言できたのです。なぜならそれは、不正義と紛争の根源を取り除き、すべての人により尊厳ある生活の機会を創り出すことを目指すからです。教皇庁正義と平和委員会（<em>Iustitia et Pax</em>）の設立もまた、富める国と貧しい国の拡大する格差と、すべての人にとってより人間的な生活条件を真に促進する政策の必要性を念頭に置きつつ、この洞察を教会レベルおよび国際レベルで安定した形にしようとする試みとして見るべきでしょう。</p>
+<p class="para-block" data-section="p-36" id="trans-p-36"><span class="para-num">36.</span>『レールム・ノヴァルム』80周年に際して書かれた『オクトジェジマ・アドヴェニエンス』において、パウロ6世はこの視点を、都市化、新たな形態の貧困、そして個人と共同体の未来を問い直す急速な文化的変化に特徴づけられた脱工業化社会に適用しました。パウロ6世は、福音がわたしたちの時代とは大きく異なる歴史的・文化的文脈で宣べ伝えられ、記され、生きられたとしても、そのメッセージは「時代遅れ」ではないと確信していました <a class="fn-ref" href="#trans-note-33">[33]</a>。むしろ福音は、今日の経済的・政治的・文化的選択をなお導くことのできる、人間・関係性・権威・共通善に関するビジョンを提供しているのです。言い換えれば、福音は、絶えず変化する状況のなかで何が人間を人間らしくし、何が非人間化するのか、何が解放し、何が抑圧するのかを見分ける基準を与えるがゆえに、常に現代的であり続けます。教会の社会教説にとって、パウロ6世の最も厳しい遺産はまさにこの点にあります。すなわち、人間の尊厳にふさわしい開発から排除された人々が世界に存在する限り、キリスト教共同体は平和の理論的な宣言だけで満足することはできない、ということです。むしろ、人々が周縁化されている場所から出発し、後にヨハネ・パウロ2世が思い起こさせるように、まさに「<strong>罪の構造</strong>」<a class="fn-ref" href="#trans-note-34">[34]</a> となりうる経済的・政治的構造に対して、福音による審判を下させなければなりません。その結果、開発のプロセスのなかで、いかなる個人も民も使い捨てとして扱われないようになるためです。</p>
+<h2 data-section="h-03" id="trans-h-03">近年の教導権</h2>
+<p class="para-block" data-section="p-37" id="trans-p-37"><span class="para-num">37.</span>聖ヨハネ・パウロ2世の豊かな社会的教えは、20世紀の大きなイデオロギー体制の危機と経済グローバル化の幕開けとの交差点に位置しています。『レールム・ノヴァルム』発布90年後に書かれた回勅『ラボーレム・エクセルチェンス』は、労働に関する省察の新たな道を開きました。同回勅は、公正な賃金こそが社会経済システム全体の公正さを検証する具体的な基準であると提示しています。なぜなら賃金は、労働者が人格として扱われているのか、それとも単なる生産コストとして扱われているのかを明らかにするからです <a class="fn-ref" href="#trans-note-35">[35]</a>。労働は、単に対処すべき問題や収入を得る手段としてではなく、人格にとっての根本的な善、経済活動の原理、そして社会問題全体の鍵として捉えられます。労働を通して、人間は自らの自由、創造性、協力する力を発揮し、社会の文化的・道徳的向上に貢献するのです <a class="fn-ref" href="#trans-note-36">[36]</a>。この光に照らせば、さまざまな形態の雇用の不安定化、断片化されたキャリア、そして自動化は、効率性の観点だけからではなく、労働者の尊厳、十分な報酬を受ける権利、そして社会に実質的に参加する可能性との関係において評価されなければなりません。</p>
+<p class="para-block" data-section="p-38" id="trans-p-38"><span class="para-num">38.</span>『ポプロルム・プログレシオ』20周年を記念した回勅『ソリチトゥド・レイ・ソチアリス』によって、ヨハネ・パウロ2世は低開発という災厄を改めて検証しました。教皇は、貧しい民の経済発展を加速し工業化を支援しようとした数多くの試みの失敗を認め、世界の北と南のあいだの格差が解消されるどころかむしろ拡大していることを指摘しました <a class="fn-ref" href="#trans-note-37">[37]</a>。さらに教皇は、最強の経済大国によって運営され、自国の利益を構造的に優遇しつつ弱小経済を抑圧する経済・金融・商業のメカニズムを告発し、それらを技術的検証だけでなく真剣な倫理的検証に付すよう求めました <a class="fn-ref" href="#trans-note-38">[38]</a>。この文脈において、<strong>連帯</strong>は、個人・民族・国家間の具体的で共有された責任として、すなわちパウロ6世が提唱した「愛の文明」へと方向づけられた社会的友情あるいは政治的愛のかたちとして理解されたのです <a class="fn-ref" href="#trans-note-39">[39]</a>。</p>
+<p class="para-block" data-section="p-39" id="trans-p-39"><span class="para-num">39.</span>『レールム・ノヴァルム』100周年に発布された回勅『チェンテジムス・アンヌス』は、ソビエト体制の崩壊と民主主義・市場経済の台頭に対する省察を提示しました。聖ヨハネ・パウロ2世は、市民の実効的な参加を保障し、指導者を平和的に選出し交代させることを可能にし、特定の利害やイデオロギーに動かされる少数のエリート集団による権力の独占を防ぐ限りにおいて教会は民主主義を評価する、というピオ12世のメッセージを再確認しました <a class="fn-ref" href="#trans-note-40">[40]</a>。同様に教会は、市場と民間のイニシアティブがもつ積極的な可能性を、それらが道徳律に従属し連帯の原理に導かれ、利潤の論理のために最も脆弱な人々を犠牲にしない限りにおいてのみ認めます <a class="fn-ref" href="#trans-note-41">[41]</a>。これは教会の社会教説にきわめて現代的な遺産を加えるものです。労働の尊厳、諸国民間の連帯、民主主義と市場経済に対する批判的評価の結びつきを肯定するこの視点は、新たな形態の搾取や排除、政治的代表制の危機を評価するための基準を今も提供し続けています。</p>
+<p class="para-block" data-section="p-40" id="trans-p-40"><span class="para-num">40.</span>教皇ベネディクト16世は、社会回勅『真理における愛（<em>Caritas in Veritate</em>）』において、『ポプロルム・プログレシオ』で提示された開発の概念をグローバル化の光のもとで再評価し拡張しようとしました。教皇は、そのような開発は「すべての人の利益となり、真に持続可能な真の成長」<a class="fn-ref" href="#trans-note-42">[42]</a>、すなわち真に包摂的で被造界の限界を尊重する経済進歩へと結実すべきであると述べました。しかし同時に、富裕国において新たな種類の貧困と前例のない排除の形態が出現している一方で、貧しい地域では非人間的な貧困の状況と隣り合わせに、ごく少数の人々が消費主義的な豊かさのなかで暮らしていることも再確認しました <a class="fn-ref" href="#trans-note-43">[43]</a>。加えて教皇は、資本と生産手段の膨大な流動性に特徴づけられる新たなグローバル経済・金融システムが、国家の政治的権力と経済プロセスに影響を与える能力を低下させていることを看破しました <a class="fn-ref" href="#trans-note-44">[44]</a>。それゆえベネディクト16世は、経済活動は単に商業的メンタリティを拡大させるだけで社会問題を解決できると主張してはならず、共通善へと秩序づけられなければならず、そのためには政治共同体がかけがえのない固有の責任を担っている、と改めて強調したのです <a class="fn-ref" href="#trans-note-45">[45]</a>。</p>
+<p class="para-block" data-section="p-41" id="trans-p-41"><span class="para-num">41.</span>ベネディクト16世は、愛は常に真理と結ばれている限りにおいて「教会の社会教説の核心にある」<a class="fn-ref" href="#trans-note-46">[46]</a> と述べ、愛を分析の中心に据えました。また教皇は、まさに社会・法・政治・経済の領域において道徳的意義が軽視される傾向があることに懸念を示しました。教皇の貢献の独創性は、開発、正義、諸制度、市場が決して中立的な現実ではなく、「真理における愛」が歴史的表現を見いだすべき場であることを示した点にあります。この教えは、拡大する不平等、金融市場からの圧力、環境危機、政治への不信感に直面する今日において、とりわけ現代的な意義をもっています。それは、あらゆる開発モデルを包摂性と持続可能性の観点から評価し、共通善の上に経済と政治の関係を再構築し、公的生活における愛の批判的かつ創造的な役割を認めるよう招く呼びかけなのです。</p>
+<p class="para-block" data-section="p-42" id="trans-p-42"><span class="para-num">42.</span>教皇フランシスコの社会的教えは、人間の希望と脆弱性というレンズを通して歴史を見つめ、それらを福音との対話へともたらすよう招く『ガウディウム・エト・スペス』の路線に沿って展開しています。この姿勢は『福音の喜び（<em>Evangelii Gaudium</em>）』にひときわ明瞭に表れており、そこで教皇はキリスト教の告知が本質的な社会的次元をもつことを明言し、貧しい人々、移住者、新たな形態の奴隷制の犠牲者たちの叫びに耳を傾けることのできる教会を求めました。福音の光のもとで時代のしるしを読み解こうとし、歴史を共にする貧しい人々によって自らも福音化されることを受け入れる、シノダルな教会――「共に歩む」教会――というフランシスコの強調も、この視点のうちに位置づけられます <a class="fn-ref" href="#trans-note-47">[47]</a>。</p>
+<p class="para-block" data-section="p-43" id="trans-p-43"><span class="para-num">43.</span>『ラウダート・シ』において、フランシスコは社会回勅として初めて環境危機に対する本格的な体系的考察を行い、それが孤立した問題ではなく、現代の社会経済的危機のエコロジー的側面であることを明らかにしました。教皇が提唱した「<strong>総合的なエコロジー</strong>」は、わたしたちの共通の家への配慮と貧しい人々への優先的選択とを結びつけ、「大地の叫びと貧しい人々の叫び」<a class="fn-ref" href="#trans-note-48">[48]</a> は切り離せないと力強く断言しました。この光のもとで、すべてを支配の対象へと還元しようとするテクノクラシー的パラダイムへの批判、使い捨てのメンタリティによって脅かされる人間の労働の擁護、そして世代間の正義の必要性とともに、財の普遍的用途が最前面に押し出されました。最後に教皇は、政治と金融の分野で働く人々の双方が自己完結に陥らないよう、両者のあいだの誠実な対話を訴えました。</p>
+<p class="para-block" data-section="p-44" id="trans-p-44"><span class="para-num">44.</span>社会の絆の崩壊、「少しずつ戦われている世界大戦」、個人主義的なグローバル化、そしてパンデミックが共同体の結びつきに与えた衝撃に直面したフランシスコは、『フラテッリ・トゥッティ』において、社会的友情と普遍的友愛を選ぶ人類の夢を呼び覚まそうとしました。教皇は、出会いの文化、共通善を追求できる「より良い政治」、和解の道、そして「すべての人に土地・住居・仕事を」保障する世界を提案しました <a class="fn-ref" href="#trans-note-49">[49]</a>。そして最後に、『ディレキシト・ノス（<em>Dilexit Nos</em>）』において、教皇はこれらの重要な社会的営みがキリストとの人格的な関係から切り離されえないことを示しました。神のことばに立ち返りつつ、教皇は、イエスのみ心の愛に対する最も真実な応答は兄弟姉妹への具体的な愛であると思い起こさせ、「愛に対して愛で報いるこれ以上の道はわたしたちにはない」<a class="fn-ref" href="#trans-note-50">[50]</a> と断言されたのです。</p>
+<h2 data-section="h-04" id="trans-h-04">信仰の光のもとで歴史を解釈する</h2>
+<p class="para-block" data-section="p-45" id="trans-p-45"><span class="para-num">45.</span>この歴史的概観を振り返れば、教会の社会教説が机上で考案された計画の産物ではなく、それぞれの教皇が第2バチカン公会議とともに、各時代固有の「新しい事態（<em>res novae</em>）」に照らして独自の貢献を重ねてきた忍耐強いプロセスの実りであることが明らかです。それぞれの時代の課題に応答しながら、各教皇は福音に従って歴史的変化を解釈し、ただ一つの遺産のさまざまな側面――人格の尊厳、労働の価値、財の普遍的用途、連帯と補完性、被造物への配慮、そして平和と友愛の中心性――に光を当ててきました。その結果として生まれたのは、常に一直線というわけではないものの調和のとれた発展であり、異なる強調点、段階的な洞察、そしてときには先行する教えと断絶することなくその含意を成熟させる視点の転換によって特徴づけられています。今日わたしたちが共有された諸原理と基準の体系について語ることができるとすれば、それは信仰に基づくこの歴史解釈が一度も途絶えることなく、それぞれの世代が突きつける課題に対して常に開かれ続けてきたからです。今やわたしは、信者の個人的および公的生活における識別を導く社会教説の偉大な諸原理に目を向け、それらの内的整合性とわたしたちの時代を導く力をいっそう的確に捉えたいと思います。</p>
+<div class="notes-section" data-section="notes" id="trans-notes">
+<h2>Notes</h2>
+<ul>
+<li id="trans-note-23"><strong>[23]</strong> ピオ12世、使徒的勧告『メンティ・ノストレ（<em>Menti Nostrae</em>）』（1950年9月23日）参照: AAS 42 (1950), 657-702.</li>
+<li id="trans-note-24"><strong>[24]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）5: AAS 83 (1991), 799.</li>
+<li id="trans-note-25"><strong>[25]</strong> ピオ11世、回勅『クアドラジェジモ・アンノ（<em>Quadragesimo Anno</em>）』（1931年5月15日）39: AAS 23 (1931), 189; ピオ12世、『レールム・ノヴァルム』50周年記念ラジオ・メッセージ参照: AAS 33 (1941), 198.</li>
+<li id="trans-note-26"><strong>[26]</strong> ピオ12世、枢機卿団およびローマ教皇庁高位聖職者への講話（1940年12月24日）参照: AAS 33 (1941), 13.</li>
+<li id="trans-note-27"><strong>[27]</strong> 聖ヨハネ23世、回勅『マーテル・エト・マジストラ（<em>Mater et Magistra</em>）』（1961年5月15日）2-3参照: AAS 53 (1961), 402.</li>
+<li id="trans-note-28"><strong>[28]</strong> 聖ヨハネ23世、回勅『パーチェム・イン・テリス（<em>Pacem in Terris</em>）』（1963年4月11日）87参照: AAS 55 (1963), 301.</li>
+<li id="trans-note-29"><strong>[29]</strong> 第2バチカン公会議、現代世界憲章『ガウディウム・エト・スペス（<em>Gaudium et Spes</em>）』26参照: AAS 58 (1966), 1046-1047.</li>
+<li id="trans-note-30"><strong>[30]</strong> 第2バチカン公会議、信教の自由に関する宣言『ディグニターティス・フマーネ（<em>Dignitatis Humanae</em>）』2参照: AAS 58 (1966), 930-931.</li>
+<li id="trans-note-31"><strong>[31]</strong> 聖パウロ6世、回勅『ポプロルム・プログレシオ（<em>Populorum Progressio</em>）』（1967年3月26日）14: AAS 59 (1967), 264.</li>
+<li id="trans-note-32"><strong>[32]</strong> 同上、76: AAS 59 (1967), 299.</li>
+<li id="trans-note-33"><strong>[33]</strong> 聖パウロ6世、使徒的書簡『オクトジェジマ・アドヴェニエンス（<em>Octogesima Adveniens</em>）』（1971年5月14日）4-7参照: AAS 63 (1971), 404-406.</li>
+<li id="trans-note-34"><strong>[34]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）36: AAS 80 (1988), 561.</li>
+<li id="trans-note-35"><strong>[35]</strong> 聖ヨハネ・パウロ2世、回勅『人間の労働（<em>Laborem Exercens</em>）』（1981年9月14日）19参照: AAS 73 (1981), 625-629.</li>
+<li id="trans-note-36"><strong>[36]</strong> 同上、10参照: AAS 73 (1981), 600-602.</li>
+<li id="trans-note-37"><strong>[37]</strong> 聖ヨハネ・パウロ2世、回勅『真の開発（<em>Sollicitudo Rei Socialis</em>）』（1987年12月30日）14参照: AAS 80 (1988), 526-528.</li>
+<li id="trans-note-38"><strong>[38]</strong> 同上、16参照: AAS 80 (1988), 531.</li>
+<li id="trans-note-39"><strong>[39]</strong> 同上、31-33参照: AAS 80 (1988), 555-559.</li>
+<li id="trans-note-40"><strong>[40]</strong> 聖ヨハネ・パウロ2世、回勅『チェンテジムス・アンヌス（<em>Centesimus Annus</em>）』（1991年5月1日）46参照: AAS 83 (1991), 850-851.</li>
+<li id="trans-note-41"><strong>[41]</strong> 同上、42参照: AAS 83 (1991), 844-846.</li>
+<li id="trans-note-42"><strong>[42]</strong> ベネディクト16世、回勅『真理における愛（<em>Caritas in Veritate</em>）』（2009年6月29日）21: AAS 101 (2009), 656.</li>
+<li id="trans-note-43"><strong>[43]</strong> 同上、22参照: AAS 101 (2009), 657.</li>
+<li id="trans-note-44"><strong>[44]</strong> 同上、24参照: AAS 101 (2009), 658-659.</li>
+<li id="trans-note-45"><strong>[45]</strong> 同上、36参照: AAS 101 (2009), 671-672.</li>
+<li id="trans-note-46"><strong>[46]</strong> 同上、2: AAS 101 (2009), 642.</li>
+<li id="trans-note-47"><strong>[47]</strong> フランシスコ、使徒的勧告『福音の喜び（<em>Evangelii Gaudium</em>）』（2013年11月24日）198参照: AAS 105 (2013), 1103.</li>
+<li id="trans-note-48"><strong>[48]</strong> フランシスコ、回勅『ラウダート・シ（<em>Laudato Si’</em>）』（2015年5月24日）49: AAS 107 (2015), 866.</li>
+<li id="trans-note-49"><strong>[49]</strong> フランシスコ、回勅『フラテッリ・トゥッティ（<em>Fratelli Tutti</em>）』（2020年10月3日）127: AAS 112 (2020), 1013.</li>
+<li id="trans-note-50"><strong>[50]</strong> フランシスコ、回勅『ディレキシト・ノス（<em>Dilexit Nos</em>）』（2024年10月24日）167: AAS 116 (2024), 1421.</li>
+</ul>
+</div>
+<div class="pane-footer-nav"><a href="sec_001.html" class="pager-btn">← SEC_001</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_003.html" class="pager-btn">SEC_003 →</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pane pane-guide" id="paneGuide" aria-label="読書ガイドペイン">
+        <div class="pane-header">
+          <span class="pane-badge">GUIDE // G_SEC_002</span>
+          <span class="pane-subtitle">要点・構造図・背景解説</span>
+        </div>
+        <div class="pane-content" id="scrollGuide">
+          <article class="prose">
+<h1>【ガイド】第1章（2）— レオ13世から現代に至る社会教説の発展</h1>
+<h2 data-section="g-01" id="guide-g-01">概要・位置づけ</h2>
+<p>本セクション（第28〜45項）は、第1章の後半として、1891年のレオ13世『レールム・ノヴァルム』から2024年のフランシスコ『ディレキシト・ノス』に至る<strong>135年間のカトリック社会教説の系譜</strong>を、3つの時代区分で一望する歴史的サーベイです。</p>
+<ol>
+<li><strong>初期段階（29〜32項）</strong>: 産業革命・大恐慌・全体主義・第二次世界大戦に応答したレオ13世、ピオ11世、ピオ12世。</li>
+<li><strong>第2バチカン公会議の時代（33〜36項）</strong>: 冷戦・人権・南北問題・脱工業化社会に応答したヨハネ23世、第2バチカン公会議、パウロ6世。</li>
+<li><strong>近年の教導権（37〜44項）</strong>: 冷戦終結・グローバル化・金融資本主義・環境危機・パンデミックに応答したヨハネ・パウロ2世、ベネディクト16世、フランシスコ。</li>
+<li><strong>総括（45項）</strong>: 社会教説は机上の理論ではなく「信仰の光のもとでの不断の歴史解釈」であり、次章（第2章）で扱う諸原理へとつながる。</li>
+</ol>
+<h2 data-section="g-02" id="guide-g-02">重要概念・キーワード解説</h2>
+<h3>歴代教皇・主要文書と中核概念の対応表</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>時代・教皇</th>
+<th>主な文書（年）</th>
+<th>時代の「新しい事態」</th>
+<th>現代（AI時代）へ引き継がれる中核概念</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>レオ13世</td>
+<td>『レールム・ノヴァルム』（1891）</td>
+<td>産業革命・資本と労働の対立</td>
+<td>資本・利潤に対する<strong>労働と人格の優位</strong>、公正な賃金、私有財産の社会的役割</td>
+</tr>
+<tr>
+<td>ピオ11世</td>
+<td>『クアドラジェジモ・アンノ』（1931）ほか</td>
+<td>世界大恐慌・全体主義の台頭</td>
+<td><strong>補完性の原理</strong>、経済権力集中の批判、不正義の構造的側面</td>
+</tr>
+<tr>
+<td>ピオ12世</td>
+<td>クリスマス・ラジオメッセージ（1940年代）</td>
+<td>第二次世界大戦・戦後復興</td>
+<td>自然法と<strong>法の支配</strong>、民主主義の評価、中間団体の媒介機能</td>
+</tr>
+<tr>
+<td>ヨハネ23世</td>
+<td>『マーテル・エト・マジストラ』（1961）、『パーチェム・イン・テリス』（1963）</td>
+<td>冷戦・核危機・グローバル相互依存</td>
+<td>全善意の人々への普遍的呼びかけ、<strong>基本的人権と義務</strong>の枠組み</td>
+</tr>
+<tr>
+<td>第2バチカン公会議</td>
+<td>『現代世界憲章』（1965）、『ディグニターティス・フマーネ』（1965）</td>
+<td>現代世界との対話・多元社会</td>
+<td>時代のしるしの識別方法、<strong>信教・良心の自由</strong>の法的保障</td>
+</tr>
+<tr>
+<td>パウロ6世</td>
+<td>『ポプロルム・プログレシオ』（1967）、『オクトジェジマ・アドヴェニエンス』（1971）</td>
+<td>南北格差・都市化・脱工業化</td>
+<td><strong>総合的な人間開発</strong>（「平和の新しい名前」）、周縁化された人々の視点</td>
+</tr>
+<tr>
+<td>ヨハネ・パウロ2世</td>
+<td>『人間の労働』（1981）、『真の開発』（1987）、『チェンテジムス・アンヌス』（1991）</td>
+<td>ソ連崩壊・市場経済・自動化</td>
+<td>賃金＝システム公正性の検証基準、<strong>罪の構造</strong>、連帯、市場の道徳的制約</td>
+</tr>
+<tr>
+<td>ベネディクト16世</td>
+<td>『真理における愛』（2009）</td>
+<td>金融グローバル化・国家権力の低下</td>
+<td><strong>真理における愛</strong>、包摂的・持続可能な成長、経済に対する政治と共通善の優位</td>
+</tr>
+<tr>
+<td>フランシスコ</td>
+<td>『福音の喜び』（2013）、『ラウダート・シ』（2015）、『フラテッリ・トゥッティ』（2020）、『ディレキシト・ノス』（2024）</td>
+<td>環境危機・パンデミック・分断</td>
+<td><strong>総合的なエコロジー</strong>、テクノクラシー的パラダイム批判、社会的友情、キリストのみ心の愛</td>
+</tr>
+</tbody>
+</table></div>
+<h2 data-section="g-03" id="guide-g-03">読み解きのポイント（人間・AI向け）</h2>
+<div class="mermaid-wrap"><div class="mermaid">
+flowchart TD
+    A[&quot;1891 レオ13世: 産業革命と労働の尊厳&quot;] --&gt; B[&quot;1931-1950s ピオ11世・12世: 補完性・構造批判・法の支配&quot;]
+    B --&gt; C[&quot;1961-1971 ヨハネ23世・公会議・パウロ6世: 人権・対話・総合的人間開発&quot;]
+    C --&gt; D[&quot;1981-1991 ヨハネ・パウロ2世: 労働の主観的価値・罪の構造・市場の倫理&quot;]
+    D --&gt; E[&quot;2009 ベネディクト16世: 資本流動化と国家の責任・真理における愛&quot;]
+    E --&gt; F[&quot;2013-2024 フランシスコ: 総合的エコロジー・テクノクラシー批判・友愛&quot;]
+    F --&gt; G[&quot;2026 レオ14世: AI時代の人間の尊厳（Magnifica Humanitas）&quot;]
+</div></div>
+<ul>
+<li><strong>AI時代への伏線として歴代教皇が読み直されている</strong>: 本セクションは単なる教会史の復習ではありません。レオ14世は各教皇の教えから<strong>AI時代に直結する論点</strong>を意図的に抽出しています。たとえば、ピオ11世の「少数の手への経済権力集中」と「補完性」（31項）、ヨハネ・パウロ2世の「自動化や雇用不安定化を効率性だけで評価してはならない」（37項）、ベネディクト16世の「資本の流動化による国家の統治力低下」（40項）、フランシスコの「テクノクラシー的パラダイム批判」（43項）は、そのまま第3〜4章のAI論の土台になります。</li>
+<li><strong>「断絶ではなく成熟」という発展モデル（45項）</strong>: 歴代教皇の力点の変化（労働問題→全体主義→南北開発→市場と民主主義→環境と友愛）を矛盾や断絶と見なすのではなく、不変の福音の核が時代ごとの「新しい事態（<em>res novae</em>）」と出会うことで含意が成熟していくプロセスとして位置づけています。</li>
+<li><strong>社会活動と霊性の統合（44項）</strong>: フランシスコ最後の回勅『ディレキシト・ノス』（2024年10月）を社会教説の系譜の末尾に置いた点が特徴的です。社会正義の取り組みは政治的スローガンではなく、キリストとの人格的な愛の関係に根ざすという締めくくりになっています。</li>
+</ul>
+<h2 data-section="g-04" id="guide-g-04">トリビア・関連知識</h2>
+<ul>
+<li><strong>「教会の社会教説」という言葉の誕生（29項・脚注[23]）</strong>: 1891年の『レールム・ノヴァルム』が起源とされますが、「教会の社会教説（Social Doctrine of the Church）」という名称自体は、約60年後の1950年にピオ12世が使徒的勧告『メンティ・ノストレ』で初めて用いた表現です。</li>
+<li><strong>『レールム・ノヴァルム』の周年ごとに書かれた社会回勅</strong>: カトリック教会の社会回勅には、『レールム・ノヴァルム』（1891年5月15日）の周年を記念する伝統があります。40周年『クアドラジェジモ・アンノ』（1931年＝「40年目に」）、70周年『マーテル・エト・マジストラ』（1961年）、80周年『オクトジェジマ・アドヴェニエンス』（1971年＝「80周年を迎えて」）、90周年『人間の労働』（1981年）、100周年『チェンテジムス・アンヌス』（1991年＝「100年目に」）、そして135周年にあたる本書『マグニフィカ・フマニタス』（2026年5月15日）へと続いています。</li>
+<li><strong>ピオ11世の3つの反全体主義回勅（31項）</strong>: 本文中で挙げられた『ノン・アッビアーモ・ビゾーニョ』（1931年）はイタリアのファシズムに対する批判、『ミット・ブレンネンダー・ゾルゲ』（1937年、ドイツ語で書かれた異例の回勅）はナチズムと人種差別に対する批判、『ディヴィニ・レデンプトリス』（1937年）は無神論的共産主義に対する批判です。</li>
+</ul>
+<div class="pane-footer-nav"><a href="sec_001.html" class="pager-btn">← SEC_001</a><a href="index.html" class="pager-btn">目録へ戻る</a><a href="sec_003.html" class="pager-btn">SEC_003 →</a></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
